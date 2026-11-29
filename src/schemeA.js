@@ -146,8 +146,17 @@ export function initSchemeA(container) {
         b.classList.toggle('active', b.dataset.view === 'mid');
       });
     }
+    let tempBlobUrl = null;
     try {
-      await splatViewer.addSplatScene(url, {
+      let targetUrl = url;
+      if (!String(url).startsWith('blob:')) {
+        const res = await fetch(url);
+        if (!res.ok) throw new Error(`HTTP ${res.status}`);
+        const blob = await res.blob();
+        tempBlobUrl = URL.createObjectURL(blob);
+        targetUrl = tempBlobUrl;
+      }
+      await splatViewer.addSplatScene(targetUrl, {
         format,
         splatAlphaRemovalThreshold: 1,
         showLoadingUI: false,
@@ -166,6 +175,8 @@ export function initSchemeA(container) {
       console.error('3DGS load error:', err);
       statusEl.textContent = '加载失败，请检查文件格式';
       statusEl.className = 'status-pill err';
+    } finally {
+      if (tempBlobUrl) URL.revokeObjectURL(tempBlobUrl);
     }
   }
 
