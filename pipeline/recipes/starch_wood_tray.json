@@ -1,0 +1,67 @@
+{
+  "version": "1.0.0",
+  "styleVersion": "1.0.0",
+  "asset": {
+    "id": "starch_wood_tray",
+    "name": "番薯粉木盘",
+    "category": "prop",
+    "tier": 3,
+    "status": "approved",
+    "dims_m": [
+      0.26,
+      0.053,
+      0.24
+    ],
+    "pivot": "bottom-center",
+    "mount": "tabletop",
+    "collider": {
+      "type": "none",
+      "size": [
+        0.26,
+        0.053,
+        0.24
+      ]
+    },
+    "render": {
+      "kind": "procedural_pixel",
+      "preset": "starch_wood_tray",
+      "texture": "assets/textures/starch_wood_tray.png",
+      "glb": null,
+      "tint": "#ffffff",
+      "emissive": null,
+      "verbatim_text": null
+    },
+    "lore": "竹木盘里撒开番薯粉，便于给擀好的肉燕皮拍粉防粘。",
+    "sourceRef": {
+      "image": "refs/fudewan_old_street_gt.jpg",
+      "cropBox": [
+        0,
+        0.22,
+        0.15,
+        0.53
+      ]
+    },
+    "recipePath": "pipeline/recipes/starch_wood_tray.json"
+  },
+  "observations": {
+    "evidence": "context",
+    "sightingCount": 1,
+    "coOccursWith": [
+      "pounding_stump",
+      "wooden_mallet",
+      "woven_bamboo_tray"
+    ]
+  },
+  "geometry": {
+    "triangleCount": 80,
+    "maxTriangles": 120
+  },
+  "texture": {
+    "size": 64,
+    "paletteColor": "limePlaster",
+    "filter": "nearest",
+    "texelDensityPxPerMeter": 64,
+    "sha256": "f890f2e3015aca84e7abcfb0e10c877dd2656872294efa2a8b61c953245aebfd"
+  },
+  "prompt": "Low-poly PS1 / HD-2D retro pixel-textured game asset, crisp nearest-neighbor pixel art diffuse texture, unlit flat even lighting, no cast shadows, isolated on pure white background, southern Zhejiang historic mining village aesthetic. Subject: 番薯粉木盘. 竹木盘里撒开番薯粉，便于给擀好的肉燕皮拍粉防粘。 Target bounds W×H×D: 0.26 × 0.053 × 0.24 m. Palette accent: #d8d0bf."
+}

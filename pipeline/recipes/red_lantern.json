@@ -1,0 +1,67 @@
+{
+  "version": "1.0.0",
+  "styleVersion": "1.0.0",
+  "asset": {
+    "id": "red_lantern",
+    "name": "红灯笼",
+    "category": "prop",
+    "tier": 2,
+    "status": "approved",
+    "dims_m": [
+      0.25,
+      0.41,
+      0.25
+    ],
+    "pivot": "top-center",
+    "mount": "eave",
+    "collider": {
+      "type": "none",
+      "size": [
+        0.25,
+        0.41,
+        0.25
+      ]
+    },
+    "render": {
+      "kind": "procedural_pixel",
+      "preset": "red_lantern",
+      "texture": "assets/textures/red_lantern.png",
+      "glb": null,
+      "tint": "#ffffff",
+      "emissive": "#ffbe5c",
+      "verbatim_text": null
+    },
+    "lore": "老街檐下点红灯笼，窄巷里抬头便能辨认铺面。",
+    "sourceRef": {
+      "image": "refs/fudewan_old_street_gt.jpg",
+      "cropBox": [
+        0.406,
+        0.021,
+        0.025,
+        0.053
+      ]
+    },
+    "recipePath": "pipeline/recipes/red_lantern.json"
+  },
+  "observations": {
+    "evidence": "photo",
+    "sightingCount": 1,
+    "coOccursWith": [
+      "eave_wind_chime",
+      "rain_awning",
+      "sign_fanshan_matishong"
+    ]
+  },
+  "geometry": {
+    "triangleCount": 212,
+    "maxTriangles": 1200
+  },
+  "texture": {
+    "size": 64,
+    "paletteColor": "lanternRed",
+    "filter": "nearest",
+    "texelDensityPxPerMeter": 64,
+    "sha256": "a415cc355e962e0181be335899ded0d54df2ab32a359adb26c0f66c46d1963ec"
+  },
+  "prompt": "Low-poly PS1 / HD-2D retro pixel-textured game asset, crisp nearest-neighbor pixel art diffuse texture, unlit flat even lighting, no cast shadows, isolated on pure white background, southern Zhejiang historic mining village aesthetic. Subject: 红灯笼. 老街檐下点红灯笼，窄巷里抬头便能辨认铺面。 Target bounds W×H×D: 0.25 × 0.41 × 0.25 m. Palette accent: #cf3422."
+}

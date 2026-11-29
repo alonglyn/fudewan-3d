@@ -1,0 +1,735 @@
+{
+  "version": "1.0.0",
+  "mode": "seed",
+  "reference": {
+    "image": "refs/fudewan_old_street_gt.jpg",
+    "sha256": "6677a3635badaa029a736c43226254fafa3b38f4f367c4d7f82f1e09514786ec"
+  },
+  "observations": [
+    {
+      "assetId": "blue_brick",
+      "zone": "stairs",
+      "evidence": "photo",
+      "confidence": 0.92,
+      "sourceRef": {
+        "image": "refs/fudewan_old_street_gt.jpg",
+        "cropBox": [
+          0.16,
+          0.46,
+          0.12,
+          0.18
+        ]
+      }
+    },
+    {
+      "assetId": "rubble_plinth",
+      "zone": "stairs",
+      "evidence": "photo",
+      "confidence": 0.92,
+      "sourceRef": {
+        "image": "refs/fudewan_old_street_gt.jpg",
+        "cropBox": [
+          0.44,
+          0.29,
+          0.046,
+          0.092
+        ]
+      }
+    },
+    {
+      "assetId": "cedar_planks",
+      "zone": "storefront",
+      "evidence": "photo",
+      "confidence": 0.92,
+      "sourceRef": {
+        "image": "refs/fudewan_old_street_gt.jpg",
+        "cropBox": [
+          0.168,
+          0.21,
+          0.143,
+          0.243
+        ]
+      }
+    },
+    {
+      "assetId": "curved_roof_tile",
+      "zone": "eaves",
+      "evidence": "context",
+      "confidence": 0.35,
+      "sourceRef": {
+        "image": "refs/fudewan_old_street_gt.jpg",
+        "cropBox": [
+          0.29,
+          0,
+          0.45,
+          0.32
+        ]
+      }
+    },
+    {
+      "assetId": "bluestone_pavers",
+      "zone": "stairs",
+      "evidence": "photo",
+      "confidence": 0.92,
+      "sourceRef": {
+        "image": "refs/fudewan_old_street_gt.jpg",
+        "cropBox": [
+          0.244,
+          0.543,
+          0.221,
+          0.2
+        ]
+      }
+    },
+    {
+      "assetId": "lime_plaster",
+      "zone": "workshop",
+      "evidence": "context",
+      "confidence": 0.35,
+      "sourceRef": {
+        "image": "refs/fudewan_old_street_gt.jpg",
+        "cropBox": [
+          0,
+          0.22,
+          0.15,
+          0.53
+        ]
+      }
+    },
+    {
+      "assetId": "pounding_stump",
+      "zone": "workshop",
+      "evidence": "context",
+      "confidence": 0.35,
+      "sourceRef": {
+        "image": "refs/fudewan_old_street_gt.jpg",
+        "cropBox": [
+          0,
+          0.22,
+          0.15,
+          0.53
+        ]
+      }
+    },
+    {
+      "assetId": "eight_immortals_table",
+      "zone": "workshop",
+      "evidence": "context",
+      "confidence": 0.35,
+      "sourceRef": {
+        "image": "refs/fudewan_old_street_gt.jpg",
+        "cropBox": [
+          0,
+          0.22,
+          0.15,
+          0.53
+        ]
+      }
+    },
+    {
+      "assetId": "open_sales_counter",
+      "zone": "storefront",
+      "evidence": "photo",
+      "confidence": 0.92,
+      "sourceRef": {
+        "image": "refs/fudewan_old_street_gt.jpg",
+        "cropBox": [
+          0,
+          0.193,
+          0.074,
+          0.48
+        ]
+      }
+    },
+    {
+      "assetId": "drinks_shelf",
+      "zone": "storefront",
+      "evidence": "photo",
+      "confidence": 0.92,
+      "sourceRef": {
+        "image": "refs/fudewan_old_street_gt.jpg",
+        "cropBox": [
+          0,
+          0.241,
+          0.067,
+          0.24
+        ]
+      }
+    },
+    {
+      "assetId": "coal_briquette_stove",
+      "zone": "workshop",
+      "evidence": "context",
+      "confidence": 0.35,
+      "sourceRef": {
+        "image": "refs/fudewan_old_street_gt.jpg",
+        "cropBox": [
+          0,
+          0.22,
+          0.15,
+          0.53
+        ]
+      }
+    },
+    {
+      "assetId": "aluminum_soup_pot",
+      "zone": "workshop",
+      "evidence": "context",
+      "confidence": 0.35,
+      "sourceRef": {
+        "image": "refs/fudewan_old_street_gt.jpg",
+        "cropBox": [
+          0,
+          0.22,
+          0.15,
+          0.53
+        ]
+      }
+    },
+    {
+      "assetId": "red_plastic_stool",
+      "zone": "workshop",
+      "evidence": "context",
+      "confidence": 0.35,
+      "sourceRef": {
+        "image": "refs/fudewan_old_street_gt.jpg",
+        "cropBox": [
+          0,
+          0.22,
+          0.15,
+          0.53
+        ]
+      }
+    },
+    {
+      "assetId": "old_wood_bench",
+      "zone": "storefront",
+      "evidence": "context",
+      "confidence": 0.35,
+      "sourceRef": {
+        "image": "refs/fudewan_old_street_gt.jpg",
+        "cropBox": [
+          0,
+          0,
+          0.39,
+          0.89
+        ]
+      }
+    },
+    {
+      "assetId": "pvc_surface_pipe",
+      "zone": "stairs",
+      "evidence": "photo",
+      "confidence": 0.92,
+      "sourceRef": {
+        "image": "refs/fudewan_old_street_gt.jpg",
+        "cropBox": [
+          0.226,
+          0.511,
+          0.03,
+          0.148
+        ]
+      }
+    },
+    {
+      "assetId": "brass_faucet",
+      "zone": "stairs",
+      "evidence": "context",
+      "confidence": 0.35,
+      "sourceRef": {
+        "image": "refs/fudewan_old_street_gt.jpg",
+        "cropBox": [
+          0.15,
+          0.38,
+          0.45,
+          0.62
+        ]
+      }
+    },
+    {
+      "assetId": "electric_meter_box",
+      "zone": "storefront",
+      "evidence": "context",
+      "confidence": 0.35,
+      "sourceRef": {
+        "image": "refs/fudewan_old_street_gt.jpg",
+        "cropBox": [
+          0,
+          0,
+          0.39,
+          0.89
+        ]
+      }
+    },
+    {
+      "assetId": "woven_bamboo_tray",
+      "zone": "storefront",
+      "evidence": "context",
+      "confidence": 0.35,
+      "sourceRef": {
+        "image": "refs/fudewan_old_street_gt.jpg",
+        "cropBox": [
+          0,
+          0,
+          0.39,
+          0.89
+        ]
+      }
+    },
+    {
+      "assetId": "bamboo_steamer",
+      "zone": "workshop",
+      "evidence": "context",
+      "confidence": 0.35,
+      "sourceRef": {
+        "image": "refs/fudewan_old_street_gt.jpg",
+        "cropBox": [
+          0,
+          0.22,
+          0.15,
+          0.53
+        ]
+      }
+    },
+    {
+      "assetId": "red_lantern",
+      "zone": "eaves",
+      "evidence": "photo",
+      "confidence": 0.92,
+      "sourceRef": {
+        "image": "refs/fudewan_old_street_gt.jpg",
+        "cropBox": [
+          0.406,
+          0.021,
+          0.025,
+          0.053
+        ]
+      }
+    },
+    {
+      "assetId": "rain_awning",
+      "zone": "eaves",
+      "evidence": "photo",
+      "confidence": 0.92,
+      "sourceRef": {
+        "image": "refs/fudewan_old_street_gt.jpg",
+        "cropBox": [
+          0.414,
+          0.077,
+          0.148,
+          0.121
+        ]
+      }
+    },
+    {
+      "assetId": "sign_linyan_rouyan",
+      "zone": "storefront",
+      "evidence": "photo",
+      "confidence": 0.92,
+      "sourceRef": {
+        "image": "refs/fudewan_old_street_gt.jpg",
+        "cropBox": [
+          0.235,
+          0,
+          0.087,
+          0.208
+        ]
+      }
+    },
+    {
+      "assetId": "sign_fanshan_matishong",
+      "zone": "eaves",
+      "evidence": "photo",
+      "confidence": 0.92,
+      "sourceRef": {
+        "image": "refs/fudewan_old_street_gt.jpg",
+        "cropBox": [
+          0.516,
+          0,
+          0.041,
+          0.064
+        ]
+      }
+    },
+    {
+      "assetId": "handwritten_menu",
+      "zone": "workshop",
+      "evidence": "context",
+      "confidence": 0.35,
+      "sourceRef": {
+        "image": "refs/fudewan_old_street_gt.jpg",
+        "cropBox": [
+          0,
+          0.22,
+          0.15,
+          0.53
+        ]
+      }
+    },
+    {
+      "assetId": "award_1984",
+      "zone": "workshop",
+      "evidence": "context",
+      "confidence": 0.35,
+      "sourceRef": {
+        "image": "refs/fudewan_old_street_gt.jpg",
+        "cropBox": [
+          0,
+          0.22,
+          0.15,
+          0.53
+        ]
+      }
+    },
+    {
+      "assetId": "old_almanac",
+      "zone": "workshop",
+      "evidence": "context",
+      "confidence": 0.35,
+      "sourceRef": {
+        "image": "refs/fudewan_old_street_gt.jpg",
+        "cropBox": [
+          0,
+          0.22,
+          0.15,
+          0.53
+        ]
+      }
+    },
+    {
+      "assetId": "blue_owl_papercut",
+      "zone": "storefront",
+      "evidence": "photo",
+      "confidence": 0.92,
+      "sourceRef": {
+        "image": "refs/fudewan_old_street_gt.jpg",
+        "cropBox": [
+          0.074,
+          0.255,
+          0.068,
+          0.179
+        ]
+      }
+    },
+    {
+      "assetId": "rainbow_pinwheel",
+      "zone": "storefront",
+      "evidence": "photo",
+      "confidence": 0.92,
+      "sourceRef": {
+        "image": "refs/fudewan_old_street_gt.jpg",
+        "cropBox": [
+          0.123,
+          0.421,
+          0.041,
+          0.053
+        ]
+      }
+    },
+    {
+      "assetId": "wooden_mallet",
+      "zone": "workshop",
+      "evidence": "context",
+      "confidence": 0.35,
+      "sourceRef": {
+        "image": "refs/fudewan_old_street_gt.jpg",
+        "cropBox": [
+          0,
+          0.22,
+          0.15,
+          0.53
+        ]
+      }
+    },
+    {
+      "assetId": "starch_wood_tray",
+      "zone": "workshop",
+      "evidence": "context",
+      "confidence": 0.35,
+      "sourceRef": {
+        "image": "refs/fudewan_old_street_gt.jpg",
+        "cropBox": [
+          0,
+          0.22,
+          0.15,
+          0.53
+        ]
+      }
+    },
+    {
+      "assetId": "stacked_porcelain_bowls",
+      "zone": "workshop",
+      "evidence": "context",
+      "confidence": 0.35,
+      "sourceRef": {
+        "image": "refs/fudewan_old_street_gt.jpg",
+        "cropBox": [
+          0,
+          0.22,
+          0.15,
+          0.53
+        ]
+      }
+    },
+    {
+      "assetId": "vinegar_soy_bottles",
+      "zone": "workshop",
+      "evidence": "context",
+      "confidence": 0.35,
+      "sourceRef": {
+        "image": "refs/fudewan_old_street_gt.jpg",
+        "cropBox": [
+          0,
+          0.22,
+          0.15,
+          0.53
+        ]
+      }
+    },
+    {
+      "assetId": "bagged_matishong",
+      "zone": "storefront",
+      "evidence": "photo",
+      "confidence": 0.92,
+      "sourceRef": {
+        "image": "refs/fudewan_old_street_gt.jpg",
+        "cropBox": [
+          0,
+          0.749,
+          0.119,
+          0.103
+        ]
+      }
+    },
+    {
+      "assetId": "nongfu_water_row",
+      "zone": "storefront",
+      "evidence": "photo",
+      "confidence": 0.92,
+      "sourceRef": {
+        "image": "refs/fudewan_old_street_gt.jpg",
+        "cropBox": [
+          0,
+          0.392,
+          0.056,
+          0.097
+        ]
+      }
+    },
+    {
+      "assetId": "hanging_cured_meat",
+      "zone": "workshop",
+      "evidence": "context",
+      "confidence": 0.35,
+      "sourceRef": {
+        "image": "refs/fudewan_old_street_gt.jpg",
+        "cropBox": [
+          0,
+          0.22,
+          0.15,
+          0.53
+        ]
+      }
+    },
+    {
+      "assetId": "bluestone_threshold",
+      "zone": "storefront",
+      "evidence": "context",
+      "confidence": 0.35,
+      "sourceRef": {
+        "image": "refs/fudewan_old_street_gt.jpg",
+        "cropBox": [
+          0,
+          0,
+          0.39,
+          0.89
+        ]
+      }
+    },
+    {
+      "assetId": "door_god_print",
+      "zone": "storefront",
+      "evidence": "context",
+      "confidence": 0.35,
+      "sourceRef": {
+        "image": "refs/fudewan_old_street_gt.jpg",
+        "cropBox": [
+          0,
+          0,
+          0.39,
+          0.89
+        ]
+      }
+    },
+    {
+      "assetId": "moss_stone_planter",
+      "zone": "stairs",
+      "evidence": "photo",
+      "confidence": 0.92,
+      "sourceRef": {
+        "image": "refs/fudewan_old_street_gt.jpg",
+        "cropBox": [
+          0.342,
+          0.479,
+          0.032,
+          0.064
+        ]
+      }
+    },
+    {
+      "assetId": "enamel_washbasin",
+      "zone": "stairs",
+      "evidence": "context",
+      "confidence": 0.35,
+      "sourceRef": {
+        "image": "refs/fudewan_old_street_gt.jpg",
+        "cropBox": [
+          0.15,
+          0.38,
+          0.45,
+          0.62
+        ]
+      }
+    },
+    {
+      "assetId": "dented_kettle",
+      "zone": "workshop",
+      "evidence": "context",
+      "confidence": 0.35,
+      "sourceRef": {
+        "image": "refs/fudewan_old_street_gt.jpg",
+        "cropBox": [
+          0,
+          0.22,
+          0.15,
+          0.53
+        ]
+      }
+    },
+    {
+      "assetId": "eave_wind_chime",
+      "zone": "eaves",
+      "evidence": "context",
+      "confidence": 0.35,
+      "sourceRef": {
+        "image": "refs/fudewan_old_street_gt.jpg",
+        "cropBox": [
+          0.29,
+          0,
+          0.45,
+          0.32
+        ]
+      }
+    },
+    {
+      "assetId": "bare_bulb_pendant",
+      "zone": "workshop",
+      "evidence": "context",
+      "confidence": 0.35,
+      "sourceRef": {
+        "image": "refs/fudewan_old_street_gt.jpg",
+        "cropBox": [
+          0,
+          0.22,
+          0.15,
+          0.53
+        ]
+      }
+    }
+  ],
+  "coOccurrences": [
+    {
+      "zone": "storefront",
+      "assetIds": [
+        "sign_linyan_rouyan",
+        "cedar_planks",
+        "blue_owl_papercut",
+        "rainbow_pinwheel",
+        "open_sales_counter"
+      ],
+      "evidence": "photo"
+    },
+    {
+      "zone": "storefront",
+      "assetIds": [
+        "drinks_shelf",
+        "nongfu_water_row",
+        "bagged_matishong"
+      ],
+      "evidence": "photo"
+    },
+    {
+      "zone": "stairs",
+      "assetIds": [
+        "blue_brick",
+        "rubble_plinth",
+        "bluestone_pavers",
+        "bluestone_threshold",
+        "moss_stone_planter"
+      ],
+      "evidence": "context"
+    },
+    {
+      "zone": "stairs",
+      "assetIds": [
+        "blue_brick",
+        "pvc_surface_pipe",
+        "brass_faucet",
+        "enamel_washbasin"
+      ],
+      "evidence": "context"
+    },
+    {
+      "zone": "eaves",
+      "assetIds": [
+        "rain_awning",
+        "red_lantern",
+        "sign_fanshan_matishong",
+        "eave_wind_chime"
+      ],
+      "evidence": "context"
+    },
+    {
+      "zone": "workshop",
+      "assetIds": [
+        "pounding_stump",
+        "wooden_mallet",
+        "starch_wood_tray",
+        "woven_bamboo_tray"
+      ],
+      "evidence": "context"
+    },
+    {
+      "zone": "workshop",
+      "assetIds": [
+        "coal_briquette_stove",
+        "aluminum_soup_pot",
+        "bamboo_steamer",
+        "hanging_cured_meat"
+      ],
+      "evidence": "context"
+    },
+    {
+      "zone": "workshop",
+      "assetIds": [
+        "eight_immortals_table",
+        "red_plastic_stool",
+        "stacked_porcelain_bowls",
+        "vinegar_soy_bottles",
+        "dented_kettle"
+      ],
+      "evidence": "context"
+    },
+    {
+      "zone": "workshop",
+      "assetIds": [
+        "lime_plaster",
+        "handwritten_menu",
+        "award_1984",
+        "old_almanac",
+        "bare_bulb_pendant"
+      ],
+      "evidence": "context"
+    }
+  ]
+}

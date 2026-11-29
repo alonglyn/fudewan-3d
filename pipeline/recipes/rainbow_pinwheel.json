@@ -1,0 +1,68 @@
+{
+  "version": "1.0.0",
+  "styleVersion": "1.0.0",
+  "asset": {
+    "id": "rainbow_pinwheel",
+    "name": "七彩小风车",
+    "category": "prop",
+    "tier": 3,
+    "status": "approved",
+    "dims_m": [
+      0.26,
+      0.32,
+      0.048
+    ],
+    "pivot": "back-center",
+    "mount": "wall",
+    "collider": {
+      "type": "none",
+      "size": [
+        0.26,
+        0.32,
+        0.048
+      ]
+    },
+    "render": {
+      "kind": "pixel_card",
+      "preset": "rainbow_pinwheel",
+      "texture": "assets/textures/rainbow_pinwheel.png",
+      "glb": null,
+      "tint": "#ffffff",
+      "emissive": null,
+      "verbatim_text": null
+    },
+    "lore": "风车固定在柜窗一侧，窄巷来风时小轮转得很快。",
+    "sourceRef": {
+      "image": "refs/fudewan_old_street_gt.jpg",
+      "cropBox": [
+        0.123,
+        0.421,
+        0.041,
+        0.053
+      ]
+    },
+    "recipePath": "pipeline/recipes/rainbow_pinwheel.json"
+  },
+  "observations": {
+    "evidence": "photo",
+    "sightingCount": 1,
+    "coOccursWith": [
+      "blue_owl_papercut",
+      "cedar_planks",
+      "open_sales_counter",
+      "sign_linyan_rouyan"
+    ]
+  },
+  "geometry": {
+    "triangleCount": 24,
+    "maxTriangles": 120
+  },
+  "texture": {
+    "size": 64,
+    "paletteColor": "warmTungsten",
+    "filter": "nearest",
+    "texelDensityPxPerMeter": 64,
+    "sha256": "e46e59120be562c5c7fa9da35aa8ae3956455081cfb0732fffca5ab20907aeff"
+  },
+  "prompt": "Low-poly PS1 / HD-2D retro pixel-textured game asset, crisp nearest-neighbor pixel art diffuse texture, unlit flat even lighting, no cast shadows, isolated on pure white background, southern Zhejiang historic mining village aesthetic. Subject: 七彩小风车. 风车固定在柜窗一侧，窄巷来风时小轮转得很快。 Target bounds W×H×D: 0.26 × 0.32 × 0.048 m. Palette accent: #ffbe5c."
+}

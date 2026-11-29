@@ -1,0 +1,68 @@
+{
+  "version": "1.0.0",
+  "styleVersion": "1.0.0",
+  "asset": {
+    "id": "rubble_plinth",
+    "name": "乱石基",
+    "category": "shell_mat",
+    "tier": 1,
+    "status": "approved",
+    "dims_m": [
+      1,
+      0.6,
+      0.3
+    ],
+    "pivot": "back-center",
+    "mount": "wall",
+    "collider": {
+      "type": "none",
+      "size": [
+        1,
+        0.6,
+        0.3
+      ]
+    },
+    "render": {
+      "kind": "procedural_pixel",
+      "preset": "rubble_plinth",
+      "texture": "assets/textures/rubble_plinth.png",
+      "glb": null,
+      "tint": "#ffffff",
+      "emissive": null,
+      "verbatim_text": null
+    },
+    "lore": "依坡筑屋时，乱石垒起台基，挡住坡土与雨水。",
+    "sourceRef": {
+      "image": "refs/fudewan_old_street_gt.jpg",
+      "cropBox": [
+        0.44,
+        0.29,
+        0.046,
+        0.092
+      ]
+    },
+    "recipePath": "pipeline/recipes/rubble_plinth.json"
+  },
+  "observations": {
+    "evidence": "photo",
+    "sightingCount": 1,
+    "coOccursWith": [
+      "blue_brick",
+      "bluestone_pavers",
+      "bluestone_threshold",
+      "moss_stone_planter"
+    ]
+  },
+  "geometry": {
+    "triangleCount": 12,
+    "maxTriangles": 600
+  },
+  "texture": {
+    "size": 64,
+    "paletteColor": "wetStone",
+    "filter": "nearest",
+    "texelDensityPxPerMeter": 64,
+    "sha256": "9393bc50e9aa5f2c0827370aa6d9d2c30e7dee537df67b03acf16ef1e57262ef"
+  },
+  "prompt": "Low-poly PS1 / HD-2D retro pixel-textured game asset, crisp nearest-neighbor pixel art diffuse texture, unlit flat even lighting, no cast shadows, isolated on pure white background, southern Zhejiang historic mining village aesthetic. Subject: 乱石基. 依坡筑屋时，乱石垒起台基，挡住坡土与雨水。 Target bounds W×H×D: 1 × 0.6 × 0.3 m. Palette accent: #687077."
+}

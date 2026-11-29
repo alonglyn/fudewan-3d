@@ -1,0 +1,68 @@
+{
+  "version": "1.0.0",
+  "styleVersion": "1.0.0",
+  "asset": {
+    "id": "lime_plaster",
+    "name": "斑驳石灰内墙",
+    "category": "shell_mat",
+    "tier": 1,
+    "status": "approved",
+    "dims_m": [
+      1,
+      1,
+      0.03
+    ],
+    "pivot": "back-center",
+    "mount": "wall",
+    "collider": {
+      "type": "none",
+      "size": [
+        1,
+        1,
+        0.03
+      ]
+    },
+    "render": {
+      "kind": "procedural_pixel",
+      "preset": "lime_plaster",
+      "texture": "assets/textures/lime_plaster.png",
+      "glb": null,
+      "tint": "#ffffff",
+      "emissive": null,
+      "verbatim_text": null
+    },
+    "lore": "砖墙刷灰后更亮，老屋受潮处常露出底下的粗墙。",
+    "sourceRef": {
+      "image": "refs/fudewan_old_street_gt.jpg",
+      "cropBox": [
+        0,
+        0.22,
+        0.15,
+        0.53
+      ]
+    },
+    "recipePath": "pipeline/recipes/lime_plaster.json"
+  },
+  "observations": {
+    "evidence": "context",
+    "sightingCount": 1,
+    "coOccursWith": [
+      "award_1984",
+      "bare_bulb_pendant",
+      "handwritten_menu",
+      "old_almanac"
+    ]
+  },
+  "geometry": {
+    "triangleCount": 12,
+    "maxTriangles": 600
+  },
+  "texture": {
+    "size": 64,
+    "paletteColor": "limePlaster",
+    "filter": "nearest",
+    "texelDensityPxPerMeter": 64,
+    "sha256": "c9e8a45948d5af3f9eb996fef4cfb803c376450ed0bc313e957b5725169d25fc"
+  },
+  "prompt": "Low-poly PS1 / HD-2D retro pixel-textured game asset, crisp nearest-neighbor pixel art diffuse texture, unlit flat even lighting, no cast shadows, isolated on pure white background, southern Zhejiang historic mining village aesthetic. Subject: 斑驳石灰内墙. 砖墙刷灰后更亮，老屋受潮处常露出底下的粗墙。 Target bounds W×H×D: 1 × 1 × 0.03 m. Palette accent: #d8d0bf."
+}

@@ -1,0 +1,86 @@
+{
+  "version": "1.0.0",
+  "styleVersion": "1.0.0",
+  "asset": {
+    "id": "pvc_surface_pipe",
+    "name": "青砖明装PVC水管",
+    "category": "utility",
+    "tier": 2,
+    "status": "approved",
+    "dims_m": [
+      0.12,
+      1.22,
+      0.084
+    ],
+    "pivot": "back-center",
+    "mount": "wall",
+    "collider": {
+      "type": "none",
+      "size": [
+        0.12,
+        1.22,
+        0.084
+      ]
+    },
+    "sockets": [
+      {
+        "id": "outlet",
+        "localPos": [
+          0,
+          -0.39,
+          0.084
+        ],
+        "size": [
+          0.12,
+          0.11
+        ],
+        "normal": [
+          0,
+          0,
+          1
+        ]
+      }
+    ],
+    "render": {
+      "kind": "procedural_pixel",
+      "preset": "pvc_surface_pipe",
+      "texture": "assets/textures/pvc_surface_pipe.png",
+      "glb": null,
+      "tint": "#ffffff",
+      "emissive": null,
+      "verbatim_text": null
+    },
+    "lore": "明装水管沿墙布置，在砖墙上留下另一个年代的痕迹。",
+    "sourceRef": {
+      "image": "refs/fudewan_old_street_gt.jpg",
+      "cropBox": [
+        0.226,
+        0.511,
+        0.03,
+        0.148
+      ]
+    },
+    "recipePath": "pipeline/recipes/pvc_surface_pipe.json"
+  },
+  "observations": {
+    "evidence": "photo",
+    "sightingCount": 1,
+    "coOccursWith": [
+      "blue_brick",
+      "brass_faucet",
+      "enamel_washbasin"
+    ]
+  },
+  "geometry": {
+    "triangleCount": 248,
+    "maxTriangles": 1200
+  },
+  "texture": {
+    "size": 128,
+    "paletteColor": "pvcGrey",
+    "filter": "nearest",
+    "texelDensityPxPerMeter": 64,
+    "sha256": "4bef4f5008b3e8dde43b750b6b0a6afcc64eae194c72cb00cdc52817db05b192"
+  },
+  "prompt": "Low-poly PS1 / HD-2D retro pixel-textured game asset, crisp nearest-neighbor pixel art diffuse texture, unlit flat even lighting, no cast shadows, isolated on pure white background, southern Zhejiang historic mining village aesthetic. Subject: 青砖明装PVC水管. 明装水管沿墙布置，在砖墙上留下另一个年代的痕迹。 Target bounds W×H×D: 0.12 × 1.22 × 0.084 m. Palette accent: #98a2ab."
+}

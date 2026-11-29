@@ -1,0 +1,67 @@
+{
+  "version": "1.0.0",
+  "styleVersion": "1.0.0",
+  "asset": {
+    "id": "sign_fanshan_matishong",
+    "name": "矾山马蹄松红底招牌",
+    "category": "signage",
+    "tier": 3,
+    "status": "approved",
+    "dims_m": [
+      0.94,
+      0.29,
+      0.044
+    ],
+    "pivot": "back-center",
+    "mount": "wall",
+    "collider": {
+      "type": "none",
+      "size": [
+        0.94,
+        0.29,
+        0.044
+      ]
+    },
+    "render": {
+      "kind": "pixel_sign",
+      "preset": "sign_fanshan_matishong",
+      "texture": "assets/textures/sign_fanshan_matishong.png",
+      "glb": null,
+      "tint": "#ffffff",
+      "emissive": null,
+      "verbatim_text": "矾山马蹄松"
+    },
+    "lore": "马蹄松得名于点心的轮廓，是矾山老街会顺手带走的茶点。",
+    "sourceRef": {
+      "image": "refs/fudewan_old_street_gt.jpg",
+      "cropBox": [
+        0.516,
+        0,
+        0.041,
+        0.064
+      ]
+    },
+    "recipePath": "pipeline/recipes/sign_fanshan_matishong.json"
+  },
+  "observations": {
+    "evidence": "photo",
+    "sightingCount": 1,
+    "coOccursWith": [
+      "eave_wind_chime",
+      "rain_awning",
+      "red_lantern"
+    ]
+  },
+  "geometry": {
+    "triangleCount": 12,
+    "maxTriangles": 120
+  },
+  "texture": {
+    "size": 128,
+    "paletteColor": "lanternRed",
+    "filter": "nearest",
+    "texelDensityPxPerMeter": 64,
+    "sha256": "e3416cb12655c184871b8679d5fa27401441427bbe612722a59d3791f43e5f42"
+  },
+  "prompt": "Low-poly PS1 / HD-2D retro pixel-textured game asset, crisp nearest-neighbor pixel art diffuse texture, unlit flat even lighting, no cast shadows, isolated on pure white background, southern Zhejiang historic mining village aesthetic. Subject: 矾山马蹄松红底招牌. 马蹄松得名于点心的轮廓，是矾山老街会顺手带走的茶点。 Visible inscription, transcribe verbatim: 矾山马蹄松. Target bounds W×H×D: 0.94 × 0.29 × 0.044 m. Palette accent: #cf3422."
+}

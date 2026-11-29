@@ -1,0 +1,68 @@
+{
+  "version": "1.0.0",
+  "styleVersion": "1.0.0",
+  "asset": {
+    "id": "bluestone_pavers",
+    "name": "青石板地砖",
+    "category": "shell_mat",
+    "tier": 1,
+    "status": "approved",
+    "dims_m": [
+      1,
+      0.12,
+      1
+    ],
+    "pivot": "bottom-center",
+    "mount": "floor",
+    "collider": {
+      "type": "none",
+      "size": [
+        1,
+        0.12,
+        1
+      ]
+    },
+    "render": {
+      "kind": "procedural_pixel",
+      "preset": "bluestone_pavers",
+      "texture": "assets/textures/bluestone_pavers.png",
+      "glb": null,
+      "tint": "#ffffff",
+      "emissive": null,
+      "verbatim_text": null
+    },
+    "lore": "石阶踏面被上下坡的脚步磨平，板角仍留有凿痕。",
+    "sourceRef": {
+      "image": "refs/fudewan_old_street_gt.jpg",
+      "cropBox": [
+        0.244,
+        0.543,
+        0.221,
+        0.2
+      ]
+    },
+    "recipePath": "pipeline/recipes/bluestone_pavers.json"
+  },
+  "observations": {
+    "evidence": "photo",
+    "sightingCount": 1,
+    "coOccursWith": [
+      "blue_brick",
+      "bluestone_threshold",
+      "moss_stone_planter",
+      "rubble_plinth"
+    ]
+  },
+  "geometry": {
+    "triangleCount": 12,
+    "maxTriangles": 600
+  },
+  "texture": {
+    "size": 64,
+    "paletteColor": "wetStone",
+    "filter": "nearest",
+    "texelDensityPxPerMeter": 64,
+    "sha256": "4cad2377b814fd9b5da3c4798f052b513df236cf698116fd12b8f1284e454d9f"
+  },
+  "prompt": "Low-poly PS1 / HD-2D retro pixel-textured game asset, crisp nearest-neighbor pixel art diffuse texture, unlit flat even lighting, no cast shadows, isolated on pure white background, southern Zhejiang historic mining village aesthetic. Subject: 青石板地砖. 石阶踏面被上下坡的脚步磨平，板角仍留有凿痕。 Target bounds W×H×D: 1 × 0.12 × 1 m. Palette accent: #687077."
+}

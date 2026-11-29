@@ -1,0 +1,68 @@
+{
+  "version": "1.0.0",
+  "styleVersion": "1.0.0",
+  "asset": {
+    "id": "cedar_planks",
+    "name": "老杉木板",
+    "category": "shell_mat",
+    "tier": 1,
+    "status": "approved",
+    "dims_m": [
+      1,
+      1,
+      0.06
+    ],
+    "pivot": "back-center",
+    "mount": "wall",
+    "collider": {
+      "type": "none",
+      "size": [
+        1,
+        1,
+        0.06
+      ]
+    },
+    "render": {
+      "kind": "procedural_pixel",
+      "preset": "cedar_planks",
+      "texture": "assets/textures/cedar_planks.png",
+      "glb": null,
+      "tint": "#ffffff",
+      "emissive": null,
+      "verbatim_text": null
+    },
+    "lore": "老铺杉木板呈纵向木纹，柜窗边常被手掌磨亮。",
+    "sourceRef": {
+      "image": "refs/fudewan_old_street_gt.jpg",
+      "cropBox": [
+        0.168,
+        0.21,
+        0.143,
+        0.243
+      ]
+    },
+    "recipePath": "pipeline/recipes/cedar_planks.json"
+  },
+  "observations": {
+    "evidence": "photo",
+    "sightingCount": 1,
+    "coOccursWith": [
+      "blue_owl_papercut",
+      "open_sales_counter",
+      "rainbow_pinwheel",
+      "sign_linyan_rouyan"
+    ]
+  },
+  "geometry": {
+    "triangleCount": 12,
+    "maxTriangles": 600
+  },
+  "texture": {
+    "size": 64,
+    "paletteColor": "agedTimber",
+    "filter": "nearest",
+    "texelDensityPxPerMeter": 64,
+    "sha256": "ed8de92846469a6202100180cf77d87fd4b718acb51d2f8df5ee21c96b23eb67"
+  },
+  "prompt": "Low-poly PS1 / HD-2D retro pixel-textured game asset, crisp nearest-neighbor pixel art diffuse texture, unlit flat even lighting, no cast shadows, isolated on pure white background, southern Zhejiang historic mining village aesthetic. Subject: 老杉木板. 老铺杉木板呈纵向木纹，柜窗边常被手掌磨亮。 Target bounds W×H×D: 1 × 1 × 0.06 m. Palette accent: #5a3c26."
+}

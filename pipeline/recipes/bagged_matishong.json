@@ -1,0 +1,66 @@
+{
+  "version": "1.0.0",
+  "styleVersion": "1.0.0",
+  "asset": {
+    "id": "bagged_matishong",
+    "name": "袋装马蹄松",
+    "category": "prop",
+    "tier": 3,
+    "status": "approved",
+    "dims_m": [
+      0.27,
+      0.22,
+      0.2
+    ],
+    "pivot": "bottom-center",
+    "mount": "tabletop",
+    "collider": {
+      "type": "none",
+      "size": [
+        0.27,
+        0.22,
+        0.2
+      ]
+    },
+    "render": {
+      "kind": "procedural_pixel",
+      "preset": "bagged_matishong",
+      "texture": "assets/textures/bagged_matishong.png",
+      "glb": null,
+      "tint": "#ffffff",
+      "emissive": null,
+      "verbatim_text": null
+    },
+    "lore": "出炉晾凉的马蹄松分袋装，客人路过可以带回家。",
+    "sourceRef": {
+      "image": "refs/fudewan_old_street_gt.jpg",
+      "cropBox": [
+        0,
+        0.749,
+        0.119,
+        0.103
+      ]
+    },
+    "recipePath": "pipeline/recipes/bagged_matishong.json"
+  },
+  "observations": {
+    "evidence": "photo",
+    "sightingCount": 1,
+    "coOccursWith": [
+      "drinks_shelf",
+      "nongfu_water_row"
+    ]
+  },
+  "geometry": {
+    "triangleCount": 72,
+    "maxTriangles": 120
+  },
+  "texture": {
+    "size": 64,
+    "paletteColor": "warmTungsten",
+    "filter": "nearest",
+    "texelDensityPxPerMeter": 64,
+    "sha256": "164a588303e74e5f1928b76a182041e14a48f121b0f27f8816e8e1bdc190968c"
+  },
+  "prompt": "Low-poly PS1 / HD-2D retro pixel-textured game asset, crisp nearest-neighbor pixel art diffuse texture, unlit flat even lighting, no cast shadows, isolated on pure white background, southern Zhejiang historic mining village aesthetic. Subject: 袋装马蹄松. 出炉晾凉的马蹄松分袋装，客人路过可以带回家。 Target bounds W×H×D: 0.27 × 0.22 × 0.2 m. Palette accent: #ffbe5c."
+}

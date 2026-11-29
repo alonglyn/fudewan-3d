@@ -1,0 +1,68 @@
+{
+  "version": "1.0.0",
+  "styleVersion": "1.0.0",
+  "asset": {
+    "id": "blue_owl_papercut",
+    "name": "窗棂蓝猫头鹰剪纸贴花",
+    "category": "decal",
+    "tier": 3,
+    "status": "approved",
+    "dims_m": [
+      0.31,
+      0.42,
+      0.008
+    ],
+    "pivot": "back-center",
+    "mount": "wall",
+    "collider": {
+      "type": "none",
+      "size": [
+        0.31,
+        0.42,
+        0.008
+      ]
+    },
+    "render": {
+      "kind": "pixel_card",
+      "preset": "blue_owl_papercut",
+      "texture": "assets/textures/blue_owl_papercut.png",
+      "glb": null,
+      "tint": "#ffffff",
+      "emissive": null,
+      "verbatim_text": null
+    },
+    "lore": "木窗上的蓝猫头鹰让人从整排灰褐色铺面中认出这扇窗。",
+    "sourceRef": {
+      "image": "refs/fudewan_old_street_gt.jpg",
+      "cropBox": [
+        0.074,
+        0.255,
+        0.068,
+        0.179
+      ]
+    },
+    "recipePath": "pipeline/recipes/blue_owl_papercut.json"
+  },
+  "observations": {
+    "evidence": "photo",
+    "sightingCount": 1,
+    "coOccursWith": [
+      "cedar_planks",
+      "open_sales_counter",
+      "rainbow_pinwheel",
+      "sign_linyan_rouyan"
+    ]
+  },
+  "geometry": {
+    "triangleCount": 2,
+    "maxTriangles": 120
+  },
+  "texture": {
+    "size": 64,
+    "paletteColor": "alumTeal",
+    "filter": "nearest",
+    "texelDensityPxPerMeter": 64,
+    "sha256": "e9cee37e2bd5f74d4f32e6a10e11252f2412954f28b3d31261c125539de0645b"
+  },
+  "prompt": "Low-poly PS1 / HD-2D retro pixel-textured game asset, crisp nearest-neighbor pixel art diffuse texture, unlit flat even lighting, no cast shadows, isolated on pure white background, southern Zhejiang historic mining village aesthetic. Subject: 窗棂蓝猫头鹰剪纸贴花. 木窗上的蓝猫头鹰让人从整排灰褐色铺面中认出这扇窗。 Target bounds W×H×D: 0.31 × 0.42 × 0.008 m. Palette accent: #6ba8ad."
+}

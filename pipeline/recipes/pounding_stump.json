@@ -1,0 +1,86 @@
+{
+  "version": "1.0.0",
+  "styleVersion": "1.0.0",
+  "asset": {
+    "id": "pounding_stump",
+    "name": "矾山打肉燕老木墩",
+    "category": "furniture",
+    "tier": 2,
+    "status": "approved",
+    "dims_m": [
+      0.65,
+      0.79,
+      0.62
+    ],
+    "pivot": "bottom-center",
+    "mount": "floor",
+    "collider": {
+      "type": "box",
+      "size": [
+        0.65,
+        0.79,
+        0.62
+      ]
+    },
+    "sockets": [
+      {
+        "id": "top",
+        "localPos": [
+          0,
+          0.79,
+          0
+        ],
+        "size": [
+          0.65,
+          0.62
+        ],
+        "normal": [
+          0,
+          1,
+          0
+        ]
+      }
+    ],
+    "render": {
+      "kind": "procedural_pixel",
+      "preset": "pounding_stump",
+      "texture": "assets/textures/pounding_stump.png",
+      "glb": null,
+      "tint": "#ffffff",
+      "emissive": null,
+      "verbatim_text": null
+    },
+    "lore": "矾山师傅在木墩上捶打肉泥。墩面一圈刀痕记录着反复使用的年头。",
+    "sourceRef": {
+      "image": "refs/fudewan_old_street_gt.jpg",
+      "cropBox": [
+        0,
+        0.22,
+        0.15,
+        0.53
+      ]
+    },
+    "recipePath": "pipeline/recipes/pounding_stump.json"
+  },
+  "observations": {
+    "evidence": "context",
+    "sightingCount": 1,
+    "coOccursWith": [
+      "starch_wood_tray",
+      "wooden_mallet",
+      "woven_bamboo_tray"
+    ]
+  },
+  "geometry": {
+    "triangleCount": 192,
+    "maxTriangles": 1200
+  },
+  "texture": {
+    "size": 64,
+    "paletteColor": "agedTimber",
+    "filter": "nearest",
+    "texelDensityPxPerMeter": 64,
+    "sha256": "ab6d415c90dffccc1b2aa18a45b5df33310741bc0c26428ac0170d6c41288b2a"
+  },
+  "prompt": "Low-poly PS1 / HD-2D retro pixel-textured game asset, crisp nearest-neighbor pixel art diffuse texture, unlit flat even lighting, no cast shadows, isolated on pure white background, southern Zhejiang historic mining village aesthetic. Subject: 矾山打肉燕老木墩. 矾山师傅在木墩上捶打肉泥。墩面一圈刀痕记录着反复使用的年头。 Target bounds W×H×D: 0.65 × 0.79 × 0.62 m. Palette accent: #5a3c26."
+}

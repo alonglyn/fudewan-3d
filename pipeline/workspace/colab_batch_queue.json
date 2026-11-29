@@ -1,0 +1,442 @@
+{
+  "version": "1.0.0",
+  "styleVersion": "1.0.0",
+  "mode": "seed",
+  "tasks": [
+    {
+      "assetId": "aluminum_soup_pot",
+      "engine": "Hunyuan3D-2",
+      "prompt": "Low-poly PS1 / HD-2D retro pixel-textured game asset, crisp nearest-neighbor pixel art diffuse texture, unlit flat even lighting, no cast shadows, isolated on pure white background, southern Zhejiang historic mining village aesthetic. Subject: 铝汤锅. 宽口带耳铝锅方便舀汤，常在煤球炉上温着一锅。 Target bounds W×H×D: 0.45 × 0.35 × 0.38 m. Palette accent: #98a2ab. Single object, unobstructed silhouette, three-quarter view.",
+      "negativePrompt": "people, scene background, photorealism, cast shadows, rim lighting, depth of field",
+      "sourceRef": {
+        "image": "refs/fudewan_old_street_gt.jpg",
+        "cropBox": [
+          0,
+          0.22,
+          0.15,
+          0.53
+        ]
+      },
+      "referenceImage": null,
+      "outputName": "aluminum_soup_pot.glb",
+      "parameters": {
+        "seed": 255317068,
+        "maxTriangles": 1200,
+        "dims_m": [
+          0.45,
+          0.35,
+          0.38
+        ],
+        "pivot": "bottom-center",
+        "textureSize": 64,
+        "textureFilter": "nearest"
+      }
+    },
+    {
+      "assetId": "bamboo_steamer",
+      "engine": "Hunyuan3D-2",
+      "prompt": "Low-poly PS1 / HD-2D retro pixel-textured game asset, crisp nearest-neighbor pixel art diffuse texture, unlit flat even lighting, no cast shadows, isolated on pure white background, southern Zhejiang historic mining village aesthetic. Subject: 竹蒸笼. 蒸笼叠成几层，掀开竹盖能闻到蒸汽里的竹香。 Target bounds W×H×D: 0.37 × 0.29 × 0.37 m. Palette accent: #ffbe5c. Single object, unobstructed silhouette, three-quarter view.",
+      "negativePrompt": "people, scene background, photorealism, cast shadows, rim lighting, depth of field",
+      "sourceRef": {
+        "image": "refs/fudewan_old_street_gt.jpg",
+        "cropBox": [
+          0,
+          0.22,
+          0.15,
+          0.53
+        ]
+      },
+      "referenceImage": null,
+      "outputName": "bamboo_steamer.glb",
+      "parameters": {
+        "seed": 3822646146,
+        "maxTriangles": 1200,
+        "dims_m": [
+          0.37,
+          0.29,
+          0.37
+        ],
+        "pivot": "bottom-center",
+        "textureSize": 64,
+        "textureFilter": "nearest"
+      }
+    },
+    {
+      "assetId": "brass_faucet",
+      "engine": "Hunyuan3D-2",
+      "prompt": "Low-poly PS1 / HD-2D retro pixel-textured game asset, crisp nearest-neighbor pixel art diffuse texture, unlit flat even lighting, no cast shadows, isolated on pure white background, southern Zhejiang historic mining village aesthetic. Subject: 黄铜水龙头. 小龙头供铺门口洗手淘洗，常年使用后铜面逐渐发暗。 Target bounds W×H×D: 0.11 × 0.096 × 0.18 m. Palette accent: #ffbe5c. Single object, unobstructed silhouette, three-quarter view.",
+      "negativePrompt": "people, scene background, photorealism, cast shadows, rim lighting, depth of field",
+      "sourceRef": {
+        "image": "refs/fudewan_old_street_gt.jpg",
+        "cropBox": [
+          0.15,
+          0.38,
+          0.45,
+          0.62
+        ]
+      },
+      "referenceImage": null,
+      "outputName": "brass_faucet.glb",
+      "parameters": {
+        "seed": 2592390949,
+        "maxTriangles": 1200,
+        "dims_m": [
+          0.11,
+          0.096,
+          0.18
+        ],
+        "pivot": "back-center",
+        "textureSize": 64,
+        "textureFilter": "nearest"
+      }
+    },
+    {
+      "assetId": "coal_briquette_stove",
+      "engine": "Hunyuan3D-2",
+      "prompt": "Low-poly PS1 / HD-2D retro pixel-textured game asset, crisp nearest-neighbor pixel art diffuse texture, unlit flat even lighting, no cast shadows, isolated on pure white background, southern Zhejiang historic mining village aesthetic. Subject: 煤球炉. 老式蜂窝煤炉火力平稳，合适吊着小锅慢慢煮汤。 Target bounds W×H×D: 0.58 × 0.59 × 0.56 m. Palette accent: #4a5562. Single object, unobstructed silhouette, three-quarter view.",
+      "negativePrompt": "people, scene background, photorealism, cast shadows, rim lighting, depth of field",
+      "sourceRef": {
+        "image": "refs/fudewan_old_street_gt.jpg",
+        "cropBox": [
+          0,
+          0.22,
+          0.15,
+          0.53
+        ]
+      },
+      "referenceImage": null,
+      "outputName": "coal_briquette_stove.glb",
+      "parameters": {
+        "seed": 1591224622,
+        "maxTriangles": 1200,
+        "dims_m": [
+          0.58,
+          0.59,
+          0.56
+        ],
+        "pivot": "bottom-center",
+        "textureSize": 64,
+        "textureFilter": "nearest"
+      }
+    },
+    {
+      "assetId": "drinks_shelf",
+      "engine": "Hunyuan3D-2",
+      "prompt": "Low-poly PS1 / HD-2D retro pixel-textured game asset, crisp nearest-neighbor pixel art diffuse texture, unlit flat even lighting, no cast shadows, isolated on pure white background, southern Zhejiang historic mining village aesthetic. Subject: 饮料货架. 铺面窄，瓶装饮料便紧贴店墙排上木架。 Target bounds W×H×D: 1.18 × 1.18 × 0.41 m. Palette accent: #5a3c26. Single object, unobstructed silhouette, three-quarter view.",
+      "negativePrompt": "people, scene background, photorealism, cast shadows, rim lighting, depth of field",
+      "sourceRef": {
+        "image": "refs/fudewan_old_street_gt.jpg",
+        "cropBox": [
+          0,
+          0.241,
+          0.067,
+          0.24
+        ]
+      },
+      "referenceImage": null,
+      "outputName": "drinks_shelf.glb",
+      "parameters": {
+        "seed": 196535291,
+        "maxTriangles": 1200,
+        "dims_m": [
+          1.18,
+          1.18,
+          0.41
+        ],
+        "pivot": "bottom-center",
+        "textureSize": 128,
+        "textureFilter": "nearest"
+      }
+    },
+    {
+      "assetId": "eight_immortals_table",
+      "engine": "Hunyuan3D-2",
+      "prompt": "Low-poly PS1 / HD-2D retro pixel-textured game asset, crisp nearest-neighbor pixel art diffuse texture, unlit flat even lighting, no cast shadows, isolated on pure white background, southern Zhejiang historic mining village aesthetic. Subject: 八仙木桌. 四方桌四面都可落座，乡邻围桌吃一碗热肉燕。 Target bounds W×H×D: 1.1 × 0.79 × 1.04 m. Palette accent: #5a3c26. Single object, unobstructed silhouette, three-quarter view.",
+      "negativePrompt": "people, scene background, photorealism, cast shadows, rim lighting, depth of field",
+      "sourceRef": {
+        "image": "refs/fudewan_old_street_gt.jpg",
+        "cropBox": [
+          0,
+          0.22,
+          0.15,
+          0.53
+        ]
+      },
+      "referenceImage": null,
+      "outputName": "eight_immortals_table.glb",
+      "parameters": {
+        "seed": 2993899363,
+        "maxTriangles": 1200,
+        "dims_m": [
+          1.1,
+          0.79,
+          1.04
+        ],
+        "pivot": "bottom-center",
+        "textureSize": 128,
+        "textureFilter": "nearest"
+      }
+    },
+    {
+      "assetId": "electric_meter_box",
+      "engine": "Hunyuan3D-2",
+      "prompt": "Low-poly PS1 / HD-2D retro pixel-textured game asset, crisp nearest-neighbor pixel art diffuse texture, unlit flat even lighting, no cast shadows, isolated on pure white background, southern Zhejiang historic mining village aesthetic. Subject: 电表箱. 露天表箱做成窄铁匣，抄电表时才打开。 Target bounds W×H×D: 0.27 × 0.36 × 0.14 m. Palette accent: #98a2ab. Single object, unobstructed silhouette, three-quarter view.",
+      "negativePrompt": "people, scene background, photorealism, cast shadows, rim lighting, depth of field",
+      "sourceRef": {
+        "image": "refs/fudewan_old_street_gt.jpg",
+        "cropBox": [
+          0,
+          0,
+          0.39,
+          0.89
+        ]
+      },
+      "referenceImage": null,
+      "outputName": "electric_meter_box.glb",
+      "parameters": {
+        "seed": 1338591824,
+        "maxTriangles": 1200,
+        "dims_m": [
+          0.27,
+          0.36,
+          0.14
+        ],
+        "pivot": "back-center",
+        "textureSize": 64,
+        "textureFilter": "nearest"
+      }
+    },
+    {
+      "assetId": "old_wood_bench",
+      "engine": "Hunyuan3D-2",
+      "prompt": "Low-poly PS1 / HD-2D retro pixel-textured game asset, crisp nearest-neighbor pixel art diffuse texture, unlit flat even lighting, no cast shadows, isolated on pure white background, southern Zhejiang historic mining village aesthetic. Subject: 老木长凳. 靠墙摆的长凳让客人等碗，也让挑担人坐一会儿。 Target bounds W×H×D: 1.3 × 0.43 × 0.29 m. Palette accent: #5a3c26. Single object, unobstructed silhouette, three-quarter view.",
+      "negativePrompt": "people, scene background, photorealism, cast shadows, rim lighting, depth of field",
+      "sourceRef": {
+        "image": "refs/fudewan_old_street_gt.jpg",
+        "cropBox": [
+          0,
+          0,
+          0.39,
+          0.89
+        ]
+      },
+      "referenceImage": null,
+      "outputName": "old_wood_bench.glb",
+      "parameters": {
+        "seed": 3673096949,
+        "maxTriangles": 1200,
+        "dims_m": [
+          1.3,
+          0.43,
+          0.29
+        ],
+        "pivot": "bottom-center",
+        "textureSize": 128,
+        "textureFilter": "nearest"
+      }
+    },
+    {
+      "assetId": "open_sales_counter",
+      "engine": "Hunyuan3D-2",
+      "prompt": "Low-poly PS1 / HD-2D retro pixel-textured game asset, crisp nearest-neighbor pixel art diffuse texture, unlit flat even lighting, no cast shadows, isolated on pure white background, southern Zhejiang historic mining village aesthetic. Subject: 木质敞口售卖台. 敞口木柜方便从巷子里递餐，也能让客人看见当天的点心。 Target bounds W×H×D: 1.84 × 0.96 × 0.64 m. Palette accent: #5a3c26. Single object, unobstructed silhouette, three-quarter view.",
+      "negativePrompt": "people, scene background, photorealism, cast shadows, rim lighting, depth of field",
+      "sourceRef": {
+        "image": "refs/fudewan_old_street_gt.jpg",
+        "cropBox": [
+          0,
+          0.193,
+          0.074,
+          0.48
+        ]
+      },
+      "referenceImage": null,
+      "outputName": "open_sales_counter.glb",
+      "parameters": {
+        "seed": 530998609,
+        "maxTriangles": 1200,
+        "dims_m": [
+          1.84,
+          0.96,
+          0.64
+        ],
+        "pivot": "bottom-center",
+        "textureSize": 128,
+        "textureFilter": "nearest"
+      }
+    },
+    {
+      "assetId": "pounding_stump",
+      "engine": "Hunyuan3D-2",
+      "prompt": "Low-poly PS1 / HD-2D retro pixel-textured game asset, crisp nearest-neighbor pixel art diffuse texture, unlit flat even lighting, no cast shadows, isolated on pure white background, southern Zhejiang historic mining village aesthetic. Subject: 矾山打肉燕老木墩. 矾山师傅在木墩上捶打肉泥。墩面一圈刀痕记录着反复使用的年头。 Target bounds W×H×D: 0.65 × 0.79 × 0.62 m. Palette accent: #5a3c26. Single object, unobstructed silhouette, three-quarter view.",
+      "negativePrompt": "people, scene background, photorealism, cast shadows, rim lighting, depth of field",
+      "sourceRef": {
+        "image": "refs/fudewan_old_street_gt.jpg",
+        "cropBox": [
+          0,
+          0.22,
+          0.15,
+          0.53
+        ]
+      },
+      "referenceImage": null,
+      "outputName": "pounding_stump.glb",
+      "parameters": {
+        "seed": 602375526,
+        "maxTriangles": 1200,
+        "dims_m": [
+          0.65,
+          0.79,
+          0.62
+        ],
+        "pivot": "bottom-center",
+        "textureSize": 64,
+        "textureFilter": "nearest"
+      }
+    },
+    {
+      "assetId": "pvc_surface_pipe",
+      "engine": "Hunyuan3D-2",
+      "prompt": "Low-poly PS1 / HD-2D retro pixel-textured game asset, crisp nearest-neighbor pixel art diffuse texture, unlit flat even lighting, no cast shadows, isolated on pure white background, southern Zhejiang historic mining village aesthetic. Subject: 青砖明装PVC水管. 明装水管沿墙布置，在砖墙上留下另一个年代的痕迹。 Target bounds W×H×D: 0.12 × 1.22 × 0.084 m. Palette accent: #98a2ab. Single object, unobstructed silhouette, three-quarter view.",
+      "negativePrompt": "people, scene background, photorealism, cast shadows, rim lighting, depth of field",
+      "sourceRef": {
+        "image": "refs/fudewan_old_street_gt.jpg",
+        "cropBox": [
+          0.226,
+          0.511,
+          0.03,
+          0.148
+        ]
+      },
+      "referenceImage": null,
+      "outputName": "pvc_surface_pipe.glb",
+      "parameters": {
+        "seed": 3426289935,
+        "maxTriangles": 1200,
+        "dims_m": [
+          0.12,
+          1.22,
+          0.084
+        ],
+        "pivot": "back-center",
+        "textureSize": 128,
+        "textureFilter": "nearest"
+      }
+    },
+    {
+      "assetId": "rain_awning",
+      "engine": "Hunyuan3D-2",
+      "prompt": "Low-poly PS1 / HD-2D retro pixel-textured game asset, crisp nearest-neighbor pixel art diffuse texture, unlit flat even lighting, no cast shadows, isolated on pure white background, southern Zhejiang historic mining village aesthetic. Subject: 遮雨棚. 收放的遮雨篷替门边摊位挡雨，布边会在巷风里摆动。 Target bounds W×H×D: 2.22 × 0.25 × 1.04 m. Palette accent: #5a3c26. Single object, unobstructed silhouette, three-quarter view.",
+      "negativePrompt": "people, scene background, photorealism, cast shadows, rim lighting, depth of field",
+      "sourceRef": {
+        "image": "refs/fudewan_old_street_gt.jpg",
+        "cropBox": [
+          0.414,
+          0.077,
+          0.148,
+          0.121
+        ]
+      },
+      "referenceImage": null,
+      "outputName": "rain_awning.glb",
+      "parameters": {
+        "seed": 3272916832,
+        "maxTriangles": 1200,
+        "dims_m": [
+          2.22,
+          0.25,
+          1.04
+        ],
+        "pivot": "back-center",
+        "textureSize": 128,
+        "textureFilter": "nearest"
+      }
+    },
+    {
+      "assetId": "red_lantern",
+      "engine": "Hunyuan3D-2",
+      "prompt": "Low-poly PS1 / HD-2D retro pixel-textured game asset, crisp nearest-neighbor pixel art diffuse texture, unlit flat even lighting, no cast shadows, isolated on pure white background, southern Zhejiang historic mining village aesthetic. Subject: 红灯笼. 老街檐下点红灯笼，窄巷里抬头便能辨认铺面。 Target bounds W×H×D: 0.25 × 0.41 × 0.25 m. Palette accent: #cf3422. Single object, unobstructed silhouette, three-quarter view.",
+      "negativePrompt": "people, scene background, photorealism, cast shadows, rim lighting, depth of field",
+      "sourceRef": {
+        "image": "refs/fudewan_old_street_gt.jpg",
+        "cropBox": [
+          0.406,
+          0.021,
+          0.025,
+          0.053
+        ]
+      },
+      "referenceImage": null,
+      "outputName": "red_lantern.glb",
+      "parameters": {
+        "seed": 3333011580,
+        "maxTriangles": 1200,
+        "dims_m": [
+          0.25,
+          0.41,
+          0.25
+        ],
+        "pivot": "top-center",
+        "textureSize": 64,
+        "textureFilter": "nearest"
+      }
+    },
+    {
+      "assetId": "red_plastic_stool",
+      "engine": "Hunyuan3D-2",
+      "prompt": "Low-poly PS1 / HD-2D retro pixel-textured game asset, crisp nearest-neighbor pixel art diffuse texture, unlit flat even lighting, no cast shadows, isolated on pure white background, southern Zhejiang historic mining village aesthetic. Subject: 红塑料凳. 轻便的塑料凳能摞在门后，忙时才搬到桌边。 Target bounds W×H×D: 0.36 × 0.45 × 0.34 m. Palette accent: #d93b2b. Single object, unobstructed silhouette, three-quarter view.",
+      "negativePrompt": "people, scene background, photorealism, cast shadows, rim lighting, depth of field",
+      "sourceRef": {
+        "image": "refs/fudewan_old_street_gt.jpg",
+        "cropBox": [
+          0,
+          0.22,
+          0.15,
+          0.53
+        ]
+      },
+      "referenceImage": null,
+      "outputName": "red_plastic_stool.glb",
+      "parameters": {
+        "seed": 1226835176,
+        "maxTriangles": 1200,
+        "dims_m": [
+          0.36,
+          0.45,
+          0.34
+        ],
+        "pivot": "bottom-center",
+        "textureSize": 64,
+        "textureFilter": "nearest"
+      }
+    },
+    {
+      "assetId": "woven_bamboo_tray",
+      "engine": "Hunyuan3D-2",
+      "prompt": "Low-poly PS1 / HD-2D retro pixel-textured game asset, crisp nearest-neighbor pixel art diffuse texture, unlit flat even lighting, no cast shadows, isolated on pure white background, southern Zhejiang historic mining village aesthetic. Subject: 竹编晾晒簸箕. 竹篾簸箕透气，摊开番薯粉或小食都方便。 Target bounds W×H×D: 0.49 × 0.055 × 0.44 m. Palette accent: #ffbe5c. Single object, unobstructed silhouette, three-quarter view.",
+      "negativePrompt": "people, scene background, photorealism, cast shadows, rim lighting, depth of field",
+      "sourceRef": {
+        "image": "refs/fudewan_old_street_gt.jpg",
+        "cropBox": [
+          0,
+          0,
+          0.39,
+          0.89
+        ]
+      },
+      "referenceImage": null,
+      "outputName": "woven_bamboo_tray.glb",
+      "parameters": {
+        "seed": 1939556722,
+        "maxTriangles": 1200,
+        "dims_m": [
+          0.49,
+          0.055,
+          0.44
+        ],
+        "pivot": "bottom-center",
+        "textureSize": 64,
+        "textureFilter": "nearest"
+      }
+    }
+  ]
+}

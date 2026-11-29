@@ -18,6 +18,13 @@ function ensureInit(mode) {
   return controllers[mode];
 }
 
+function syncTopbarQuickActions(mode) {
+  const gotoRouyanBtn = document.getElementById('btn-goto-rouyan');
+  if (gotoRouyanBtn) {
+    gotoRouyanBtn.classList.toggle('hidden', mode !== 'scheme-b');
+  }
+}
+
 function switchMode(nextMode) {
   if (nextMode === activeMode && controllers[activeMode]) return;
 
@@ -34,6 +41,7 @@ function switchMode(nextMode) {
   });
 
   activeMode = nextMode;
+  syncTopbarQuickActions(nextMode);
   const ctrl = ensureInit(nextMode);
   if (ctrl && typeof ctrl.setActive === 'function') {
     ctrl.setActive(true);
@@ -49,16 +57,17 @@ const hudBtn = document.getElementById('btn-toggle-hud');
 function toggleHud() {
   document.body.classList.toggle('hud-hidden');
 }
-hudBtn.addEventListener('click', toggleHud);
+hudBtn?.addEventListener('click', toggleHud);
 
 window.addEventListener('keydown', (e) => {
-  if (e.target && ['INPUT', 'TEXTAREA'].includes(e.target.tagName)) return;
+  if (e.target && ['INPUT', 'TEXTAREA', 'SELECT'].includes(e.target.tagName)) return;
   if (e.code === 'KeyH') {
     toggleHud();
   }
 });
 
-// Boot Scheme B first (immediate real-terrain GTA experience)
+// Boot Scheme B first (immediate real-terrain + walkable shop experience)
+syncTopbarQuickActions('scheme-b');
 const boot = ensureInit('scheme-b');
 if (boot && typeof boot.setActive === 'function') {
   boot.setActive(true);

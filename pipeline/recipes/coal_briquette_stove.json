@@ -1,0 +1,86 @@
+{
+  "version": "1.0.0",
+  "styleVersion": "1.0.0",
+  "asset": {
+    "id": "coal_briquette_stove",
+    "name": "煤球炉",
+    "category": "utility",
+    "tier": 2,
+    "status": "approved",
+    "dims_m": [
+      0.58,
+      0.59,
+      0.56
+    ],
+    "pivot": "bottom-center",
+    "mount": "floor",
+    "collider": {
+      "type": "box",
+      "size": [
+        0.58,
+        0.59,
+        0.56
+      ]
+    },
+    "sockets": [
+      {
+        "id": "top",
+        "localPos": [
+          0,
+          0.59,
+          0
+        ],
+        "size": [
+          0.58,
+          0.56
+        ],
+        "normal": [
+          0,
+          1,
+          0
+        ]
+      }
+    ],
+    "render": {
+      "kind": "procedural_pixel",
+      "preset": "coal_briquette_stove",
+      "texture": "assets/textures/coal_briquette_stove.png",
+      "glb": null,
+      "tint": "#ffffff",
+      "emissive": null,
+      "verbatim_text": null
+    },
+    "lore": "老式蜂窝煤炉火力平稳，合适吊着小锅慢慢煮汤。",
+    "sourceRef": {
+      "image": "refs/fudewan_old_street_gt.jpg",
+      "cropBox": [
+        0,
+        0.22,
+        0.15,
+        0.53
+      ]
+    },
+    "recipePath": "pipeline/recipes/coal_briquette_stove.json"
+  },
+  "observations": {
+    "evidence": "context",
+    "sightingCount": 1,
+    "coOccursWith": [
+      "aluminum_soup_pot",
+      "bamboo_steamer",
+      "hanging_cured_meat"
+    ]
+  },
+  "geometry": {
+    "triangleCount": 240,
+    "maxTriangles": 1200
+  },
+  "texture": {
+    "size": 64,
+    "paletteColor": "slateBlue",
+    "filter": "nearest",
+    "texelDensityPxPerMeter": 64,
+    "sha256": "278911a32687172b214dfd755c17bfad9581f9604be8ea10423660962f65a6cb"
+  },
+  "prompt": "Low-poly PS1 / HD-2D retro pixel-textured game asset, crisp nearest-neighbor pixel art diffuse texture, unlit flat even lighting, no cast shadows, isolated on pure white background, southern Zhejiang historic mining village aesthetic. Subject: 煤球炉. 老式蜂窝煤炉火力平稳，合适吊着小锅慢慢煮汤。 Target bounds W×H×D: 0.58 × 0.59 × 0.56 m. Palette accent: #4a5562."
+}

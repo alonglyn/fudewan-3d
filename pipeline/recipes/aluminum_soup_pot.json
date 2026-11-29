@@ -1,0 +1,67 @@
+{
+  "version": "1.0.0",
+  "styleVersion": "1.0.0",
+  "asset": {
+    "id": "aluminum_soup_pot",
+    "name": "铝汤锅",
+    "category": "prop",
+    "tier": 2,
+    "status": "approved",
+    "dims_m": [
+      0.45,
+      0.35,
+      0.38
+    ],
+    "pivot": "bottom-center",
+    "mount": "tabletop",
+    "collider": {
+      "type": "none",
+      "size": [
+        0.45,
+        0.35,
+        0.38
+      ]
+    },
+    "render": {
+      "kind": "procedural_pixel",
+      "preset": "aluminum_soup_pot",
+      "texture": "assets/textures/aluminum_soup_pot.png",
+      "glb": null,
+      "tint": "#ffffff",
+      "emissive": null,
+      "verbatim_text": null
+    },
+    "lore": "宽口带耳铝锅方便舀汤，常在煤球炉上温着一锅。",
+    "sourceRef": {
+      "image": "refs/fudewan_old_street_gt.jpg",
+      "cropBox": [
+        0,
+        0.22,
+        0.15,
+        0.53
+      ]
+    },
+    "recipePath": "pipeline/recipes/aluminum_soup_pot.json"
+  },
+  "observations": {
+    "evidence": "context",
+    "sightingCount": 1,
+    "coOccursWith": [
+      "bamboo_steamer",
+      "coal_briquette_stove",
+      "hanging_cured_meat"
+    ]
+  },
+  "geometry": {
+    "triangleCount": 296,
+    "maxTriangles": 1200
+  },
+  "texture": {
+    "size": 64,
+    "paletteColor": "pvcGrey",
+    "filter": "nearest",
+    "texelDensityPxPerMeter": 64,
+    "sha256": "f90349bea9f624960761383bd58ce9616c3f337471616c248a0e1f88b63837c8"
+  },
+  "prompt": "Low-poly PS1 / HD-2D retro pixel-textured game asset, crisp nearest-neighbor pixel art diffuse texture, unlit flat even lighting, no cast shadows, isolated on pure white background, southern Zhejiang historic mining village aesthetic. Subject: 铝汤锅. 宽口带耳铝锅方便舀汤，常在煤球炉上温着一锅。 Target bounds W×H×D: 0.45 × 0.35 × 0.38 m. Palette accent: #98a2ab."
+}

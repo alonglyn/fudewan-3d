@@ -1,0 +1,87 @@
+{
+  "version": "1.0.0",
+  "styleVersion": "1.0.0",
+  "asset": {
+    "id": "open_sales_counter",
+    "name": "木质敞口售卖台",
+    "category": "furniture",
+    "tier": 2,
+    "status": "approved",
+    "dims_m": [
+      1.84,
+      0.96,
+      0.64
+    ],
+    "pivot": "bottom-center",
+    "mount": "floor",
+    "collider": {
+      "type": "box",
+      "size": [
+        1.84,
+        0.96,
+        0.64
+      ]
+    },
+    "sockets": [
+      {
+        "id": "top",
+        "localPos": [
+          0,
+          0.96,
+          0
+        ],
+        "size": [
+          1.84,
+          0.64
+        ],
+        "normal": [
+          0,
+          1,
+          0
+        ]
+      }
+    ],
+    "render": {
+      "kind": "procedural_pixel",
+      "preset": "open_sales_counter",
+      "texture": "assets/textures/open_sales_counter.png",
+      "glb": null,
+      "tint": "#ffffff",
+      "emissive": null,
+      "verbatim_text": null
+    },
+    "lore": "敞口木柜方便从巷子里递餐，也能让客人看见当天的点心。",
+    "sourceRef": {
+      "image": "refs/fudewan_old_street_gt.jpg",
+      "cropBox": [
+        0,
+        0.193,
+        0.074,
+        0.48
+      ]
+    },
+    "recipePath": "pipeline/recipes/open_sales_counter.json"
+  },
+  "observations": {
+    "evidence": "photo",
+    "sightingCount": 1,
+    "coOccursWith": [
+      "blue_owl_papercut",
+      "cedar_planks",
+      "rainbow_pinwheel",
+      "sign_linyan_rouyan"
+    ]
+  },
+  "geometry": {
+    "triangleCount": 204,
+    "maxTriangles": 1200
+  },
+  "texture": {
+    "size": 128,
+    "paletteColor": "agedTimber",
+    "filter": "nearest",
+    "texelDensityPxPerMeter": 64,
+    "sha256": "3963579c980dacaf69ae548c9e41c674fd4117dd047cc671086bd4a78fe3bfa8"
+  },
+  "prompt": "Low-poly PS1 / HD-2D retro pixel-textured game asset, crisp nearest-neighbor pixel art diffuse texture, unlit flat even lighting, no cast shadows, isolated on pure white background, southern Zhejiang historic mining village aesthetic. Subject: 木质敞口售卖台. 敞口木柜方便从巷子里递餐，也能让客人看见当天的点心。 Target bounds W×H×D: 1.84 × 0.96 × 0.64 m. Palette accent: #5a3c26."
+}

@@ -1,0 +1,67 @@
+{
+  "version": "1.0.0",
+  "styleVersion": "1.0.0",
+  "asset": {
+    "id": "hanging_cured_meat",
+    "name": "悬挂腊味",
+    "category": "prop",
+    "tier": 3,
+    "status": "approved",
+    "dims_m": [
+      0.44,
+      0.51,
+      0.09
+    ],
+    "pivot": "top-center",
+    "mount": "ceiling",
+    "collider": {
+      "type": "none",
+      "size": [
+        0.44,
+        0.51,
+        0.09
+      ]
+    },
+    "render": {
+      "kind": "pixel_card",
+      "preset": "hanging_cured_meat",
+      "texture": "assets/textures/hanging_cured_meat.png",
+      "glb": null,
+      "tint": "#ffffff",
+      "emissive": null,
+      "verbatim_text": null
+    },
+    "lore": "风干腊味常挂到高处，便于通风也腾出灶台。",
+    "sourceRef": {
+      "image": "refs/fudewan_old_street_gt.jpg",
+      "cropBox": [
+        0,
+        0.22,
+        0.15,
+        0.53
+      ]
+    },
+    "recipePath": "pipeline/recipes/hanging_cured_meat.json"
+  },
+  "observations": {
+    "evidence": "context",
+    "sightingCount": 1,
+    "coOccursWith": [
+      "aluminum_soup_pot",
+      "bamboo_steamer",
+      "coal_briquette_stove"
+    ]
+  },
+  "geometry": {
+    "triangleCount": 36,
+    "maxTriangles": 120
+  },
+  "texture": {
+    "size": 64,
+    "paletteColor": "lanternRed",
+    "filter": "nearest",
+    "texelDensityPxPerMeter": 64,
+    "sha256": "e3b8279f288ae446219eaf8cf22c7b56a4fb58de892d426c6151672ee68f49a7"
+  },
+  "prompt": "Low-poly PS1 / HD-2D retro pixel-textured game asset, crisp nearest-neighbor pixel art diffuse texture, unlit flat even lighting, no cast shadows, isolated on pure white background, southern Zhejiang historic mining village aesthetic. Subject: 悬挂腊味. 风干腊味常挂到高处，便于通风也腾出灶台。 Target bounds W×H×D: 0.44 × 0.51 × 0.09 m. Palette accent: #cf3422."
+}

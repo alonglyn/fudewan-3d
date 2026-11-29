@@ -6,7 +6,14 @@
   "scripts": {
     "dev": "vite --host 127.0.0.1 --port 5173",
     "build": "vite build",
-    "preview": "vite preview --host 127.0.0.1 --port 4173"
+    "preview": "vite preview --host 127.0.0.1 --port 4173",
+    "pipeline:run": "node pipeline/run_all.mjs",
+    "pipeline:extract": "node pipeline/01_extract.mjs",
+    "pipeline:compile": "node pipeline/02_compile_gen.mjs",
+    "pipeline:qa": "node pipeline/03_normalize_qa.mjs",
+    "pipeline:solve": "node pipeline/04_solve_prefab.mjs",
+    "pipeline:validate": "node pipeline/run_all.mjs --validate",
+    "test": "node --test tests/pipeline.test.mjs"
   },
   "dependencies": {
     "@mkkellogg/gaussian-splats-3d": "^0.4.7",

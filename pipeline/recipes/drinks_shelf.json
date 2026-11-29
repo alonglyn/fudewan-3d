@@ -1,0 +1,85 @@
+{
+  "version": "1.0.0",
+  "styleVersion": "1.0.0",
+  "asset": {
+    "id": "drinks_shelf",
+    "name": "饮料货架",
+    "category": "furniture",
+    "tier": 2,
+    "status": "approved",
+    "dims_m": [
+      1.18,
+      1.18,
+      0.41
+    ],
+    "pivot": "bottom-center",
+    "mount": "floor",
+    "collider": {
+      "type": "box",
+      "size": [
+        1.18,
+        1.18,
+        0.41
+      ]
+    },
+    "sockets": [
+      {
+        "id": "top",
+        "localPos": [
+          0,
+          1.18,
+          0
+        ],
+        "size": [
+          1.18,
+          0.41
+        ],
+        "normal": [
+          0,
+          1,
+          0
+        ]
+      }
+    ],
+    "render": {
+      "kind": "procedural_pixel",
+      "preset": "drinks_shelf",
+      "texture": "assets/textures/drinks_shelf.png",
+      "glb": null,
+      "tint": "#ffffff",
+      "emissive": null,
+      "verbatim_text": null
+    },
+    "lore": "铺面窄，瓶装饮料便紧贴店墙排上木架。",
+    "sourceRef": {
+      "image": "refs/fudewan_old_street_gt.jpg",
+      "cropBox": [
+        0,
+        0.241,
+        0.067,
+        0.24
+      ]
+    },
+    "recipePath": "pipeline/recipes/drinks_shelf.json"
+  },
+  "observations": {
+    "evidence": "photo",
+    "sightingCount": 1,
+    "coOccursWith": [
+      "bagged_matishong",
+      "nongfu_water_row"
+    ]
+  },
+  "geometry": {
+    "triangleCount": 192,
+    "maxTriangles": 1200
+  },
+  "texture": {
+    "size": 128,
+    "paletteColor": "agedTimber",
+    "filter": "nearest",
+    "texelDensityPxPerMeter": 64,
+    "sha256": "8a7db841b05bdb17cde6d6577196e669672abc41eda3f333dd11f13a318e402f"
+  },
+  "prompt": "Low-poly PS1 / HD-2D retro pixel-textured game asset, crisp nearest-neighbor pixel art diffuse texture, unlit flat even lighting, no cast shadows, isolated on pure white background, southern Zhejiang historic mining village aesthetic. Subject: 饮料货架. 铺面窄，瓶装饮料便紧贴店墙排上木架。 Target bounds W×H×D: 1.18 × 1.18 × 0.41 m. Palette accent: #5a3c26."
+}

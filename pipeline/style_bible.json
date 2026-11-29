@@ -1,0 +1,27 @@
+{
+  "version": "1.0.0",
+  "styleName": "fudewan-lowpoly-pixel-v1",
+  "texelDensityPxPerMeter": 64,
+  "textureFilter": "nearest",
+  "lighting": "flat-diffuse-no-baked-shadows",
+  "palette": {
+    "slateBlue": "#4a5562",
+    "wetStone": "#687077",
+    "mossGreen": "#4c6b45",
+    "limePlaster": "#d8d0bf",
+    "agedTimber": "#5a3c26",
+    "darkTile": "#242b35",
+    "signGreen": "#246e63",
+    "lanternRed": "#cf3422",
+    "warmTungsten": "#ffbe5c",
+    "plasticRed": "#d93b2b",
+    "pvcGrey": "#98a2ab",
+    "alumTeal": "#6ba8ad"
+  },
+  "promptPrefix": "Low-poly PS1 / HD-2D retro pixel-textured game asset, crisp nearest-neighbor pixel art diffuse texture, unlit flat even lighting, no cast shadows, isolated on pure white background, southern Zhejiang historic mining village aesthetic",
+  "triBudget": {
+    "tier1_shell": 600,
+    "tier2_hero": 1200,
+    "tier3_clutter": 120
+  }
+}

@@ -1,0 +1,87 @@
+{
+  "version": "1.0.0",
+  "styleVersion": "1.0.0",
+  "asset": {
+    "id": "eight_immortals_table",
+    "name": "八仙木桌",
+    "category": "furniture",
+    "tier": 2,
+    "status": "approved",
+    "dims_m": [
+      1.1,
+      0.79,
+      1.04
+    ],
+    "pivot": "bottom-center",
+    "mount": "floor",
+    "collider": {
+      "type": "box",
+      "size": [
+        1.1,
+        0.79,
+        1.04
+      ]
+    },
+    "sockets": [
+      {
+        "id": "top",
+        "localPos": [
+          0,
+          0.79,
+          0
+        ],
+        "size": [
+          1.1,
+          1.04
+        ],
+        "normal": [
+          0,
+          1,
+          0
+        ]
+      }
+    ],
+    "render": {
+      "kind": "procedural_pixel",
+      "preset": "eight_immortals_table",
+      "texture": "assets/textures/eight_immortals_table.png",
+      "glb": null,
+      "tint": "#ffffff",
+      "emissive": null,
+      "verbatim_text": null
+    },
+    "lore": "四方桌四面都可落座，乡邻围桌吃一碗热肉燕。",
+    "sourceRef": {
+      "image": "refs/fudewan_old_street_gt.jpg",
+      "cropBox": [
+        0,
+        0.22,
+        0.15,
+        0.53
+      ]
+    },
+    "recipePath": "pipeline/recipes/eight_immortals_table.json"
+  },
+  "observations": {
+    "evidence": "context",
+    "sightingCount": 1,
+    "coOccursWith": [
+      "dented_kettle",
+      "red_plastic_stool",
+      "stacked_porcelain_bowls",
+      "vinegar_soy_bottles"
+    ]
+  },
+  "geometry": {
+    "triangleCount": 156,
+    "maxTriangles": 1200
+  },
+  "texture": {
+    "size": 128,
+    "paletteColor": "agedTimber",
+    "filter": "nearest",
+    "texelDensityPxPerMeter": 64,
+    "sha256": "0810f3938decc4f09f281c1eebd906746aa39fbfb92ca380f786fbc6d4ce5b18"
+  },
+  "prompt": "Low-poly PS1 / HD-2D retro pixel-textured game asset, crisp nearest-neighbor pixel art diffuse texture, unlit flat even lighting, no cast shadows, isolated on pure white background, southern Zhejiang historic mining village aesthetic. Subject: 八仙木桌. 四方桌四面都可落座，乡邻围桌吃一碗热肉燕。 Target bounds W×H×D: 1.1 × 0.79 × 1.04 m. Palette accent: #5a3c26."
+}

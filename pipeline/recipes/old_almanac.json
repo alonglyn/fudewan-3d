@@ -1,0 +1,68 @@
+{
+  "version": "1.0.0",
+  "styleVersion": "1.0.0",
+  "asset": {
+    "id": "old_almanac",
+    "name": "老黄历",
+    "category": "decal",
+    "tier": 3,
+    "status": "approved",
+    "dims_m": [
+      0.24,
+      0.39,
+      0.014
+    ],
+    "pivot": "back-center",
+    "mount": "wall",
+    "collider": {
+      "type": "none",
+      "size": [
+        0.24,
+        0.39,
+        0.014
+      ]
+    },
+    "render": {
+      "kind": "pixel_card",
+      "preset": "old_almanac",
+      "texture": "assets/textures/old_almanac.png",
+      "glb": null,
+      "tint": "#ffffff",
+      "emissive": null,
+      "verbatim_text": "黄历\n廿四"
+    },
+    "lore": "挂历上印着时节岁次，每日撕掉一页就能看日子。",
+    "sourceRef": {
+      "image": "refs/fudewan_old_street_gt.jpg",
+      "cropBox": [
+        0,
+        0.22,
+        0.15,
+        0.53
+      ]
+    },
+    "recipePath": "pipeline/recipes/old_almanac.json"
+  },
+  "observations": {
+    "evidence": "context",
+    "sightingCount": 1,
+    "coOccursWith": [
+      "award_1984",
+      "bare_bulb_pendant",
+      "handwritten_menu",
+      "lime_plaster"
+    ]
+  },
+  "geometry": {
+    "triangleCount": 2,
+    "maxTriangles": 120
+  },
+  "texture": {
+    "size": 128,
+    "paletteColor": "limePlaster",
+    "filter": "nearest",
+    "texelDensityPxPerMeter": 64,
+    "sha256": "61457a6ab882b76c9084a5bf8ace2662b909cdeb98fbd0e5ceac2f1d14d11089"
+  },
+  "prompt": "Low-poly PS1 / HD-2D retro pixel-textured game asset, crisp nearest-neighbor pixel art diffuse texture, unlit flat even lighting, no cast shadows, isolated on pure white background, southern Zhejiang historic mining village aesthetic. Subject: 老黄历. 挂历上印着时节岁次，每日撕掉一页就能看日子。 Visible inscription, transcribe verbatim: 黄历\n廿四. Target bounds W×H×D: 0.24 × 0.39 × 0.014 m. Palette accent: #d8d0bf."
+}

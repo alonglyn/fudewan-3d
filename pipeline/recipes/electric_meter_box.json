@@ -1,0 +1,63 @@
+{
+  "version": "1.0.0",
+  "styleVersion": "1.0.0",
+  "asset": {
+    "id": "electric_meter_box",
+    "name": "电表箱",
+    "category": "utility",
+    "tier": 2,
+    "status": "approved",
+    "dims_m": [
+      0.27,
+      0.36,
+      0.14
+    ],
+    "pivot": "back-center",
+    "mount": "wall",
+    "collider": {
+      "type": "none",
+      "size": [
+        0.27,
+        0.36,
+        0.14
+      ]
+    },
+    "render": {
+      "kind": "procedural_pixel",
+      "preset": "electric_meter_box",
+      "texture": "assets/textures/electric_meter_box.png",
+      "glb": null,
+      "tint": "#ffffff",
+      "emissive": null,
+      "verbatim_text": null
+    },
+    "lore": "露天表箱做成窄铁匣，抄电表时才打开。",
+    "sourceRef": {
+      "image": "refs/fudewan_old_street_gt.jpg",
+      "cropBox": [
+        0,
+        0,
+        0.39,
+        0.89
+      ]
+    },
+    "recipePath": "pipeline/recipes/electric_meter_box.json"
+  },
+  "observations": {
+    "evidence": "context",
+    "sightingCount": 1,
+    "coOccursWith": []
+  },
+  "geometry": {
+    "triangleCount": 92,
+    "maxTriangles": 1200
+  },
+  "texture": {
+    "size": 64,
+    "paletteColor": "pvcGrey",
+    "filter": "nearest",
+    "texelDensityPxPerMeter": 64,
+    "sha256": "aae18438587c92468b2ec7bb9fa1b26a35a3f40a577523a879bb836f065b0590"
+  },
+  "prompt": "Low-poly PS1 / HD-2D retro pixel-textured game asset, crisp nearest-neighbor pixel art diffuse texture, unlit flat even lighting, no cast shadows, isolated on pure white background, southern Zhejiang historic mining village aesthetic. Subject: 电表箱. 露天表箱做成窄铁匣，抄电表时才打开。 Target bounds W×H×D: 0.27 × 0.36 × 0.14 m. Palette accent: #98a2ab."
+}

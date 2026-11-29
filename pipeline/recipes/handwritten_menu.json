@@ -1,0 +1,68 @@
+{
+  "version": "1.0.0",
+  "styleVersion": "1.0.0",
+  "asset": {
+    "id": "handwritten_menu",
+    "name": "手写价目牌",
+    "category": "signage",
+    "tier": 3,
+    "status": "approved",
+    "dims_m": [
+      0.35,
+      0.49,
+      0.024
+    ],
+    "pivot": "back-center",
+    "mount": "wall",
+    "collider": {
+      "type": "none",
+      "size": [
+        0.35,
+        0.49,
+        0.024
+      ]
+    },
+    "render": {
+      "kind": "pixel_sign",
+      "preset": "handwritten_menu",
+      "texture": "assets/textures/handwritten_menu.png",
+      "glb": null,
+      "tint": "#ffffff",
+      "emissive": null,
+      "verbatim_text": "肉燕 12\n马蹄松 8"
+    },
+    "lore": "铺里手写的价目表列出按碗和按份卖的小食。",
+    "sourceRef": {
+      "image": "refs/fudewan_old_street_gt.jpg",
+      "cropBox": [
+        0,
+        0.22,
+        0.15,
+        0.53
+      ]
+    },
+    "recipePath": "pipeline/recipes/handwritten_menu.json"
+  },
+  "observations": {
+    "evidence": "context",
+    "sightingCount": 1,
+    "coOccursWith": [
+      "award_1984",
+      "bare_bulb_pendant",
+      "lime_plaster",
+      "old_almanac"
+    ]
+  },
+  "geometry": {
+    "triangleCount": 12,
+    "maxTriangles": 120
+  },
+  "texture": {
+    "size": 128,
+    "paletteColor": "agedTimber",
+    "filter": "nearest",
+    "texelDensityPxPerMeter": 64,
+    "sha256": "2dcfb4dc9a83d6751adc8b4e77034db11f9a0991778172d87735e3505cacf488"
+  },
+  "prompt": "Low-poly PS1 / HD-2D retro pixel-textured game asset, crisp nearest-neighbor pixel art diffuse texture, unlit flat even lighting, no cast shadows, isolated on pure white background, southern Zhejiang historic mining village aesthetic. Subject: 手写价目牌. 铺里手写的价目表列出按碗和按份卖的小食。 Visible inscription, transcribe verbatim: 肉燕 12\n马蹄松 8. Target bounds W×H×D: 0.35 × 0.49 × 0.024 m. Palette accent: #5a3c26."
+}

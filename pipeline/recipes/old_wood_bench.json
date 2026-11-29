@@ -1,0 +1,63 @@
+{
+  "version": "1.0.0",
+  "styleVersion": "1.0.0",
+  "asset": {
+    "id": "old_wood_bench",
+    "name": "老木长凳",
+    "category": "furniture",
+    "tier": 2,
+    "status": "approved",
+    "dims_m": [
+      1.3,
+      0.43,
+      0.29
+    ],
+    "pivot": "bottom-center",
+    "mount": "floor",
+    "collider": {
+      "type": "box",
+      "size": [
+        1.3,
+        0.43,
+        0.29
+      ]
+    },
+    "render": {
+      "kind": "procedural_pixel",
+      "preset": "old_wood_bench",
+      "texture": "assets/textures/old_wood_bench.png",
+      "glb": null,
+      "tint": "#ffffff",
+      "emissive": null,
+      "verbatim_text": null
+    },
+    "lore": "靠墙摆的长凳让客人等碗，也让挑担人坐一会儿。",
+    "sourceRef": {
+      "image": "refs/fudewan_old_street_gt.jpg",
+      "cropBox": [
+        0,
+        0,
+        0.39,
+        0.89
+      ]
+    },
+    "recipePath": "pipeline/recipes/old_wood_bench.json"
+  },
+  "observations": {
+    "evidence": "context",
+    "sightingCount": 1,
+    "coOccursWith": []
+  },
+  "geometry": {
+    "triangleCount": 84,
+    "maxTriangles": 1200
+  },
+  "texture": {
+    "size": 128,
+    "paletteColor": "agedTimber",
+    "filter": "nearest",
+    "texelDensityPxPerMeter": 64,
+    "sha256": "bfea62da60af5bcbdb0591ab0929045b6eedd2bd497e9bf168b271f4049ec9d5"
+  },
+  "prompt": "Low-poly PS1 / HD-2D retro pixel-textured game asset, crisp nearest-neighbor pixel art diffuse texture, unlit flat even lighting, no cast shadows, isolated on pure white background, southern Zhejiang historic mining village aesthetic. Subject: 老木长凳. 靠墙摆的长凳让客人等碗，也让挑担人坐一会儿。 Target bounds W×H×D: 1.3 × 0.43 × 0.29 m. Palette accent: #5a3c26."
+}

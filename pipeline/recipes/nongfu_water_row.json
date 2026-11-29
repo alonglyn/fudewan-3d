@@ -1,0 +1,66 @@
+{
+  "version": "1.0.0",
+  "styleVersion": "1.0.0",
+  "asset": {
+    "id": "nongfu_water_row",
+    "name": "农夫山泉矿泉水瓶排",
+    "category": "prop",
+    "tier": 3,
+    "status": "approved",
+    "dims_m": [
+      0.64,
+      0.24,
+      0.1
+    ],
+    "pivot": "bottom-center",
+    "mount": "tabletop",
+    "collider": {
+      "type": "none",
+      "size": [
+        0.64,
+        0.24,
+        0.1
+      ]
+    },
+    "render": {
+      "kind": "pixel_card",
+      "preset": "nongfu_water_row",
+      "texture": "assets/textures/nongfu_water_row.png",
+      "glb": null,
+      "tint": "#ffffff",
+      "emissive": null,
+      "verbatim_text": "农夫山泉"
+    },
+    "lore": "透明瓶和一排红瓶盖，是老铺柜窗里的日常陈列。",
+    "sourceRef": {
+      "image": "refs/fudewan_old_street_gt.jpg",
+      "cropBox": [
+        0,
+        0.392,
+        0.056,
+        0.097
+      ]
+    },
+    "recipePath": "pipeline/recipes/nongfu_water_row.json"
+  },
+  "observations": {
+    "evidence": "photo",
+    "sightingCount": 1,
+    "coOccursWith": [
+      "bagged_matishong",
+      "drinks_shelf"
+    ]
+  },
+  "geometry": {
+    "triangleCount": 36,
+    "maxTriangles": 120
+  },
+  "texture": {
+    "size": 128,
+    "paletteColor": "pvcGrey",
+    "filter": "nearest",
+    "texelDensityPxPerMeter": 64,
+    "sha256": "346fcb4de89206be1a43ca19bb4ece9f5eafc82b6145d0da13dbd33a94aca176"
+  },
+  "prompt": "Low-poly PS1 / HD-2D retro pixel-textured game asset, crisp nearest-neighbor pixel art diffuse texture, unlit flat even lighting, no cast shadows, isolated on pure white background, southern Zhejiang historic mining village aesthetic. Subject: 农夫山泉矿泉水瓶排. 透明瓶和一排红瓶盖，是老铺柜窗里的日常陈列。 Visible inscription, transcribe verbatim: 农夫山泉. Target bounds W×H×D: 0.64 × 0.24 × 0.1 m. Palette accent: #98a2ab."
+}

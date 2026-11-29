@@ -1,0 +1,67 @@
+{
+  "version": "1.0.0",
+  "styleVersion": "1.0.0",
+  "asset": {
+    "id": "enamel_washbasin",
+    "name": "搪瓷洗手盆",
+    "category": "utility",
+    "tier": 3,
+    "status": "approved",
+    "dims_m": [
+      0.32,
+      0.115,
+      0.3
+    ],
+    "pivot": "bottom-center",
+    "mount": "floor",
+    "collider": {
+      "type": "box",
+      "size": [
+        0.32,
+        0.115,
+        0.3
+      ]
+    },
+    "render": {
+      "kind": "procedural_pixel",
+      "preset": "enamel_washbasin",
+      "texture": "assets/textures/enamel_washbasin.png",
+      "glb": null,
+      "tint": "#ffffff",
+      "emissive": null,
+      "verbatim_text": null
+    },
+    "lore": "浅口搪瓷盆放在水管下，蓝边掉瓷处露出铁胎。",
+    "sourceRef": {
+      "image": "refs/fudewan_old_street_gt.jpg",
+      "cropBox": [
+        0.15,
+        0.38,
+        0.45,
+        0.62
+      ]
+    },
+    "recipePath": "pipeline/recipes/enamel_washbasin.json"
+  },
+  "observations": {
+    "evidence": "context",
+    "sightingCount": 1,
+    "coOccursWith": [
+      "blue_brick",
+      "brass_faucet",
+      "pvc_surface_pipe"
+    ]
+  },
+  "geometry": {
+    "triangleCount": 96,
+    "maxTriangles": 120
+  },
+  "texture": {
+    "size": 64,
+    "paletteColor": "alumTeal",
+    "filter": "nearest",
+    "texelDensityPxPerMeter": 64,
+    "sha256": "53fbdfb2c1273e3e487766d131eb5f39fe117b45f7b1df793335fe1e71963dfe"
+  },
+  "prompt": "Low-poly PS1 / HD-2D retro pixel-textured game asset, crisp nearest-neighbor pixel art diffuse texture, unlit flat even lighting, no cast shadows, isolated on pure white background, southern Zhejiang historic mining village aesthetic. Subject: 搪瓷洗手盆. 浅口搪瓷盆放在水管下，蓝边掉瓷处露出铁胎。 Target bounds W×H×D: 0.32 × 0.115 × 0.3 m. Palette accent: #6ba8ad."
+}

@@ -1,0 +1,68 @@
+{
+  "version": "1.0.0",
+  "styleVersion": "1.0.0",
+  "asset": {
+    "id": "bare_bulb_pendant",
+    "name": "老铺钨丝灯",
+    "category": "utility",
+    "tier": 3,
+    "status": "approved",
+    "dims_m": [
+      0.16,
+      0.24,
+      0.16
+    ],
+    "pivot": "top-center",
+    "mount": "ceiling",
+    "collider": {
+      "type": "none",
+      "size": [
+        0.16,
+        0.24,
+        0.16
+      ]
+    },
+    "render": {
+      "kind": "procedural_pixel",
+      "preset": "bare_bulb_pendant",
+      "texture": "assets/textures/bare_bulb_pendant.png",
+      "glb": null,
+      "tint": "#ffffff",
+      "emissive": "#ffbe5c",
+      "verbatim_text": null
+    },
+    "lore": "木梁下吊一盏暖灯，照亮晚间的柜面。",
+    "sourceRef": {
+      "image": "refs/fudewan_old_street_gt.jpg",
+      "cropBox": [
+        0,
+        0.22,
+        0.15,
+        0.53
+      ]
+    },
+    "recipePath": "pipeline/recipes/bare_bulb_pendant.json"
+  },
+  "observations": {
+    "evidence": "context",
+    "sightingCount": 1,
+    "coOccursWith": [
+      "award_1984",
+      "handwritten_menu",
+      "lime_plaster",
+      "old_almanac"
+    ]
+  },
+  "geometry": {
+    "triangleCount": 64,
+    "maxTriangles": 120
+  },
+  "texture": {
+    "size": 64,
+    "paletteColor": "warmTungsten",
+    "filter": "nearest",
+    "texelDensityPxPerMeter": 64,
+    "sha256": "2a036bc50e95d96ca56c5f887d0a4ff59ac04dc8ef9dbbfa8af70b2bd22b8b95"
+  },
+  "prompt": "Low-poly PS1 / HD-2D retro pixel-textured game asset, crisp nearest-neighbor pixel art diffuse texture, unlit flat even lighting, no cast shadows, isolated on pure white background, southern Zhejiang historic mining village aesthetic. Subject: 老铺钨丝灯. 木梁下吊一盏暖灯，照亮晚间的柜面。 Target bounds W×H×D: 0.16 × 0.24 × 0.16 m. Palette accent: #ffbe5c."
+}

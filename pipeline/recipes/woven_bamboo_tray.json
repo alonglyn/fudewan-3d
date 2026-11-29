@@ -1,0 +1,67 @@
+{
+  "version": "1.0.0",
+  "styleVersion": "1.0.0",
+  "asset": {
+    "id": "woven_bamboo_tray",
+    "name": "竹编晾晒簸箕",
+    "category": "prop",
+    "tier": 2,
+    "status": "approved",
+    "dims_m": [
+      0.49,
+      0.055,
+      0.44
+    ],
+    "pivot": "bottom-center",
+    "mount": "tabletop",
+    "collider": {
+      "type": "none",
+      "size": [
+        0.49,
+        0.055,
+        0.44
+      ]
+    },
+    "render": {
+      "kind": "procedural_pixel",
+      "preset": "woven_bamboo_tray",
+      "texture": "assets/textures/woven_bamboo_tray.png",
+      "glb": null,
+      "tint": "#ffffff",
+      "emissive": null,
+      "verbatim_text": null
+    },
+    "lore": "竹篾簸箕透气，摊开番薯粉或小食都方便。",
+    "sourceRef": {
+      "image": "refs/fudewan_old_street_gt.jpg",
+      "cropBox": [
+        0,
+        0,
+        0.39,
+        0.89
+      ]
+    },
+    "recipePath": "pipeline/recipes/woven_bamboo_tray.json"
+  },
+  "observations": {
+    "evidence": "context",
+    "sightingCount": 1,
+    "coOccursWith": [
+      "pounding_stump",
+      "starch_wood_tray",
+      "wooden_mallet"
+    ]
+  },
+  "geometry": {
+    "triangleCount": 160,
+    "maxTriangles": 1200
+  },
+  "texture": {
+    "size": 64,
+    "paletteColor": "warmTungsten",
+    "filter": "nearest",
+    "texelDensityPxPerMeter": 64,
+    "sha256": "c5dd96a7acbd300a3ad32bd5cd686c3581a49bd66b9ea1bac2195d831ab7e069"
+  },
+  "prompt": "Low-poly PS1 / HD-2D retro pixel-textured game asset, crisp nearest-neighbor pixel art diffuse texture, unlit flat even lighting, no cast shadows, isolated on pure white background, southern Zhejiang historic mining village aesthetic. Subject: 竹编晾晒簸箕. 竹篾簸箕透气，摊开番薯粉或小食都方便。 Target bounds W×H×D: 0.49 × 0.055 × 0.44 m. Palette accent: #ffbe5c."
+}

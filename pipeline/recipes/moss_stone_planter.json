@@ -1,0 +1,68 @@
+{
+  "version": "1.0.0",
+  "styleVersion": "1.0.0",
+  "asset": {
+    "id": "moss_stone_planter",
+    "name": "青苔石盆栽",
+    "category": "foliage",
+    "tier": 3,
+    "status": "approved",
+    "dims_m": [
+      0.34,
+      0.43,
+      0.3
+    ],
+    "pivot": "bottom-center",
+    "mount": "floor",
+    "collider": {
+      "type": "box",
+      "size": [
+        0.34,
+        0.43,
+        0.3
+      ]
+    },
+    "render": {
+      "kind": "procedural_pixel",
+      "preset": "moss_stone_planter",
+      "texture": "assets/textures/moss_stone_planter.png",
+      "glb": null,
+      "tint": "#ffffff",
+      "emissive": null,
+      "verbatim_text": null
+    },
+    "lore": "背阴石盆留住水气，细叶和青苔从盆沿探出。",
+    "sourceRef": {
+      "image": "refs/fudewan_old_street_gt.jpg",
+      "cropBox": [
+        0.342,
+        0.479,
+        0.032,
+        0.064
+      ]
+    },
+    "recipePath": "pipeline/recipes/moss_stone_planter.json"
+  },
+  "observations": {
+    "evidence": "photo",
+    "sightingCount": 1,
+    "coOccursWith": [
+      "blue_brick",
+      "bluestone_pavers",
+      "bluestone_threshold",
+      "rubble_plinth"
+    ]
+  },
+  "geometry": {
+    "triangleCount": 96,
+    "maxTriangles": 120
+  },
+  "texture": {
+    "size": 64,
+    "paletteColor": "mossGreen",
+    "filter": "nearest",
+    "texelDensityPxPerMeter": 64,
+    "sha256": "b0de52a05e0a0d478faf3a56721f448a7a8e1a348d6ea8f5cbdf39f795ce82b8"
+  },
+  "prompt": "Low-poly PS1 / HD-2D retro pixel-textured game asset, crisp nearest-neighbor pixel art diffuse texture, unlit flat even lighting, no cast shadows, isolated on pure white background, southern Zhejiang historic mining village aesthetic. Subject: 青苔石盆栽. 背阴石盆留住水气，细叶和青苔从盆沿探出。 Target bounds W×H×D: 0.34 × 0.43 × 0.3 m. Palette accent: #4c6b45."
+}

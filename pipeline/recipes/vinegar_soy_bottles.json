@@ -1,0 +1,68 @@
+{
+  "version": "1.0.0",
+  "styleVersion": "1.0.0",
+  "asset": {
+    "id": "vinegar_soy_bottles",
+    "name": "醋瓶酱油瓶",
+    "category": "prop",
+    "tier": 3,
+    "status": "approved",
+    "dims_m": [
+      0.25,
+      0.22,
+      0.12
+    ],
+    "pivot": "bottom-center",
+    "mount": "tabletop",
+    "collider": {
+      "type": "none",
+      "size": [
+        0.25,
+        0.22,
+        0.12
+      ]
+    },
+    "render": {
+      "kind": "procedural_pixel",
+      "preset": "vinegar_soy_bottles",
+      "texture": "assets/textures/vinegar_soy_bottles.png",
+      "glb": null,
+      "tint": "#ffffff",
+      "emissive": null,
+      "verbatim_text": null
+    },
+    "lore": "矾山肉燕上桌时可以按口味添醋，深色瓶里另装酱油。",
+    "sourceRef": {
+      "image": "refs/fudewan_old_street_gt.jpg",
+      "cropBox": [
+        0,
+        0.22,
+        0.15,
+        0.53
+      ]
+    },
+    "recipePath": "pipeline/recipes/vinegar_soy_bottles.json"
+  },
+  "observations": {
+    "evidence": "context",
+    "sightingCount": 1,
+    "coOccursWith": [
+      "dented_kettle",
+      "eight_immortals_table",
+      "red_plastic_stool",
+      "stacked_porcelain_bowls"
+    ]
+  },
+  "geometry": {
+    "triangleCount": 112,
+    "maxTriangles": 120
+  },
+  "texture": {
+    "size": 64,
+    "paletteColor": "agedTimber",
+    "filter": "nearest",
+    "texelDensityPxPerMeter": 64,
+    "sha256": "0a576362ad1b00af348bd774086e2ea2c1610778063c2bb424702bdc32452f9f"
+  },
+  "prompt": "Low-poly PS1 / HD-2D retro pixel-textured game asset, crisp nearest-neighbor pixel art diffuse texture, unlit flat even lighting, no cast shadows, isolated on pure white background, southern Zhejiang historic mining village aesthetic. Subject: 醋瓶酱油瓶. 矾山肉燕上桌时可以按口味添醋，深色瓶里另装酱油。 Target bounds W×H×D: 0.25 × 0.22 × 0.12 m. Palette accent: #5a3c26."
+}

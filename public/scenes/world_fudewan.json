@@ -1,0 +1,85 @@
+{
+  "version": "1.0.0",
+  "id": "world_fudewan",
+  "name": "矾山福德湾",
+  "pois": [
+    {
+      "id": "gate",
+      "name": "福德湾老街入口",
+      "position": [
+        0.9,
+        0,
+        66
+      ],
+      "desc": "沿鸡笼山石阶进入砖木民居和矿工老铺相邻的老街。"
+    },
+    {
+      "id": "rouyan",
+      "name": "非遗肉燕与老茶馆",
+      "position": [
+        4.5,
+        0,
+        22
+      ],
+      "desc": "老街中段可见矾山肉燕、马蹄松饼和古村茶馆。"
+    },
+    {
+      "id": "slogan",
+      "name": "老街石阶与年代标语墙",
+      "position": [
+        -4.2,
+        0,
+        -18
+      ],
+      "desc": "顺着山势砌筑的石阶与挡土墙把坡地聚落连在一起。"
+    },
+    {
+      "id": "furnace",
+      "name": "古代炼矾炉灶遗址",
+      "position": [
+        -36,
+        0,
+        -32
+      ],
+      "desc": "矾矿石煅烧、风化、煎煮和结晶的工艺在这里留下痕迹。"
+    },
+    {
+      "id": "mine",
+      "name": "鸡笼山古矿硐口",
+      "position": [
+        26,
+        0,
+        -36
+      ],
+      "desc": "从山腰可以看到老硐入口和运矿通道。"
+    },
+    {
+      "id": "pavilion",
+      "name": "鸡笼山高处观景台",
+      "position": [
+        4,
+        0,
+        -86
+      ],
+      "desc": "登上凉亭可回望青瓦民居与矾山一带的矿业遗迹。"
+    }
+  ],
+  "plotStamps": [
+    {
+      "id": "rouyan_shop_plot",
+      "prefabId": "rouyan_shop",
+      "prefabPath": "scenes/prefabs/rouyan_shop.json",
+      "poiId": "rouyan",
+      "position": [
+        4.5,
+        0,
+        22
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ]
+    }
+  ]
+}

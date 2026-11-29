@@ -1,0 +1,71 @@
+{
+  "version": "1.0.0",
+  "styleVersion": "1.0.0",
+  "asset": {
+    "id": "blue_brick",
+    "name": "青砖墙",
+    "category": "shell_mat",
+    "tier": 1,
+    "status": "approved",
+    "dims_m": [
+      1,
+      1,
+      0.18
+    ],
+    "pivot": "back-center",
+    "mount": "wall",
+    "collider": {
+      "type": "none",
+      "size": [
+        1,
+        1,
+        0.18
+      ]
+    },
+    "render": {
+      "kind": "procedural_pixel",
+      "preset": "blue_brick",
+      "texture": "assets/textures/blue_brick.png",
+      "glb": null,
+      "tint": "#ffffff",
+      "emissive": null,
+      "verbatim_text": null
+    },
+    "lore": "灰蓝青砖以错缝砌筑，雨后巷墙颜色更深。",
+    "sourceRef": {
+      "image": "refs/fudewan_old_street_gt.jpg",
+      "cropBox": [
+        0.16,
+        0.46,
+        0.12,
+        0.18
+      ]
+    },
+    "recipePath": "pipeline/recipes/blue_brick.json"
+  },
+  "observations": {
+    "evidence": "photo",
+    "sightingCount": 1,
+    "coOccursWith": [
+      "bluestone_pavers",
+      "bluestone_threshold",
+      "brass_faucet",
+      "enamel_washbasin",
+      "moss_stone_planter",
+      "pvc_surface_pipe",
+      "rubble_plinth"
+    ]
+  },
+  "geometry": {
+    "triangleCount": 12,
+    "maxTriangles": 600
+  },
+  "texture": {
+    "size": 64,
+    "paletteColor": "slateBlue",
+    "filter": "nearest",
+    "texelDensityPxPerMeter": 64,
+    "sha256": "350443d043d3aca2e4e9dc8b18d7c82b3aa24e0e2063f9517c7b9d5c90d3a5f2"
+  },
+  "prompt": "Low-poly PS1 / HD-2D retro pixel-textured game asset, crisp nearest-neighbor pixel art diffuse texture, unlit flat even lighting, no cast shadows, isolated on pure white background, southern Zhejiang historic mining village aesthetic. Subject: 青砖墙. 灰蓝青砖以错缝砌筑，雨后巷墙颜色更深。 Target bounds W×H×D: 1 × 1 × 0.18 m. Palette accent: #4a5562."
+}

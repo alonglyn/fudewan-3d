@@ -1,0 +1,67 @@
+{
+  "version": "1.0.0",
+  "styleVersion": "1.0.0",
+  "asset": {
+    "id": "wooden_mallet",
+    "name": "肉燕木槌",
+    "category": "prop",
+    "tier": 3,
+    "status": "approved",
+    "dims_m": [
+      0.37,
+      0.1,
+      0.14
+    ],
+    "pivot": "bottom-center",
+    "mount": "tabletop",
+    "collider": {
+      "type": "none",
+      "size": [
+        0.37,
+        0.1,
+        0.14
+      ]
+    },
+    "render": {
+      "kind": "procedural_pixel",
+      "preset": "wooden_mallet",
+      "texture": "assets/textures/wooden_mallet.png",
+      "glb": null,
+      "tint": "#ffffff",
+      "emissive": null,
+      "verbatim_text": null
+    },
+    "lore": "木槌反复捶打肉泥，使肉燕皮能擀得薄而有韧性。",
+    "sourceRef": {
+      "image": "refs/fudewan_old_street_gt.jpg",
+      "cropBox": [
+        0,
+        0.22,
+        0.15,
+        0.53
+      ]
+    },
+    "recipePath": "pipeline/recipes/wooden_mallet.json"
+  },
+  "observations": {
+    "evidence": "context",
+    "sightingCount": 1,
+    "coOccursWith": [
+      "pounding_stump",
+      "starch_wood_tray",
+      "woven_bamboo_tray"
+    ]
+  },
+  "geometry": {
+    "triangleCount": 72,
+    "maxTriangles": 120
+  },
+  "texture": {
+    "size": 64,
+    "paletteColor": "agedTimber",
+    "filter": "nearest",
+    "texelDensityPxPerMeter": 64,
+    "sha256": "19e67f09df26a5a094e5c9890380480f04fad92dd8f890956c9efc744e6c4fa1"
+  },
+  "prompt": "Low-poly PS1 / HD-2D retro pixel-textured game asset, crisp nearest-neighbor pixel art diffuse texture, unlit flat even lighting, no cast shadows, isolated on pure white background, southern Zhejiang historic mining village aesthetic. Subject: 肉燕木槌. 木槌反复捶打肉泥，使肉燕皮能擀得薄而有韧性。 Target bounds W×H×D: 0.37 × 0.1 × 0.14 m. Palette accent: #5a3c26."
+}

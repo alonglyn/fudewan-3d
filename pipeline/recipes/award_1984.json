@@ -1,0 +1,68 @@
+{
+  "version": "1.0.0",
+  "styleVersion": "1.0.0",
+  "asset": {
+    "id": "award_1984",
+    "name": "1984年矾矿先进个人奖状",
+    "category": "decal",
+    "tier": 3,
+    "status": "approved",
+    "dims_m": [
+      0.45,
+      0.32,
+      0.009
+    ],
+    "pivot": "back-center",
+    "mount": "wall",
+    "collider": {
+      "type": "none",
+      "size": [
+        0.45,
+        0.32,
+        0.009
+      ]
+    },
+    "render": {
+      "kind": "pixel_card",
+      "preset": "award_1984",
+      "texture": "assets/textures/award_1984.png",
+      "glb": null,
+      "tint": "#ffffff",
+      "emissive": null,
+      "verbatim_text": "1984年矾矿先进个人"
+    },
+    "lore": "墙上的奖状保留了矾矿职工受到嘉奖的年代记忆。",
+    "sourceRef": {
+      "image": "refs/fudewan_old_street_gt.jpg",
+      "cropBox": [
+        0,
+        0.22,
+        0.15,
+        0.53
+      ]
+    },
+    "recipePath": "pipeline/recipes/award_1984.json"
+  },
+  "observations": {
+    "evidence": "context",
+    "sightingCount": 1,
+    "coOccursWith": [
+      "bare_bulb_pendant",
+      "handwritten_menu",
+      "lime_plaster",
+      "old_almanac"
+    ]
+  },
+  "geometry": {
+    "triangleCount": 2,
+    "maxTriangles": 120
+  },
+  "texture": {
+    "size": 128,
+    "paletteColor": "limePlaster",
+    "filter": "nearest",
+    "texelDensityPxPerMeter": 64,
+    "sha256": "670ad0eb3cf5d112c101027b2deee25c2ee958a9eb9c3e43846f4ffe816b2e78"
+  },
+  "prompt": "Low-poly PS1 / HD-2D retro pixel-textured game asset, crisp nearest-neighbor pixel art diffuse texture, unlit flat even lighting, no cast shadows, isolated on pure white background, southern Zhejiang historic mining village aesthetic. Subject: 1984年矾矿先进个人奖状. 墙上的奖状保留了矾矿职工受到嘉奖的年代记忆。 Visible inscription, transcribe verbatim: 1984年矾矿先进个人. Target bounds W×H×D: 0.45 × 0.32 × 0.009 m. Palette accent: #d8d0bf."
+}

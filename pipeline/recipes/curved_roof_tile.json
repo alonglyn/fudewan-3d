@@ -1,0 +1,63 @@
+{
+  "version": "1.0.0",
+  "styleVersion": "1.0.0",
+  "asset": {
+    "id": "curved_roof_tile",
+    "name": "小青瓦",
+    "category": "shell_mat",
+    "tier": 1,
+    "status": "approved",
+    "dims_m": [
+      1,
+      0.15,
+      1
+    ],
+    "pivot": "bottom-center",
+    "mount": "floor",
+    "collider": {
+      "type": "none",
+      "size": [
+        1,
+        0.15,
+        1
+      ]
+    },
+    "render": {
+      "kind": "procedural_pixel",
+      "preset": "curved_roof_tile",
+      "texture": "assets/textures/curved_roof_tile.png",
+      "glb": null,
+      "tint": "#ffffff",
+      "emissive": null,
+      "verbatim_text": null
+    },
+    "lore": "屋面以小青瓦搭叠接缝，屋檐把雨水引向石巷。",
+    "sourceRef": {
+      "image": "refs/fudewan_old_street_gt.jpg",
+      "cropBox": [
+        0.29,
+        0,
+        0.45,
+        0.32
+      ]
+    },
+    "recipePath": "pipeline/recipes/curved_roof_tile.json"
+  },
+  "observations": {
+    "evidence": "context",
+    "sightingCount": 1,
+    "coOccursWith": []
+  },
+  "geometry": {
+    "triangleCount": 24,
+    "maxTriangles": 600
+  },
+  "texture": {
+    "size": 64,
+    "paletteColor": "darkTile",
+    "filter": "nearest",
+    "texelDensityPxPerMeter": 64,
+    "sha256": "e9a7ddd3f820a80a48181840683b4e622cdb592d4d360ea3d4595d6499092219"
+  },
+  "prompt": "Low-poly PS1 / HD-2D retro pixel-textured game asset, crisp nearest-neighbor pixel art diffuse texture, unlit flat even lighting, no cast shadows, isolated on pure white background, southern Zhejiang historic mining village aesthetic. Subject: 小青瓦. 屋面以小青瓦搭叠接缝，屋檐把雨水引向石巷。 Target bounds W×H×D: 1 × 0.15 × 1 m. Palette accent: #242b35."
+}

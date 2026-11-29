@@ -1,0 +1,67 @@
+{
+  "version": "1.0.0",
+  "styleVersion": "1.0.0",
+  "asset": {
+    "id": "brass_faucet",
+    "name": "黄铜水龙头",
+    "category": "utility",
+    "tier": 2,
+    "status": "approved",
+    "dims_m": [
+      0.11,
+      0.096,
+      0.18
+    ],
+    "pivot": "back-center",
+    "mount": "pipe",
+    "collider": {
+      "type": "none",
+      "size": [
+        0.11,
+        0.096,
+        0.18
+      ]
+    },
+    "render": {
+      "kind": "procedural_pixel",
+      "preset": "brass_faucet",
+      "texture": "assets/textures/brass_faucet.png",
+      "glb": null,
+      "tint": "#ffffff",
+      "emissive": null,
+      "verbatim_text": null
+    },
+    "lore": "小龙头供铺门口洗手淘洗，常年使用后铜面逐渐发暗。",
+    "sourceRef": {
+      "image": "refs/fudewan_old_street_gt.jpg",
+      "cropBox": [
+        0.15,
+        0.38,
+        0.45,
+        0.62
+      ]
+    },
+    "recipePath": "pipeline/recipes/brass_faucet.json"
+  },
+  "observations": {
+    "evidence": "context",
+    "sightingCount": 1,
+    "coOccursWith": [
+      "blue_brick",
+      "enamel_washbasin",
+      "pvc_surface_pipe"
+    ]
+  },
+  "geometry": {
+    "triangleCount": 192,
+    "maxTriangles": 1200
+  },
+  "texture": {
+    "size": 64,
+    "paletteColor": "warmTungsten",
+    "filter": "nearest",
+    "texelDensityPxPerMeter": 64,
+    "sha256": "b3b81bef617765bc8b76742923eec63b56c9c9e72ccfc7a895e945ece7b2ffd1"
+  },
+  "prompt": "Low-poly PS1 / HD-2D retro pixel-textured game asset, crisp nearest-neighbor pixel art diffuse texture, unlit flat even lighting, no cast shadows, isolated on pure white background, southern Zhejiang historic mining village aesthetic. Subject: 黄铜水龙头. 小龙头供铺门口洗手淘洗，常年使用后铜面逐渐发暗。 Target bounds W×H×D: 0.11 × 0.096 × 0.18 m. Palette accent: #ffbe5c."
+}

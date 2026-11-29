@@ -1,0 +1,68 @@
+{
+  "version": "1.0.0",
+  "styleVersion": "1.0.0",
+  "asset": {
+    "id": "bluestone_threshold",
+    "name": "青石门槛",
+    "category": "prop",
+    "tier": 3,
+    "status": "approved",
+    "dims_m": [
+      1.46,
+      0.075,
+      0.34
+    ],
+    "pivot": "bottom-center",
+    "mount": "floor",
+    "collider": {
+      "type": "box",
+      "size": [
+        1.46,
+        0.075,
+        0.34
+      ]
+    },
+    "render": {
+      "kind": "procedural_pixel",
+      "preset": "bluestone_threshold",
+      "texture": "assets/textures/bluestone_threshold.png",
+      "glb": null,
+      "tint": "#ffffff",
+      "emissive": null,
+      "verbatim_text": null
+    },
+    "lore": "一条整石压在门口，棱边被进出铺子的鞋底磨圆。",
+    "sourceRef": {
+      "image": "refs/fudewan_old_street_gt.jpg",
+      "cropBox": [
+        0,
+        0,
+        0.39,
+        0.89
+      ]
+    },
+    "recipePath": "pipeline/recipes/bluestone_threshold.json"
+  },
+  "observations": {
+    "evidence": "context",
+    "sightingCount": 1,
+    "coOccursWith": [
+      "blue_brick",
+      "bluestone_pavers",
+      "moss_stone_planter",
+      "rubble_plinth"
+    ]
+  },
+  "geometry": {
+    "triangleCount": 12,
+    "maxTriangles": 120
+  },
+  "texture": {
+    "size": 128,
+    "paletteColor": "wetStone",
+    "filter": "nearest",
+    "texelDensityPxPerMeter": 64,
+    "sha256": "d3ac6809f0b2d9f7cf2d60fd79c8f7bc10a825a038bd84ac17c4da909c47b5bd"
+  },
+  "prompt": "Low-poly PS1 / HD-2D retro pixel-textured game asset, crisp nearest-neighbor pixel art diffuse texture, unlit flat even lighting, no cast shadows, isolated on pure white background, southern Zhejiang historic mining village aesthetic. Subject: 青石门槛. 一条整石压在门口，棱边被进出铺子的鞋底磨圆。 Target bounds W×H×D: 1.46 × 0.075 × 0.34 m. Palette accent: #687077."
+}

@@ -1,0 +1,68 @@
+{
+  "version": "1.0.0",
+  "styleVersion": "1.0.0",
+  "asset": {
+    "id": "red_plastic_stool",
+    "name": "红塑料凳",
+    "category": "furniture",
+    "tier": 2,
+    "status": "approved",
+    "dims_m": [
+      0.36,
+      0.45,
+      0.34
+    ],
+    "pivot": "bottom-center",
+    "mount": "floor",
+    "collider": {
+      "type": "box",
+      "size": [
+        0.36,
+        0.45,
+        0.34
+      ]
+    },
+    "render": {
+      "kind": "procedural_pixel",
+      "preset": "red_plastic_stool",
+      "texture": "assets/textures/red_plastic_stool.png",
+      "glb": null,
+      "tint": "#ffffff",
+      "emissive": null,
+      "verbatim_text": null
+    },
+    "lore": "轻便的塑料凳能摞在门后，忙时才搬到桌边。",
+    "sourceRef": {
+      "image": "refs/fudewan_old_street_gt.jpg",
+      "cropBox": [
+        0,
+        0.22,
+        0.15,
+        0.53
+      ]
+    },
+    "recipePath": "pipeline/recipes/red_plastic_stool.json"
+  },
+  "observations": {
+    "evidence": "context",
+    "sightingCount": 1,
+    "coOccursWith": [
+      "dented_kettle",
+      "eight_immortals_table",
+      "stacked_porcelain_bowls",
+      "vinegar_soy_bottles"
+    ]
+  },
+  "geometry": {
+    "triangleCount": 116,
+    "maxTriangles": 1200
+  },
+  "texture": {
+    "size": 64,
+    "paletteColor": "plasticRed",
+    "filter": "nearest",
+    "texelDensityPxPerMeter": 64,
+    "sha256": "cf6b5afc7b7389a42a4485e746062d3db7c22cb8f8b959f474e8d3f2d7b46ee5"
+  },
+  "prompt": "Low-poly PS1 / HD-2D retro pixel-textured game asset, crisp nearest-neighbor pixel art diffuse texture, unlit flat even lighting, no cast shadows, isolated on pure white background, southern Zhejiang historic mining village aesthetic. Subject: 红塑料凳. 轻便的塑料凳能摞在门后，忙时才搬到桌边。 Target bounds W×H×D: 0.36 × 0.45 × 0.34 m. Palette accent: #d93b2b."
+}

@@ -1,0 +1,63 @@
+{
+  "version": "1.0.0",
+  "styleVersion": "1.0.0",
+  "asset": {
+    "id": "door_god_print",
+    "name": "门神贴画",
+    "category": "decal",
+    "tier": 3,
+    "status": "approved",
+    "dims_m": [
+      0.19,
+      0.42,
+      0.008
+    ],
+    "pivot": "back-center",
+    "mount": "wall",
+    "collider": {
+      "type": "none",
+      "size": [
+        0.19,
+        0.42,
+        0.008
+      ]
+    },
+    "render": {
+      "kind": "pixel_card",
+      "preset": "door_god_print",
+      "texture": "assets/textures/door_god_print.png",
+      "glb": null,
+      "tint": "#ffffff",
+      "emissive": null,
+      "verbatim_text": null
+    },
+    "lore": "年节贴红底门神，旧画褪色后仍留着门柱上的红印。",
+    "sourceRef": {
+      "image": "refs/fudewan_old_street_gt.jpg",
+      "cropBox": [
+        0,
+        0,
+        0.39,
+        0.89
+      ]
+    },
+    "recipePath": "pipeline/recipes/door_god_print.json"
+  },
+  "observations": {
+    "evidence": "context",
+    "sightingCount": 1,
+    "coOccursWith": []
+  },
+  "geometry": {
+    "triangleCount": 2,
+    "maxTriangles": 120
+  },
+  "texture": {
+    "size": 64,
+    "paletteColor": "lanternRed",
+    "filter": "nearest",
+    "texelDensityPxPerMeter": 64,
+    "sha256": "182798026fca2acae6dcf338c92a9db862ba3578352c453558de6943c0d59b1d"
+  },
+  "prompt": "Low-poly PS1 / HD-2D retro pixel-textured game asset, crisp nearest-neighbor pixel art diffuse texture, unlit flat even lighting, no cast shadows, isolated on pure white background, southern Zhejiang historic mining village aesthetic. Subject: 门神贴画. 年节贴红底门神，旧画褪色后仍留着门柱上的红印。 Target bounds W×H×D: 0.19 × 0.42 × 0.008 m. Palette accent: #cf3422."
+}

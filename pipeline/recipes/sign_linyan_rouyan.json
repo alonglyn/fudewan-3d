@@ -1,0 +1,68 @@
+{
+  "version": "1.0.0",
+  "styleVersion": "1.0.0",
+  "asset": {
+    "id": "sign_linyan_rouyan",
+    "name": "林燕肉燕绿底竖招",
+    "category": "signage",
+    "tier": 3,
+    "status": "approved",
+    "dims_m": [
+      0.32,
+      1.04,
+      0.065
+    ],
+    "pivot": "back-center",
+    "mount": "wall",
+    "collider": {
+      "type": "none",
+      "size": [
+        0.32,
+        1.04,
+        0.065
+      ]
+    },
+    "render": {
+      "kind": "pixel_sign",
+      "preset": "sign_linyan_rouyan",
+      "texture": "assets/textures/sign_linyan_rouyan.png",
+      "glb": null,
+      "tint": "#ffffff",
+      "emissive": null,
+      "verbatim_text": "林燕肉燕"
+    },
+    "lore": "绿底竖牌高挂临街，沿石阶上来就看得到店号。",
+    "sourceRef": {
+      "image": "refs/fudewan_old_street_gt.jpg",
+      "cropBox": [
+        0.235,
+        0,
+        0.087,
+        0.208
+      ]
+    },
+    "recipePath": "pipeline/recipes/sign_linyan_rouyan.json"
+  },
+  "observations": {
+    "evidence": "photo",
+    "sightingCount": 1,
+    "coOccursWith": [
+      "blue_owl_papercut",
+      "cedar_planks",
+      "open_sales_counter",
+      "rainbow_pinwheel"
+    ]
+  },
+  "geometry": {
+    "triangleCount": 12,
+    "maxTriangles": 120
+  },
+  "texture": {
+    "size": 128,
+    "paletteColor": "signGreen",
+    "filter": "nearest",
+    "texelDensityPxPerMeter": 64,
+    "sha256": "b4c6b4e8e42fb3315eafd6810c799f01b18636b80425fdb2db4fddb25a12fa9c"
+  },
+  "prompt": "Low-poly PS1 / HD-2D retro pixel-textured game asset, crisp nearest-neighbor pixel art diffuse texture, unlit flat even lighting, no cast shadows, isolated on pure white background, southern Zhejiang historic mining village aesthetic. Subject: 林燕肉燕绿底竖招. 绿底竖牌高挂临街，沿石阶上来就看得到店号。 Visible inscription, transcribe verbatim: 林燕肉燕. Target bounds W×H×D: 0.32 × 1.04 × 0.065 m. Palette accent: #246e63."
+}

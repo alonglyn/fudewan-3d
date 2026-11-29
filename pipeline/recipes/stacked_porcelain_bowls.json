@@ -1,0 +1,68 @@
+{
+  "version": "1.0.0",
+  "styleVersion": "1.0.0",
+  "asset": {
+    "id": "stacked_porcelain_bowls",
+    "name": "堆叠瓷碗",
+    "category": "prop",
+    "tier": 3,
+    "status": "approved",
+    "dims_m": [
+      0.2,
+      0.18,
+      0.2
+    ],
+    "pivot": "bottom-center",
+    "mount": "tabletop",
+    "collider": {
+      "type": "none",
+      "size": [
+        0.2,
+        0.18,
+        0.2
+      ]
+    },
+    "render": {
+      "kind": "procedural_pixel",
+      "preset": "stacked_porcelain_bowls",
+      "texture": "assets/textures/stacked_porcelain_bowls.png",
+      "glb": null,
+      "tint": "#ffffff",
+      "emissive": null,
+      "verbatim_text": null
+    },
+    "lore": "青边瓷碗摞好备在手边，午间一忙就一只只拿下来。",
+    "sourceRef": {
+      "image": "refs/fudewan_old_street_gt.jpg",
+      "cropBox": [
+        0,
+        0.22,
+        0.15,
+        0.53
+      ]
+    },
+    "recipePath": "pipeline/recipes/stacked_porcelain_bowls.json"
+  },
+  "observations": {
+    "evidence": "context",
+    "sightingCount": 1,
+    "coOccursWith": [
+      "dented_kettle",
+      "eight_immortals_table",
+      "red_plastic_stool",
+      "vinegar_soy_bottles"
+    ]
+  },
+  "geometry": {
+    "triangleCount": 112,
+    "maxTriangles": 120
+  },
+  "texture": {
+    "size": 64,
+    "paletteColor": "limePlaster",
+    "filter": "nearest",
+    "texelDensityPxPerMeter": 64,
+    "sha256": "b29a49d52af0da917ef0ae06dcdb9ddd0a81455637daf0dba0ad8ebb381df65a"
+  },
+  "prompt": "Low-poly PS1 / HD-2D retro pixel-textured game asset, crisp nearest-neighbor pixel art diffuse texture, unlit flat even lighting, no cast shadows, isolated on pure white background, southern Zhejiang historic mining village aesthetic. Subject: 堆叠瓷碗. 青边瓷碗摞好备在手边，午间一忙就一只只拿下来。 Target bounds W×H×D: 0.2 × 0.18 × 0.2 m. Palette accent: #d8d0bf."
+}

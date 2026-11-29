@@ -1,0 +1,67 @@
+{
+  "version": "1.0.0",
+  "styleVersion": "1.0.0",
+  "asset": {
+    "id": "bamboo_steamer",
+    "name": "竹蒸笼",
+    "category": "prop",
+    "tier": 2,
+    "status": "approved",
+    "dims_m": [
+      0.37,
+      0.29,
+      0.37
+    ],
+    "pivot": "bottom-center",
+    "mount": "tabletop",
+    "collider": {
+      "type": "none",
+      "size": [
+        0.37,
+        0.29,
+        0.37
+      ]
+    },
+    "render": {
+      "kind": "procedural_pixel",
+      "preset": "bamboo_steamer",
+      "texture": "assets/textures/bamboo_steamer.png",
+      "glb": null,
+      "tint": "#ffffff",
+      "emissive": null,
+      "verbatim_text": null
+    },
+    "lore": "蒸笼叠成几层，掀开竹盖能闻到蒸汽里的竹香。",
+    "sourceRef": {
+      "image": "refs/fudewan_old_street_gt.jpg",
+      "cropBox": [
+        0,
+        0.22,
+        0.15,
+        0.53
+      ]
+    },
+    "recipePath": "pipeline/recipes/bamboo_steamer.json"
+  },
+  "observations": {
+    "evidence": "context",
+    "sightingCount": 1,
+    "coOccursWith": [
+      "aluminum_soup_pot",
+      "coal_briquette_stove",
+      "hanging_cured_meat"
+    ]
+  },
+  "geometry": {
+    "triangleCount": 196,
+    "maxTriangles": 1200
+  },
+  "texture": {
+    "size": 64,
+    "paletteColor": "warmTungsten",
+    "filter": "nearest",
+    "texelDensityPxPerMeter": 64,
+    "sha256": "3de896d715897cb3f9fa9c4c60b2f6a75d6e208d0ed103008ebc31b3b9cc75f7"
+  },
+  "prompt": "Low-poly PS1 / HD-2D retro pixel-textured game asset, crisp nearest-neighbor pixel art diffuse texture, unlit flat even lighting, no cast shadows, isolated on pure white background, southern Zhejiang historic mining village aesthetic. Subject: 竹蒸笼. 蒸笼叠成几层，掀开竹盖能闻到蒸汽里的竹香。 Target bounds W×H×D: 0.37 × 0.29 × 0.37 m. Palette accent: #ffbe5c."
+}

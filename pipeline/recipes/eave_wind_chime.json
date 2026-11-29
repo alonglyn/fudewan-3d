@@ -1,0 +1,67 @@
+{
+  "version": "1.0.0",
+  "styleVersion": "1.0.0",
+  "asset": {
+    "id": "eave_wind_chime",
+    "name": "檐下风铃",
+    "category": "prop",
+    "tier": 3,
+    "status": "approved",
+    "dims_m": [
+      0.13,
+      0.25,
+      0.13
+    ],
+    "pivot": "top-center",
+    "mount": "eave",
+    "collider": {
+      "type": "none",
+      "size": [
+        0.13,
+        0.25,
+        0.13
+      ]
+    },
+    "render": {
+      "kind": "procedural_pixel",
+      "preset": "eave_wind_chime",
+      "texture": "assets/textures/eave_wind_chime.png",
+      "glb": null,
+      "tint": "#ffffff",
+      "emissive": null,
+      "verbatim_text": null
+    },
+    "lore": "风从石阶往上走，檐下铜片碰撞会发出轻响。",
+    "sourceRef": {
+      "image": "refs/fudewan_old_street_gt.jpg",
+      "cropBox": [
+        0.29,
+        0,
+        0.45,
+        0.32
+      ]
+    },
+    "recipePath": "pipeline/recipes/eave_wind_chime.json"
+  },
+  "observations": {
+    "evidence": "context",
+    "sightingCount": 1,
+    "coOccursWith": [
+      "rain_awning",
+      "red_lantern",
+      "sign_fanshan_matishong"
+    ]
+  },
+  "geometry": {
+    "triangleCount": 84,
+    "maxTriangles": 120
+  },
+  "texture": {
+    "size": 64,
+    "paletteColor": "alumTeal",
+    "filter": "nearest",
+    "texelDensityPxPerMeter": 64,
+    "sha256": "a456bac86023fc86e3975796a81b52262dc0bebb3a7a561f0b56c8ef8116931c"
+  },
+  "prompt": "Low-poly PS1 / HD-2D retro pixel-textured game asset, crisp nearest-neighbor pixel art diffuse texture, unlit flat even lighting, no cast shadows, isolated on pure white background, southern Zhejiang historic mining village aesthetic. Subject: 檐下风铃. 风从石阶往上走，檐下铜片碰撞会发出轻响。 Target bounds W×H×D: 0.13 × 0.25 × 0.13 m. Palette accent: #6ba8ad."
+}

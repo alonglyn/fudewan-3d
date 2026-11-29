@@ -1,0 +1,86 @@
+{
+  "version": "1.0.0",
+  "styleVersion": "1.0.0",
+  "asset": {
+    "id": "rain_awning",
+    "name": "遮雨棚",
+    "category": "utility",
+    "tier": 2,
+    "status": "approved",
+    "dims_m": [
+      2.22,
+      0.25,
+      1.04
+    ],
+    "pivot": "back-center",
+    "mount": "wall",
+    "collider": {
+      "type": "none",
+      "size": [
+        2.22,
+        0.25,
+        1.04
+      ]
+    },
+    "sockets": [
+      {
+        "id": "underside",
+        "localPos": [
+          0,
+          -0.125,
+          0.52
+        ],
+        "size": [
+          2.22,
+          1.04
+        ],
+        "normal": [
+          0,
+          -1,
+          0
+        ]
+      }
+    ],
+    "render": {
+      "kind": "procedural_pixel",
+      "preset": "rain_awning",
+      "texture": "assets/textures/rain_awning.png",
+      "glb": null,
+      "tint": "#ffffff",
+      "emissive": null,
+      "verbatim_text": null
+    },
+    "lore": "收放的遮雨篷替门边摊位挡雨，布边会在巷风里摆动。",
+    "sourceRef": {
+      "image": "refs/fudewan_old_street_gt.jpg",
+      "cropBox": [
+        0.414,
+        0.077,
+        0.148,
+        0.121
+      ]
+    },
+    "recipePath": "pipeline/recipes/rain_awning.json"
+  },
+  "observations": {
+    "evidence": "photo",
+    "sightingCount": 1,
+    "coOccursWith": [
+      "eave_wind_chime",
+      "red_lantern",
+      "sign_fanshan_matishong"
+    ]
+  },
+  "geometry": {
+    "triangleCount": 104,
+    "maxTriangles": 1200
+  },
+  "texture": {
+    "size": 128,
+    "paletteColor": "agedTimber",
+    "filter": "nearest",
+    "texelDensityPxPerMeter": 64,
+    "sha256": "a4f851d841a325e3e72c17f8d62131f98278c54751ba163685dd639bc0df32cb"
+  },
+  "prompt": "Low-poly PS1 / HD-2D retro pixel-textured game asset, crisp nearest-neighbor pixel art diffuse texture, unlit flat even lighting, no cast shadows, isolated on pure white background, southern Zhejiang historic mining village aesthetic. Subject: 遮雨棚. 收放的遮雨篷替门边摊位挡雨，布边会在巷风里摆动。 Target bounds W×H×D: 2.22 × 0.25 × 1.04 m. Palette accent: #5a3c26."
+}
