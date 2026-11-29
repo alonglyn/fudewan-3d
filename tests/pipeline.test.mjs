@@ -12,7 +12,7 @@ import {
 } from '../pipeline/lib/schema.mjs';
 import { auditPrefab, PREFAB, WORLD } from '../pipeline/04_solve_prefab.mjs';
 import { CATALOG } from '../pipeline/03_normalize_qa.mjs';
-import config, { createDevApi } from '../vite.config.mjs';
+import config, { createDevApi, patchGaussianSplatsNonShared } from '../vite.config.mjs';
 
 const STYLE = 'pipeline/style_bible.json';
 const magic = Buffer.from([137, 80, 78, 71, 13, 10, 26, 10]);
@@ -382,4 +382,20 @@ test('guard: dev save-prefab rejects overlapping layout before writing files and
   assert.match(res.body.error, /布局校验未通过/);
   assert.equal(await readFile(path.join(root, PREFAB), 'utf8'), originalRaw, 'overlapping save must not overwrite prefab');
   await assert.rejects(readFile(path.join(root, 'pipeline/workspace/prefab_overrides/rouyan_shop.json')), { code: 'ENOENT' });
+});
+
+test('guard: gaussian-splats-3d patch enforces non-shared WASM and surfaces worker errors', async () => {
+  const source = await readFile(
+    path.join(ROOT, 'node_modules/@mkkellogg/gaussian-splats-3d/build/gaussian-splats-3d.module.js'),
+    'utf8',
+  );
+  const patched = patchGaussianSplatsNonShared(source);
+  assert.match(patched, /shared:\s*Boolean\(useSharedMemory\)/);
+  assert.doesNotMatch(patched, /new WebAssembly\.Memory\(\{[\s\S]*?shared:\s*true/);
+  assert.match(
+    patched,
+    /if\s*\(!useSharedMemory\)\s*\{\s*sourceWasm\s*=\s*enableSIMDInSort\s*\?\s*SorterWasmNonShared\s*:\s*SorterWasmNoSIMDNonShared;/,
+  );
+  assert.match(patched, /this\.sortWorker\.onerror\s*=/);
+  assert.match(patched, /e\.data\s*&&\s*e\.data\.sortError/);
 });

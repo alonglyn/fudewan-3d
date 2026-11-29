@@ -6,6 +6,175 @@ import { isId, isObject, STATUS, validateCatalog, writeAtomic } from './pipeline
 
 const MAX_BODY_BYTES = 5 * 1024 * 1024;
 
+function replaceExact(source, target, replacement, label) {
+  if (!source.includes(target)) {
+    throw new Error(`patchGaussianSplatsNonShared anchor not found: ${label}`);
+  }
+  return source.replace(target, replacement);
+}
+
+/**
+ * Patches `@mkkellogg/gaussian-splats-3d` so `sharedMemoryForWorkers: false` works
+ * on non-COOP/COEP hosts (such as GitHub Pages) by never requesting shared WASM memory
+ * or shared-memory WASM binaries, and surfacing worker init errors instead of hanging.
+ */
+export function patchGaussianSplatsNonShared(code) {
+  let out = code;
+
+  out = replaceExact(
+    out,
+    `    let sourceWasm = SorterWasm;
+
+    // iOS makes choosing the right WebAssembly configuration tricky :(
+    const iOSSemVer = isIOS() ? getIOSSemever() : null;
+    if (!enableSIMDInSort && !useSharedMemory) {
+        sourceWasm = SorterWasmNoSIMD;
+        // Testing on various devices has shown that even when shared memory is disabled, the WASM module with shared
+        // memory can still be used most of the time -- the exception seems to be iOS devices below 16.4
+        if (iOSSemVer && iOSSemVer.major <= 16 && iOSSemVer.minor < 4) {
+            sourceWasm = SorterWasmNoSIMDNonShared;
+        }
+    } else if (!enableSIMDInSort) {
+        sourceWasm = SorterWasmNoSIMD;
+    } else if (!useSharedMemory) {
+        // Same issue with shared memory as above on iOS devices
+        if (iOSSemVer && iOSSemVer.major <= 16 && iOSSemVer.minor < 4) {
+            sourceWasm = SorterWasmNonShared;
+        }
+    }`,
+    `    let sourceWasm = SorterWasm;
+    if (!useSharedMemory) {
+        sourceWasm = enableSIMDInSort ? SorterWasmNonShared : SorterWasmNoSIMDNonShared;
+    } else if (!enableSIMDInSort) {
+        sourceWasm = SorterWasmNoSIMD;
+    }`,
+    'createSortWorker WASM selection',
+  );
+
+  out = replaceExact(
+    out,
+    `            const sorterWasmImport = {
+                module: {},
+                env: {
+                    memory: new WebAssembly.Memory({
+                        initial: totalPagesRequired,
+                        maximum: totalPagesRequired,
+                        shared: true,
+                    }),
+                }
+            };
+            WebAssembly.compile(sorterWasmBytes)
+            .then((wasmModule) => {
+                return WebAssembly.instantiate(wasmModule, sorterWasmImport);
+            })`,
+    `            let sorterWasmImport;
+            try {
+                sorterWasmImport = {
+                    module: {},
+                    env: {
+                        memory: new WebAssembly.Memory({
+                            initial: totalPagesRequired,
+                            maximum: totalPagesRequired,
+                            shared: Boolean(useSharedMemory),
+                        }),
+                    }
+                };
+            } catch (err) {
+                self.postMessage({ sortError: String(err && err.message ? err.message : err) });
+                return;
+            }
+            WebAssembly.compile(sorterWasmBytes)
+            .then((wasmModule) => {
+                return WebAssembly.instantiate(wasmModule, sorterWasmImport);
+            })`,
+    'sortWorker WebAssembly.Memory shared flag',
+  );
+
+  out = replaceExact(
+    out,
+    `                } else {
+                    self.postMessage({
+                        'sortSetupPhase1Complete': true
+                    });
+                }
+            });`,
+    `                } else {
+                    self.postMessage({
+                        'sortSetupPhase1Complete': true
+                    });
+                }
+            })
+            .catch((err) => {
+                self.postMessage({ sortError: String(err && err.message ? err.message : err) });
+            });`,
+    'sortWorker instantiate catch',
+  );
+
+  out = replaceExact(
+    out,
+    `    setupSortWorker(splatMesh) {
+        if (this.isDisposingOrDisposed()) return;
+        return new Promise((resolve) => {
+            const DistancesArrayType = this.integerBasedSort ? Int32Array : Float32Array;
+            const splatCount = splatMesh.getSplatCount();
+            const maxSplatCount = splatMesh.getMaxSplatCount();
+            this.sortWorker = createSortWorker(maxSplatCount, this.sharedMemoryForWorkers, this.enableSIMDInSort,
+                                               this.integerBasedSort, this.splatMesh.dynamicMode, this.splatSortDistanceMapPrecision);
+            this.sortWorker.onmessage = (e) => {`,
+    `    setupSortWorker(splatMesh) {
+        if (this.isDisposingOrDisposed()) return;
+        return new Promise((resolve, reject) => {
+            const DistancesArrayType = this.integerBasedSort ? Int32Array : Float32Array;
+            const splatCount = splatMesh.getSplatCount();
+            const maxSplatCount = splatMesh.getMaxSplatCount();
+            this.sortWorker = createSortWorker(maxSplatCount, this.sharedMemoryForWorkers, this.enableSIMDInSort,
+                                               this.integerBasedSort, this.splatMesh.dynamicMode, this.splatSortDistanceMapPrecision);
+            this.sortWorker.onerror = (err) => reject(new Error(err?.message || '3DGS sort worker error'));
+            this.sortWorker.onmessage = (e) => {
+                if (e.data && e.data.sortError) {
+                    reject(new Error(e.data.sortError));
+                    return;
+                }`,
+    'setupSortWorker error propagation',
+  );
+
+  out = replaceExact(
+    out,
+    `            this.splatRenderReady = false;
+            return new Promise((resolve) => {`,
+    `            this.splatRenderReady = false;
+            return new Promise((resolve, reject) => {`,
+    'addSplatBuffers reject signature',
+  );
+
+  out = replaceExact(
+    out,
+    `                                    this.runAfterNextSort.push(() => {
+                                        removeSplatProcessingTask();
+                                        resolve();
+                                    });
+                                }
+                            });
+                        });`,
+    `                                    this.runAfterNextSort.push(() => {
+                                        removeSplatProcessingTask();
+                                        resolve();
+                                    });
+                                }
+                            }).catch((err) => {
+                                removeSplatProcessingTask();
+                                reject(err);
+                            });
+                        }).catch((err) => {
+                            removeSplatProcessingTask();
+                            reject(err);
+                        });`,
+    'addSplatBuffers sortWorkerSetupPromise catch',
+  );
+
+  return out;
+}
+
 function reply(res, status, data) {
   res.writeHead(status, { 'Content-Type': 'application/json; charset=utf-8', 'Cache-Control': 'no-store' });
   res.end(JSON.stringify(data));
@@ -143,13 +312,25 @@ export default defineConfig({
     port: 5173,
   },
   optimizeDeps: {
-    include: ['three', '@mkkellogg/gaussian-splats-3d'],
+    include: ['three'],
+    exclude: ['@mkkellogg/gaussian-splats-3d'],
   },
-  plugins: [{
-    name: 'fudewan-dev-api',
-    apply: 'serve',
-    configureServer(server) {
-      return () => server.middlewares.use(createDevApi(server.config.root, server.config.logger));
+  plugins: [
+    {
+      name: 'patch-gaussian-splats-nonshared-wasm',
+      transform(code, id) {
+        if (id.includes('gaussian-splats-3d')) {
+          return { code: patchGaussianSplatsNonShared(code), map: null };
+        }
+        return null;
+      },
     },
-  }],
+    {
+      name: 'fudewan-dev-api',
+      apply: 'serve',
+      configureServer(server) {
+        return () => server.middlewares.use(createDevApi(server.config.root, server.config.logger));
+      },
+    },
+  ],
 });

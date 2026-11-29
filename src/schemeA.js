@@ -57,6 +57,8 @@ export function initSchemeA(container) {
   let currentPresets = DEFAULT_FALLBACK_PRESETS;
   let currentZoneKey = null;
   let builtinZones = [];
+  let loadSeq = 0;
+  let activeAbort = null;
   const customZones = [];
 
   const statusEl = document.getElementById('a-status');
@@ -105,7 +107,7 @@ export function initSchemeA(container) {
     applySplatTransform();
   }
 
-  function recreateViewer() {
+  function recreateViewer({ enableSIMDInSort = true } = {}) {
     if (splatViewer) {
       scene.remove(splatViewer);
       try {
@@ -118,6 +120,7 @@ export function initSchemeA(container) {
     splatViewer = new GaussianSplats3D.DropInViewer({
       gpuAcceleratedSort: false,
       sharedMemoryForWorkers: false,
+      enableSIMDInSort,
       dynamicScene: false,
       sphericalHarmonicsDegree: 0,
       splatRenderMode: GaussianSplats3D.SplatRenderMode.ThreeD,
@@ -133,12 +136,52 @@ export function initSchemeA(container) {
     return GaussianSplats3D.SceneFormat.Ply;
   }
 
+  async function fetchArrayBufferWithProgress(url, signal, onProgress) {
+    const res = await fetch(url, { signal });
+    if (!res.ok) throw new Error(`HTTP ${res.status}`);
+    if (!res.body || typeof res.body.getReader !== 'function') {
+      return await res.arrayBuffer();
+    }
+    const rawLength = res.headers.get('Content-Length');
+    const totalBytes = rawLength ? parseInt(rawLength, 10) : 0;
+    const reader = res.body.getReader();
+    const chunks = [];
+    let loadedBytes = 0;
+    while (true) {
+      const { value, done } = await reader.read();
+      if (done) break;
+      chunks.push(value);
+      loadedBytes += value.byteLength;
+      if (onProgress) onProgress(loadedBytes, totalBytes);
+    }
+    const merged = new Uint8Array(loadedBytes);
+    let offset = 0;
+    for (const chunk of chunks) {
+      merged.set(chunk, offset);
+      offset += chunk.byteLength;
+    }
+    return merged.buffer;
+  }
+
+  function parseSplatBuffer(arrayBuffer, format) {
+    if (format === GaussianSplats3D.SceneFormat.Splat) {
+      return GaussianSplats3D.SplatLoader.loadFromFileData(arrayBuffer, 1, 0, true);
+    }
+    if (format === GaussianSplats3D.SceneFormat.KSplat) {
+      return GaussianSplats3D.KSplatLoader.loadFromFileData(arrayBuffer);
+    }
+    return GaussianSplats3D.PlyLoader.loadFromFileData(arrayBuffer, 1, 0, true, 0);
+  }
+
   async function loadSplatSource(url, label, format, presets = null, orient = 'normal') {
+    if (activeAbort) activeAbort.abort();
+    const controller = new AbortController();
+    activeAbort = controller;
+    const mySeq = ++loadSeq;
+
     setAutoTour(false);
-    statusEl.textContent = `加载 ${label}…`;
+    statusEl.textContent = `下载 ${label}…`;
     statusEl.className = 'status-pill warn';
-    recreateViewer();
-    setOrientMode(orient);
     if (presets) {
       currentPresets = presets;
       setCameraView(presets.mid.pos, presets.mid.look);
@@ -146,24 +189,49 @@ export function initSchemeA(container) {
         b.classList.toggle('active', b.dataset.view === 'mid');
       });
     }
-    let tempBlobUrl = null;
+
     try {
-      let targetUrl = url;
-      if (!String(url).startsWith('blob:')) {
-        const res = await fetch(url);
-        if (!res.ok) throw new Error(`HTTP ${res.status}`);
-        const blob = await res.blob();
-        tempBlobUrl = URL.createObjectURL(blob);
-        targetUrl = tempBlobUrl;
-      }
-      await splatViewer.addSplatScene(targetUrl, {
-        format,
-        splatAlphaRemovalThreshold: 1,
-        showLoadingUI: false,
-        position: [0, 0, 0],
-        rotation: [0, 0, 0, 1],
-        scale: [1, 1, 1],
+      const arrayBuffer = await fetchArrayBufferWithProgress(url, controller.signal, (loadedBytes, totalBytes) => {
+        if (mySeq !== loadSeq) return;
+        const loadedMB = (loadedBytes / 1048576).toFixed(1);
+        if (totalBytes > 0 && loadedBytes <= totalBytes) {
+          const totalMB = (totalBytes / 1048576).toFixed(1);
+          statusEl.textContent = `下载 ${label}… ${loadedMB} / ${totalMB} MB`;
+        } else {
+          statusEl.textContent = `下载 ${label}… ${loadedMB} MB`;
+        }
       });
+      if (mySeq !== loadSeq) return;
+
+      statusEl.textContent = '解析 3DGS 点云…';
+      const splatBuffer = await parseSplatBuffer(arrayBuffer, format);
+      if (mySeq !== loadSeq) return;
+
+      statusEl.textContent = '初始化 3DGS 渲染…';
+      const mountSplatBuffer = async (enableSIMDInSort) => {
+        recreateViewer({ enableSIMDInSort });
+        setOrientMode(orient);
+        renderer.render(scene, camera);
+        await splatViewer.viewer.addSplatBuffers(
+          [splatBuffer],
+          [{ position: [0, 0, 0], rotation: [0, 0, 0, 1], scale: [1, 1, 1], splatAlphaRemovalThreshold: 1 }],
+          true,
+          false,
+          false,
+          false,
+          false,
+        );
+      };
+
+      try {
+        await mountSplatBuffer(true);
+      } catch (simdErr) {
+        if (mySeq !== loadSeq) return;
+        console.warn('3DGS SIMD sort worker init failed, retrying without SIMD:', simdErr);
+        await mountSplatBuffer(false);
+      }
+      if (mySeq !== loadSeq) return;
+
       if (presets) {
         setCameraView(presets.mid.pos, presets.mid.look);
       }
@@ -172,11 +240,12 @@ export function initSchemeA(container) {
       statusEl.textContent = `已加载：${label}`;
       statusEl.className = 'status-pill ok';
     } catch (err) {
+      if (err?.name === 'AbortError' || mySeq !== loadSeq) return;
       console.error('3DGS load error:', err);
-      statusEl.textContent = '加载失败，请检查文件格式';
+      statusEl.textContent = `加载失败：${err?.message || '请刷新重试'}`;
       statusEl.className = 'status-pill err';
     } finally {
-      if (tempBlobUrl) URL.revokeObjectURL(tempBlobUrl);
+      if (activeAbort === controller) activeAbort = null;
     }
   }
 
