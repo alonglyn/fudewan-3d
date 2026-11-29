@@ -1,0 +1,1026 @@
+{
+  "version": "1.0.0",
+  "id": "rouyan_shop",
+  "name": "福德湾林燕肉燕老铺",
+  "shell": {
+    "materials": {
+      "floor": "bluestone_pavers",
+      "brickwork": "blue_brick",
+      "plinth": "rubble_plinth",
+      "timber": "cedar_planks",
+      "roof": "curved_roof_tile",
+      "plaster": "lime_plaster"
+    },
+    "doorway": {
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "size": [
+        1.5,
+        2.25
+      ]
+    },
+    "street": {
+      "x": [
+        -2.8,
+        2.8
+      ],
+      "startZ": 0.6,
+      "topY": 0,
+      "length": 15,
+      "treadDepth": 0.6,
+      "rise": 0.1
+    },
+    "surfaces": [
+      {
+        "id": "room_floor",
+        "center": [
+          0,
+          0,
+          -2.5
+        ],
+        "size": [
+          5.6,
+          5
+        ],
+        "normal": [
+          0,
+          1,
+          0
+        ],
+        "mounts": [
+          "floor"
+        ]
+      },
+      {
+        "id": "front_landing",
+        "center": [
+          0,
+          0,
+          0.3
+        ],
+        "size": [
+          5.6,
+          0.6
+        ],
+        "normal": [
+          0,
+          1,
+          0
+        ],
+        "mounts": [
+          "floor"
+        ]
+      },
+      {
+        "id": "facade_left",
+        "center": [
+          -1.775,
+          1.525,
+          0
+        ],
+        "size": [
+          2.05,
+          3.05
+        ],
+        "normal": [
+          0,
+          0,
+          1
+        ],
+        "mounts": [
+          "wall"
+        ]
+      },
+      {
+        "id": "facade_right",
+        "center": [
+          1.775,
+          1.525,
+          0
+        ],
+        "size": [
+          2.05,
+          3.05
+        ],
+        "normal": [
+          0,
+          0,
+          1
+        ],
+        "mounts": [
+          "wall"
+        ]
+      },
+      {
+        "id": "facade_header",
+        "center": [
+          0,
+          2.65,
+          0
+        ],
+        "size": [
+          1.5,
+          0.8
+        ],
+        "normal": [
+          0,
+          0,
+          1
+        ],
+        "mounts": [
+          "wall"
+        ]
+      },
+      {
+        "id": "awning_beam",
+        "center": [
+          0,
+          2.885,
+          0
+        ],
+        "size": [
+          5.6,
+          0.33
+        ],
+        "normal": [
+          0,
+          0,
+          1
+        ],
+        "mounts": [
+          "wall"
+        ]
+      },
+      {
+        "id": "back_wall",
+        "center": [
+          0,
+          1.525,
+          -5
+        ],
+        "size": [
+          5.6,
+          3.05
+        ],
+        "normal": [
+          0,
+          0,
+          1
+        ],
+        "mounts": [
+          "wall"
+        ]
+      },
+      {
+        "id": "left_wall",
+        "center": [
+          -2.8,
+          1.525,
+          -2.5
+        ],
+        "size": [
+          5,
+          3.05
+        ],
+        "normal": [
+          1,
+          0,
+          0
+        ],
+        "mounts": [
+          "wall"
+        ]
+      },
+      {
+        "id": "right_wall",
+        "center": [
+          2.8,
+          1.525,
+          -2.5
+        ],
+        "size": [
+          5,
+          3.05
+        ],
+        "normal": [
+          -1,
+          0,
+          0
+        ],
+        "mounts": [
+          "wall"
+        ]
+      },
+      {
+        "id": "room_ceiling",
+        "center": [
+          0,
+          3.05,
+          -2.5
+        ],
+        "size": [
+          5.6,
+          5
+        ],
+        "normal": [
+          0,
+          -1,
+          0
+        ],
+        "mounts": [
+          "ceiling"
+        ]
+      }
+    ]
+  },
+  "indoorTrigger": {
+    "center": [
+      0,
+      1.37,
+      -2.52
+    ],
+    "size": [
+      5.36,
+      2.74,
+      4.76
+    ]
+  },
+  "lights": [
+    {
+      "id": "counter_warm",
+      "type": "point",
+      "position": [
+        -1.32,
+        2.77,
+        -0.93
+      ],
+      "color": "#ffbe5c",
+      "intensity": 1.5,
+      "distance": 4.8
+    },
+    {
+      "id": "table_warm",
+      "type": "point",
+      "position": [
+        0.45,
+        2.77,
+        -2.72
+      ],
+      "color": "#ffbe5c",
+      "intensity": 1.3,
+      "distance": 4.2
+    },
+    {
+      "id": "eave_lantern",
+      "type": "point",
+      "position": [
+        -0.77,
+        2.45,
+        0.86
+      ],
+      "color": "#ffbe5c",
+      "intensity": 0.7,
+      "distance": 2.4
+    }
+  ],
+  "instances": [
+    {
+      "id": "stump",
+      "assetId": "pounding_stump",
+      "position": [
+        -1.75,
+        0,
+        -3.78
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "surfaceId": "room_floor"
+    },
+    {
+      "id": "mallet",
+      "assetId": "wooden_mallet",
+      "position": [
+        -1.775,
+        0.79,
+        -3.95
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "parentInstanceId": "stump",
+      "socketId": "top"
+    },
+    {
+      "id": "flour",
+      "assetId": "starch_wood_tray",
+      "position": [
+        -1.68,
+        0.79,
+        -3.65
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "parentInstanceId": "stump",
+      "socketId": "top"
+    },
+    {
+      "id": "dining_table",
+      "assetId": "eight_immortals_table",
+      "position": [
+        0.45,
+        0,
+        -2.72
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "surfaceId": "room_floor"
+    },
+    {
+      "id": "table_bowls",
+      "assetId": "stacked_porcelain_bowls",
+      "position": [
+        0.17,
+        0.79,
+        -2.95
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "parentInstanceId": "dining_table",
+      "socketId": "top"
+    },
+    {
+      "id": "table_sauces",
+      "assetId": "vinegar_soy_bottles",
+      "position": [
+        0.74,
+        0.79,
+        -2.95
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "parentInstanceId": "dining_table",
+      "socketId": "top"
+    },
+    {
+      "id": "table_kettle",
+      "assetId": "dented_kettle",
+      "position": [
+        0.35,
+        0.79,
+        -2.51
+      ],
+      "rotation": [
+        0,
+        1.5707963267948966,
+        0
+      ],
+      "parentInstanceId": "dining_table",
+      "socketId": "top"
+    },
+    {
+      "id": "front_stool",
+      "assetId": "red_plastic_stool",
+      "position": [
+        0.18,
+        0,
+        -1.89
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "surfaceId": "room_floor"
+    },
+    {
+      "id": "back_stool",
+      "assetId": "red_plastic_stool",
+      "position": [
+        0.45,
+        0,
+        -3.61
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "surfaceId": "room_floor"
+    },
+    {
+      "id": "right_stool",
+      "assetId": "red_plastic_stool",
+      "position": [
+        1.32,
+        0,
+        -2.62
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "surfaceId": "room_floor"
+    },
+    {
+      "id": "spare_stool",
+      "assetId": "red_plastic_stool",
+      "position": [
+        -0.2,
+        0,
+        -1.85
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "surfaceId": "room_floor"
+    },
+    {
+      "id": "indoor_bench",
+      "assetId": "old_wood_bench",
+      "position": [
+        1.22,
+        0,
+        -4.55
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "surfaceId": "room_floor"
+    },
+    {
+      "id": "stove",
+      "assetId": "coal_briquette_stove",
+      "position": [
+        2.28,
+        0,
+        -4.22
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "surfaceId": "room_floor"
+    },
+    {
+      "id": "soup_pot",
+      "assetId": "aluminum_soup_pot",
+      "position": [
+        2.28,
+        0.59,
+        -4.22
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "parentInstanceId": "stove",
+      "socketId": "top"
+    },
+    {
+      "id": "service_counter",
+      "assetId": "open_sales_counter",
+      "position": [
+        -1.65,
+        0,
+        -0.57
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "surfaceId": "room_floor"
+    },
+    {
+      "id": "counter_tray",
+      "assetId": "woven_bamboo_tray",
+      "position": [
+        -2.27,
+        0.96,
+        -0.57
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "parentInstanceId": "service_counter",
+      "socketId": "top"
+    },
+    {
+      "id": "counter_pastry",
+      "assetId": "bagged_matishong",
+      "position": [
+        -1.81,
+        0.96,
+        -0.43
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "parentInstanceId": "service_counter",
+      "socketId": "top"
+    },
+    {
+      "id": "counter_bowls",
+      "assetId": "stacked_porcelain_bowls",
+      "position": [
+        -1.49,
+        0.96,
+        -0.45
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "parentInstanceId": "service_counter",
+      "socketId": "top"
+    },
+    {
+      "id": "counter_steamer",
+      "assetId": "bamboo_steamer",
+      "position": [
+        -1,
+        0.96,
+        -0.57
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "parentInstanceId": "service_counter",
+      "socketId": "top"
+    },
+    {
+      "id": "bottle_shelf",
+      "assetId": "drinks_shelf",
+      "position": [
+        -2.5,
+        0,
+        -1.86
+      ],
+      "rotation": [
+        0,
+        1.5707963267948966,
+        0
+      ],
+      "surfaceId": "room_floor"
+    },
+    {
+      "id": "water_display",
+      "assetId": "nongfu_water_row",
+      "position": [
+        -2.46,
+        1.18,
+        -1.72
+      ],
+      "rotation": [
+        0,
+        1.5707963267948966,
+        0
+      ],
+      "parentInstanceId": "bottle_shelf",
+      "socketId": "top"
+    },
+    {
+      "id": "shelf_pastry",
+      "assetId": "bagged_matishong",
+      "position": [
+        -2.5,
+        1.18,
+        -2.29
+      ],
+      "rotation": [
+        0,
+        1.5707963267948966,
+        0
+      ],
+      "parentInstanceId": "bottle_shelf",
+      "socketId": "top"
+    },
+    {
+      "id": "price_board",
+      "assetId": "handwritten_menu",
+      "position": [
+        -2.8,
+        1.875,
+        -1.05
+      ],
+      "rotation": [
+        0,
+        1.5707963267948966,
+        0
+      ],
+      "surfaceId": "left_wall"
+    },
+    {
+      "id": "award",
+      "assetId": "award_1984",
+      "position": [
+        0.37,
+        1.8,
+        -5
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "surfaceId": "back_wall"
+    },
+    {
+      "id": "calendar",
+      "assetId": "old_almanac",
+      "position": [
+        0.95,
+        1.69,
+        -5
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "surfaceId": "back_wall"
+    },
+    {
+      "id": "cured_meat",
+      "assetId": "hanging_cured_meat",
+      "position": [
+        2,
+        3.05,
+        -3.6
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "surfaceId": "room_ceiling"
+    },
+    {
+      "id": "counter_pendant",
+      "assetId": "bare_bulb_pendant",
+      "position": [
+        -1.32,
+        3.05,
+        -0.93
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "surfaceId": "room_ceiling"
+    },
+    {
+      "id": "table_pendant",
+      "assetId": "bare_bulb_pendant",
+      "position": [
+        0.45,
+        3.05,
+        -2.72
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "surfaceId": "room_ceiling"
+    },
+    {
+      "id": "stone_sill",
+      "assetId": "bluestone_threshold",
+      "position": [
+        0,
+        0,
+        0.3
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "surfaceId": "front_landing"
+    },
+    {
+      "id": "green_shop_sign",
+      "assetId": "sign_linyan_rouyan",
+      "position": [
+        -1.06,
+        1.99,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "surfaceId": "facade_left"
+    },
+    {
+      "id": "owl_in_window",
+      "assetId": "blue_owl_papercut",
+      "position": [
+        -1.75,
+        1.53,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "surfaceId": "facade_left"
+    },
+    {
+      "id": "window_pinwheel",
+      "assetId": "rainbow_pinwheel",
+      "position": [
+        -2.05,
+        1.2,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "surfaceId": "facade_left"
+    },
+    {
+      "id": "left_door_god",
+      "assetId": "door_god_print",
+      "position": [
+        -0.85,
+        1.17,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "surfaceId": "facade_left"
+    },
+    {
+      "id": "right_door_god",
+      "assetId": "door_god_print",
+      "position": [
+        0.85,
+        1.17,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "surfaceId": "facade_right"
+    },
+    {
+      "id": "red_pastry_sign",
+      "assetId": "sign_fanshan_matishong",
+      "position": [
+        1.75,
+        2.28,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "surfaceId": "facade_right"
+    },
+    {
+      "id": "facade_pipe",
+      "assetId": "pvc_surface_pipe",
+      "position": [
+        2.42,
+        0.91,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "surfaceId": "facade_right"
+    },
+    {
+      "id": "pipe_tap",
+      "assetId": "brass_faucet",
+      "position": [
+        2.42,
+        0.52,
+        0.084
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "parentInstanceId": "facade_pipe",
+      "socketId": "outlet"
+    },
+    {
+      "id": "facade_meter",
+      "assetId": "electric_meter_box",
+      "position": [
+        2.35,
+        1.75,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "surfaceId": "facade_right"
+    },
+    {
+      "id": "wash_basin",
+      "assetId": "enamel_washbasin",
+      "position": [
+        2.42,
+        0,
+        0.245
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "surfaceId": "front_landing"
+    },
+    {
+      "id": "street_awning",
+      "assetId": "rain_awning",
+      "position": [
+        0,
+        2.85,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "surfaceId": "awning_beam"
+    },
+    {
+      "id": "eave_lantern",
+      "assetId": "red_lantern",
+      "position": [
+        -0.77,
+        2.725,
+        0.8
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "parentInstanceId": "street_awning",
+      "socketId": "underside"
+    },
+    {
+      "id": "awning_chime",
+      "assetId": "eave_wind_chime",
+      "position": [
+        0.81,
+        2.725,
+        0.83
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "parentInstanceId": "street_awning",
+      "socketId": "underside"
+    },
+    {
+      "id": "lower_stoop_planter",
+      "assetId": "moss_stone_planter",
+      "position": [
+        -2.38,
+        -0.1,
+        0.9
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "surfaceId": "tread_01"
+    },
+    {
+      "id": "street_bench",
+      "assetId": "old_wood_bench",
+      "position": [
+        -1.95,
+        -0.4,
+        2.7
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "surfaceId": "tread_04"
+    },
+    {
+      "id": "street_stool",
+      "assetId": "red_plastic_stool",
+      "position": [
+        2.34,
+        -0.4,
+        2.7
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "surfaceId": "tread_04"
+    },
+    {
+      "id": "eighth_step_planter",
+      "assetId": "moss_stone_planter",
+      "position": [
+        2.34,
+        -0.8,
+        5.08
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "surfaceId": "tread_08"
+    },
+    {
+      "id": "fourteenth_step_planter",
+      "assetId": "moss_stone_planter",
+      "position": [
+        -2.38,
+        -1.4,
+        8.72
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "surfaceId": "tread_14"
+    },
+    {
+      "id": "upper_street_planter",
+      "assetId": "moss_stone_planter",
+      "position": [
+        2.43,
+        -2.3,
+        14.1
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "surfaceId": "tread_23"
+    }
+  ]
+}

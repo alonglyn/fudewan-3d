@@ -1,0 +1,1904 @@
+{
+  "version": "1.0.0",
+  "styleVersion": "1.0.0",
+  "generatedAt": "2026-11-29T13:20:50.204Z",
+  "assets": [
+    {
+      "id": "aluminum_soup_pot",
+      "name": "铝汤锅",
+      "category": "prop",
+      "tier": 2,
+      "status": "approved",
+      "dims_m": [
+        0.45,
+        0.35,
+        0.38
+      ],
+      "pivot": "bottom-center",
+      "mount": "tabletop",
+      "collider": {
+        "type": "none",
+        "size": [
+          0.45,
+          0.35,
+          0.38
+        ]
+      },
+      "render": {
+        "kind": "procedural_pixel",
+        "preset": "aluminum_soup_pot",
+        "texture": "assets/textures/aluminum_soup_pot.png",
+        "glb": null,
+        "tint": "#ffffff",
+        "emissive": null,
+        "verbatim_text": null
+      },
+      "lore": "宽口带耳铝锅方便舀汤，常在煤球炉上温着一锅。",
+      "sourceRef": {
+        "image": "refs/fudewan_old_street_gt.jpg",
+        "cropBox": [
+          0,
+          0.22,
+          0.15,
+          0.53
+        ]
+      },
+      "recipePath": "pipeline/recipes/aluminum_soup_pot.json"
+    },
+    {
+      "id": "award_1984",
+      "name": "1984年矾矿先进个人奖状",
+      "category": "decal",
+      "tier": 3,
+      "status": "approved",
+      "dims_m": [
+        0.45,
+        0.32,
+        0.009
+      ],
+      "pivot": "back-center",
+      "mount": "wall",
+      "collider": {
+        "type": "none",
+        "size": [
+          0.45,
+          0.32,
+          0.009
+        ]
+      },
+      "render": {
+        "kind": "pixel_card",
+        "preset": "award_1984",
+        "texture": "assets/textures/award_1984.png",
+        "glb": null,
+        "tint": "#ffffff",
+        "emissive": null,
+        "verbatim_text": "1984年矾矿先进个人"
+      },
+      "lore": "墙上的奖状保留了矾矿职工受到嘉奖的年代记忆。",
+      "sourceRef": {
+        "image": "refs/fudewan_old_street_gt.jpg",
+        "cropBox": [
+          0,
+          0.22,
+          0.15,
+          0.53
+        ]
+      },
+      "recipePath": "pipeline/recipes/award_1984.json"
+    },
+    {
+      "id": "bagged_matishong",
+      "name": "袋装马蹄松",
+      "category": "prop",
+      "tier": 3,
+      "status": "approved",
+      "dims_m": [
+        0.27,
+        0.22,
+        0.2
+      ],
+      "pivot": "bottom-center",
+      "mount": "tabletop",
+      "collider": {
+        "type": "none",
+        "size": [
+          0.27,
+          0.22,
+          0.2
+        ]
+      },
+      "render": {
+        "kind": "procedural_pixel",
+        "preset": "bagged_matishong",
+        "texture": "assets/textures/bagged_matishong.png",
+        "glb": null,
+        "tint": "#ffffff",
+        "emissive": null,
+        "verbatim_text": null
+      },
+      "lore": "出炉晾凉的马蹄松分袋装，客人路过可以带回家。",
+      "sourceRef": {
+        "image": "refs/fudewan_old_street_gt.jpg",
+        "cropBox": [
+          0,
+          0.749,
+          0.119,
+          0.103
+        ]
+      },
+      "recipePath": "pipeline/recipes/bagged_matishong.json"
+    },
+    {
+      "id": "bamboo_steamer",
+      "name": "竹蒸笼",
+      "category": "prop",
+      "tier": 2,
+      "status": "approved",
+      "dims_m": [
+        0.37,
+        0.29,
+        0.37
+      ],
+      "pivot": "bottom-center",
+      "mount": "tabletop",
+      "collider": {
+        "type": "none",
+        "size": [
+          0.37,
+          0.29,
+          0.37
+        ]
+      },
+      "render": {
+        "kind": "procedural_pixel",
+        "preset": "bamboo_steamer",
+        "texture": "assets/textures/bamboo_steamer.png",
+        "glb": null,
+        "tint": "#ffffff",
+        "emissive": null,
+        "verbatim_text": null
+      },
+      "lore": "蒸笼叠成几层，掀开竹盖能闻到蒸汽里的竹香。",
+      "sourceRef": {
+        "image": "refs/fudewan_old_street_gt.jpg",
+        "cropBox": [
+          0,
+          0.22,
+          0.15,
+          0.53
+        ]
+      },
+      "recipePath": "pipeline/recipes/bamboo_steamer.json"
+    },
+    {
+      "id": "bare_bulb_pendant",
+      "name": "老铺钨丝灯",
+      "category": "utility",
+      "tier": 3,
+      "status": "approved",
+      "dims_m": [
+        0.16,
+        0.24,
+        0.16
+      ],
+      "pivot": "top-center",
+      "mount": "ceiling",
+      "collider": {
+        "type": "none",
+        "size": [
+          0.16,
+          0.24,
+          0.16
+        ]
+      },
+      "render": {
+        "kind": "procedural_pixel",
+        "preset": "bare_bulb_pendant",
+        "texture": "assets/textures/bare_bulb_pendant.png",
+        "glb": null,
+        "tint": "#ffffff",
+        "emissive": "#ffbe5c",
+        "verbatim_text": null
+      },
+      "lore": "木梁下吊一盏暖灯，照亮晚间的柜面。",
+      "sourceRef": {
+        "image": "refs/fudewan_old_street_gt.jpg",
+        "cropBox": [
+          0,
+          0.22,
+          0.15,
+          0.53
+        ]
+      },
+      "recipePath": "pipeline/recipes/bare_bulb_pendant.json"
+    },
+    {
+      "id": "blue_brick",
+      "name": "青砖墙",
+      "category": "shell_mat",
+      "tier": 1,
+      "status": "approved",
+      "dims_m": [
+        1,
+        1,
+        0.18
+      ],
+      "pivot": "back-center",
+      "mount": "wall",
+      "collider": {
+        "type": "none",
+        "size": [
+          1,
+          1,
+          0.18
+        ]
+      },
+      "render": {
+        "kind": "procedural_pixel",
+        "preset": "blue_brick",
+        "texture": "assets/textures/blue_brick.png",
+        "glb": null,
+        "tint": "#ffffff",
+        "emissive": null,
+        "verbatim_text": null
+      },
+      "lore": "灰蓝青砖以错缝砌筑，雨后巷墙颜色更深。",
+      "sourceRef": {
+        "image": "refs/fudewan_old_street_gt.jpg",
+        "cropBox": [
+          0.16,
+          0.46,
+          0.12,
+          0.18
+        ]
+      },
+      "recipePath": "pipeline/recipes/blue_brick.json"
+    },
+    {
+      "id": "blue_owl_papercut",
+      "name": "窗棂蓝猫头鹰剪纸贴花",
+      "category": "decal",
+      "tier": 3,
+      "status": "approved",
+      "dims_m": [
+        0.31,
+        0.42,
+        0.008
+      ],
+      "pivot": "back-center",
+      "mount": "wall",
+      "collider": {
+        "type": "none",
+        "size": [
+          0.31,
+          0.42,
+          0.008
+        ]
+      },
+      "render": {
+        "kind": "pixel_card",
+        "preset": "blue_owl_papercut",
+        "texture": "assets/textures/blue_owl_papercut.png",
+        "glb": null,
+        "tint": "#ffffff",
+        "emissive": null,
+        "verbatim_text": null
+      },
+      "lore": "木窗上的蓝猫头鹰让人从整排灰褐色铺面中认出这扇窗。",
+      "sourceRef": {
+        "image": "refs/fudewan_old_street_gt.jpg",
+        "cropBox": [
+          0.074,
+          0.255,
+          0.068,
+          0.179
+        ]
+      },
+      "recipePath": "pipeline/recipes/blue_owl_papercut.json"
+    },
+    {
+      "id": "bluestone_pavers",
+      "name": "青石板地砖",
+      "category": "shell_mat",
+      "tier": 1,
+      "status": "approved",
+      "dims_m": [
+        1,
+        0.12,
+        1
+      ],
+      "pivot": "bottom-center",
+      "mount": "floor",
+      "collider": {
+        "type": "none",
+        "size": [
+          1,
+          0.12,
+          1
+        ]
+      },
+      "render": {
+        "kind": "procedural_pixel",
+        "preset": "bluestone_pavers",
+        "texture": "assets/textures/bluestone_pavers.png",
+        "glb": null,
+        "tint": "#ffffff",
+        "emissive": null,
+        "verbatim_text": null
+      },
+      "lore": "石阶踏面被上下坡的脚步磨平，板角仍留有凿痕。",
+      "sourceRef": {
+        "image": "refs/fudewan_old_street_gt.jpg",
+        "cropBox": [
+          0.244,
+          0.543,
+          0.221,
+          0.2
+        ]
+      },
+      "recipePath": "pipeline/recipes/bluestone_pavers.json"
+    },
+    {
+      "id": "bluestone_threshold",
+      "name": "青石门槛",
+      "category": "prop",
+      "tier": 3,
+      "status": "approved",
+      "dims_m": [
+        1.46,
+        0.075,
+        0.34
+      ],
+      "pivot": "bottom-center",
+      "mount": "floor",
+      "collider": {
+        "type": "box",
+        "size": [
+          1.46,
+          0.075,
+          0.34
+        ]
+      },
+      "render": {
+        "kind": "procedural_pixel",
+        "preset": "bluestone_threshold",
+        "texture": "assets/textures/bluestone_threshold.png",
+        "glb": null,
+        "tint": "#ffffff",
+        "emissive": null,
+        "verbatim_text": null
+      },
+      "lore": "一条整石压在门口，棱边被进出铺子的鞋底磨圆。",
+      "sourceRef": {
+        "image": "refs/fudewan_old_street_gt.jpg",
+        "cropBox": [
+          0,
+          0,
+          0.39,
+          0.89
+        ]
+      },
+      "recipePath": "pipeline/recipes/bluestone_threshold.json"
+    },
+    {
+      "id": "brass_faucet",
+      "name": "黄铜水龙头",
+      "category": "utility",
+      "tier": 2,
+      "status": "approved",
+      "dims_m": [
+        0.11,
+        0.096,
+        0.18
+      ],
+      "pivot": "back-center",
+      "mount": "pipe",
+      "collider": {
+        "type": "none",
+        "size": [
+          0.11,
+          0.096,
+          0.18
+        ]
+      },
+      "render": {
+        "kind": "procedural_pixel",
+        "preset": "brass_faucet",
+        "texture": "assets/textures/brass_faucet.png",
+        "glb": null,
+        "tint": "#ffffff",
+        "emissive": null,
+        "verbatim_text": null
+      },
+      "lore": "小龙头供铺门口洗手淘洗，常年使用后铜面逐渐发暗。",
+      "sourceRef": {
+        "image": "refs/fudewan_old_street_gt.jpg",
+        "cropBox": [
+          0.15,
+          0.38,
+          0.45,
+          0.62
+        ]
+      },
+      "recipePath": "pipeline/recipes/brass_faucet.json"
+    },
+    {
+      "id": "cedar_planks",
+      "name": "老杉木板",
+      "category": "shell_mat",
+      "tier": 1,
+      "status": "approved",
+      "dims_m": [
+        1,
+        1,
+        0.06
+      ],
+      "pivot": "back-center",
+      "mount": "wall",
+      "collider": {
+        "type": "none",
+        "size": [
+          1,
+          1,
+          0.06
+        ]
+      },
+      "render": {
+        "kind": "procedural_pixel",
+        "preset": "cedar_planks",
+        "texture": "assets/textures/cedar_planks.png",
+        "glb": null,
+        "tint": "#ffffff",
+        "emissive": null,
+        "verbatim_text": null
+      },
+      "lore": "老铺杉木板呈纵向木纹，柜窗边常被手掌磨亮。",
+      "sourceRef": {
+        "image": "refs/fudewan_old_street_gt.jpg",
+        "cropBox": [
+          0.168,
+          0.21,
+          0.143,
+          0.243
+        ]
+      },
+      "recipePath": "pipeline/recipes/cedar_planks.json"
+    },
+    {
+      "id": "coal_briquette_stove",
+      "name": "煤球炉",
+      "category": "utility",
+      "tier": 2,
+      "status": "approved",
+      "dims_m": [
+        0.58,
+        0.59,
+        0.56
+      ],
+      "pivot": "bottom-center",
+      "mount": "floor",
+      "collider": {
+        "type": "box",
+        "size": [
+          0.58,
+          0.59,
+          0.56
+        ]
+      },
+      "sockets": [
+        {
+          "id": "top",
+          "localPos": [
+            0,
+            0.59,
+            0
+          ],
+          "size": [
+            0.58,
+            0.56
+          ],
+          "normal": [
+            0,
+            1,
+            0
+          ]
+        }
+      ],
+      "render": {
+        "kind": "procedural_pixel",
+        "preset": "coal_briquette_stove",
+        "texture": "assets/textures/coal_briquette_stove.png",
+        "glb": null,
+        "tint": "#ffffff",
+        "emissive": null,
+        "verbatim_text": null
+      },
+      "lore": "老式蜂窝煤炉火力平稳，合适吊着小锅慢慢煮汤。",
+      "sourceRef": {
+        "image": "refs/fudewan_old_street_gt.jpg",
+        "cropBox": [
+          0,
+          0.22,
+          0.15,
+          0.53
+        ]
+      },
+      "recipePath": "pipeline/recipes/coal_briquette_stove.json"
+    },
+    {
+      "id": "curved_roof_tile",
+      "name": "小青瓦",
+      "category": "shell_mat",
+      "tier": 1,
+      "status": "approved",
+      "dims_m": [
+        1,
+        0.15,
+        1
+      ],
+      "pivot": "bottom-center",
+      "mount": "floor",
+      "collider": {
+        "type": "none",
+        "size": [
+          1,
+          0.15,
+          1
+        ]
+      },
+      "render": {
+        "kind": "procedural_pixel",
+        "preset": "curved_roof_tile",
+        "texture": "assets/textures/curved_roof_tile.png",
+        "glb": null,
+        "tint": "#ffffff",
+        "emissive": null,
+        "verbatim_text": null
+      },
+      "lore": "屋面以小青瓦搭叠接缝，屋檐把雨水引向石巷。",
+      "sourceRef": {
+        "image": "refs/fudewan_old_street_gt.jpg",
+        "cropBox": [
+          0.29,
+          0,
+          0.45,
+          0.32
+        ]
+      },
+      "recipePath": "pipeline/recipes/curved_roof_tile.json"
+    },
+    {
+      "id": "dented_kettle",
+      "name": "旧铝茶壶",
+      "category": "prop",
+      "tier": 3,
+      "status": "approved",
+      "dims_m": [
+        0.3,
+        0.235,
+        0.22
+      ],
+      "pivot": "bottom-center",
+      "mount": "tabletop",
+      "collider": {
+        "type": "none",
+        "size": [
+          0.3,
+          0.235,
+          0.22
+        ]
+      },
+      "render": {
+        "kind": "procedural_pixel",
+        "preset": "dented_kettle",
+        "texture": "assets/textures/dented_kettle.png",
+        "glb": null,
+        "tint": "#ffffff",
+        "emissive": null,
+        "verbatim_text": null
+      },
+      "lore": "壶柄缠过布条，倒茶时好提也隔热。",
+      "sourceRef": {
+        "image": "refs/fudewan_old_street_gt.jpg",
+        "cropBox": [
+          0,
+          0.22,
+          0.15,
+          0.53
+        ]
+      },
+      "recipePath": "pipeline/recipes/dented_kettle.json"
+    },
+    {
+      "id": "door_god_print",
+      "name": "门神贴画",
+      "category": "decal",
+      "tier": 3,
+      "status": "approved",
+      "dims_m": [
+        0.19,
+        0.42,
+        0.008
+      ],
+      "pivot": "back-center",
+      "mount": "wall",
+      "collider": {
+        "type": "none",
+        "size": [
+          0.19,
+          0.42,
+          0.008
+        ]
+      },
+      "render": {
+        "kind": "pixel_card",
+        "preset": "door_god_print",
+        "texture": "assets/textures/door_god_print.png",
+        "glb": null,
+        "tint": "#ffffff",
+        "emissive": null,
+        "verbatim_text": null
+      },
+      "lore": "年节贴红底门神，旧画褪色后仍留着门柱上的红印。",
+      "sourceRef": {
+        "image": "refs/fudewan_old_street_gt.jpg",
+        "cropBox": [
+          0,
+          0,
+          0.39,
+          0.89
+        ]
+      },
+      "recipePath": "pipeline/recipes/door_god_print.json"
+    },
+    {
+      "id": "drinks_shelf",
+      "name": "饮料货架",
+      "category": "furniture",
+      "tier": 2,
+      "status": "approved",
+      "dims_m": [
+        1.18,
+        1.18,
+        0.41
+      ],
+      "pivot": "bottom-center",
+      "mount": "floor",
+      "collider": {
+        "type": "box",
+        "size": [
+          1.18,
+          1.18,
+          0.41
+        ]
+      },
+      "sockets": [
+        {
+          "id": "top",
+          "localPos": [
+            0,
+            1.18,
+            0
+          ],
+          "size": [
+            1.18,
+            0.41
+          ],
+          "normal": [
+            0,
+            1,
+            0
+          ]
+        }
+      ],
+      "render": {
+        "kind": "procedural_pixel",
+        "preset": "drinks_shelf",
+        "texture": "assets/textures/drinks_shelf.png",
+        "glb": null,
+        "tint": "#ffffff",
+        "emissive": null,
+        "verbatim_text": null
+      },
+      "lore": "铺面窄，瓶装饮料便紧贴店墙排上木架。",
+      "sourceRef": {
+        "image": "refs/fudewan_old_street_gt.jpg",
+        "cropBox": [
+          0,
+          0.241,
+          0.067,
+          0.24
+        ]
+      },
+      "recipePath": "pipeline/recipes/drinks_shelf.json"
+    },
+    {
+      "id": "eave_wind_chime",
+      "name": "檐下风铃",
+      "category": "prop",
+      "tier": 3,
+      "status": "approved",
+      "dims_m": [
+        0.13,
+        0.25,
+        0.13
+      ],
+      "pivot": "top-center",
+      "mount": "eave",
+      "collider": {
+        "type": "none",
+        "size": [
+          0.13,
+          0.25,
+          0.13
+        ]
+      },
+      "render": {
+        "kind": "procedural_pixel",
+        "preset": "eave_wind_chime",
+        "texture": "assets/textures/eave_wind_chime.png",
+        "glb": null,
+        "tint": "#ffffff",
+        "emissive": null,
+        "verbatim_text": null
+      },
+      "lore": "风从石阶往上走，檐下铜片碰撞会发出轻响。",
+      "sourceRef": {
+        "image": "refs/fudewan_old_street_gt.jpg",
+        "cropBox": [
+          0.29,
+          0,
+          0.45,
+          0.32
+        ]
+      },
+      "recipePath": "pipeline/recipes/eave_wind_chime.json"
+    },
+    {
+      "id": "eight_immortals_table",
+      "name": "八仙木桌",
+      "category": "furniture",
+      "tier": 2,
+      "status": "approved",
+      "dims_m": [
+        1.1,
+        0.79,
+        1.04
+      ],
+      "pivot": "bottom-center",
+      "mount": "floor",
+      "collider": {
+        "type": "box",
+        "size": [
+          1.1,
+          0.79,
+          1.04
+        ]
+      },
+      "sockets": [
+        {
+          "id": "top",
+          "localPos": [
+            0,
+            0.79,
+            0
+          ],
+          "size": [
+            1.1,
+            1.04
+          ],
+          "normal": [
+            0,
+            1,
+            0
+          ]
+        }
+      ],
+      "render": {
+        "kind": "procedural_pixel",
+        "preset": "eight_immortals_table",
+        "texture": "assets/textures/eight_immortals_table.png",
+        "glb": null,
+        "tint": "#ffffff",
+        "emissive": null,
+        "verbatim_text": null
+      },
+      "lore": "四方桌四面都可落座，乡邻围桌吃一碗热肉燕。",
+      "sourceRef": {
+        "image": "refs/fudewan_old_street_gt.jpg",
+        "cropBox": [
+          0,
+          0.22,
+          0.15,
+          0.53
+        ]
+      },
+      "recipePath": "pipeline/recipes/eight_immortals_table.json"
+    },
+    {
+      "id": "electric_meter_box",
+      "name": "电表箱",
+      "category": "utility",
+      "tier": 2,
+      "status": "approved",
+      "dims_m": [
+        0.27,
+        0.36,
+        0.14
+      ],
+      "pivot": "back-center",
+      "mount": "wall",
+      "collider": {
+        "type": "none",
+        "size": [
+          0.27,
+          0.36,
+          0.14
+        ]
+      },
+      "render": {
+        "kind": "procedural_pixel",
+        "preset": "electric_meter_box",
+        "texture": "assets/textures/electric_meter_box.png",
+        "glb": null,
+        "tint": "#ffffff",
+        "emissive": null,
+        "verbatim_text": null
+      },
+      "lore": "露天表箱做成窄铁匣，抄电表时才打开。",
+      "sourceRef": {
+        "image": "refs/fudewan_old_street_gt.jpg",
+        "cropBox": [
+          0,
+          0,
+          0.39,
+          0.89
+        ]
+      },
+      "recipePath": "pipeline/recipes/electric_meter_box.json"
+    },
+    {
+      "id": "enamel_washbasin",
+      "name": "搪瓷洗手盆",
+      "category": "utility",
+      "tier": 3,
+      "status": "approved",
+      "dims_m": [
+        0.32,
+        0.115,
+        0.3
+      ],
+      "pivot": "bottom-center",
+      "mount": "floor",
+      "collider": {
+        "type": "box",
+        "size": [
+          0.32,
+          0.115,
+          0.3
+        ]
+      },
+      "render": {
+        "kind": "procedural_pixel",
+        "preset": "enamel_washbasin",
+        "texture": "assets/textures/enamel_washbasin.png",
+        "glb": null,
+        "tint": "#ffffff",
+        "emissive": null,
+        "verbatim_text": null
+      },
+      "lore": "浅口搪瓷盆放在水管下，蓝边掉瓷处露出铁胎。",
+      "sourceRef": {
+        "image": "refs/fudewan_old_street_gt.jpg",
+        "cropBox": [
+          0.15,
+          0.38,
+          0.45,
+          0.62
+        ]
+      },
+      "recipePath": "pipeline/recipes/enamel_washbasin.json"
+    },
+    {
+      "id": "handwritten_menu",
+      "name": "手写价目牌",
+      "category": "signage",
+      "tier": 3,
+      "status": "approved",
+      "dims_m": [
+        0.35,
+        0.49,
+        0.024
+      ],
+      "pivot": "back-center",
+      "mount": "wall",
+      "collider": {
+        "type": "none",
+        "size": [
+          0.35,
+          0.49,
+          0.024
+        ]
+      },
+      "render": {
+        "kind": "pixel_sign",
+        "preset": "handwritten_menu",
+        "texture": "assets/textures/handwritten_menu.png",
+        "glb": null,
+        "tint": "#ffffff",
+        "emissive": null,
+        "verbatim_text": "肉燕 12\n马蹄松 8"
+      },
+      "lore": "铺里手写的价目表列出按碗和按份卖的小食。",
+      "sourceRef": {
+        "image": "refs/fudewan_old_street_gt.jpg",
+        "cropBox": [
+          0,
+          0.22,
+          0.15,
+          0.53
+        ]
+      },
+      "recipePath": "pipeline/recipes/handwritten_menu.json"
+    },
+    {
+      "id": "hanging_cured_meat",
+      "name": "悬挂腊味",
+      "category": "prop",
+      "tier": 3,
+      "status": "approved",
+      "dims_m": [
+        0.44,
+        0.51,
+        0.09
+      ],
+      "pivot": "top-center",
+      "mount": "ceiling",
+      "collider": {
+        "type": "none",
+        "size": [
+          0.44,
+          0.51,
+          0.09
+        ]
+      },
+      "render": {
+        "kind": "pixel_card",
+        "preset": "hanging_cured_meat",
+        "texture": "assets/textures/hanging_cured_meat.png",
+        "glb": null,
+        "tint": "#ffffff",
+        "emissive": null,
+        "verbatim_text": null
+      },
+      "lore": "风干腊味常挂到高处，便于通风也腾出灶台。",
+      "sourceRef": {
+        "image": "refs/fudewan_old_street_gt.jpg",
+        "cropBox": [
+          0,
+          0.22,
+          0.15,
+          0.53
+        ]
+      },
+      "recipePath": "pipeline/recipes/hanging_cured_meat.json"
+    },
+    {
+      "id": "lime_plaster",
+      "name": "斑驳石灰内墙",
+      "category": "shell_mat",
+      "tier": 1,
+      "status": "approved",
+      "dims_m": [
+        1,
+        1,
+        0.03
+      ],
+      "pivot": "back-center",
+      "mount": "wall",
+      "collider": {
+        "type": "none",
+        "size": [
+          1,
+          1,
+          0.03
+        ]
+      },
+      "render": {
+        "kind": "procedural_pixel",
+        "preset": "lime_plaster",
+        "texture": "assets/textures/lime_plaster.png",
+        "glb": null,
+        "tint": "#ffffff",
+        "emissive": null,
+        "verbatim_text": null
+      },
+      "lore": "砖墙刷灰后更亮，老屋受潮处常露出底下的粗墙。",
+      "sourceRef": {
+        "image": "refs/fudewan_old_street_gt.jpg",
+        "cropBox": [
+          0,
+          0.22,
+          0.15,
+          0.53
+        ]
+      },
+      "recipePath": "pipeline/recipes/lime_plaster.json"
+    },
+    {
+      "id": "moss_stone_planter",
+      "name": "青苔石盆栽",
+      "category": "foliage",
+      "tier": 3,
+      "status": "approved",
+      "dims_m": [
+        0.34,
+        0.43,
+        0.3
+      ],
+      "pivot": "bottom-center",
+      "mount": "floor",
+      "collider": {
+        "type": "box",
+        "size": [
+          0.34,
+          0.43,
+          0.3
+        ]
+      },
+      "render": {
+        "kind": "procedural_pixel",
+        "preset": "moss_stone_planter",
+        "texture": "assets/textures/moss_stone_planter.png",
+        "glb": null,
+        "tint": "#ffffff",
+        "emissive": null,
+        "verbatim_text": null
+      },
+      "lore": "背阴石盆留住水气，细叶和青苔从盆沿探出。",
+      "sourceRef": {
+        "image": "refs/fudewan_old_street_gt.jpg",
+        "cropBox": [
+          0.342,
+          0.479,
+          0.032,
+          0.064
+        ]
+      },
+      "recipePath": "pipeline/recipes/moss_stone_planter.json"
+    },
+    {
+      "id": "nongfu_water_row",
+      "name": "农夫山泉矿泉水瓶排",
+      "category": "prop",
+      "tier": 3,
+      "status": "approved",
+      "dims_m": [
+        0.64,
+        0.24,
+        0.1
+      ],
+      "pivot": "bottom-center",
+      "mount": "tabletop",
+      "collider": {
+        "type": "none",
+        "size": [
+          0.64,
+          0.24,
+          0.1
+        ]
+      },
+      "render": {
+        "kind": "pixel_card",
+        "preset": "nongfu_water_row",
+        "texture": "assets/textures/nongfu_water_row.png",
+        "glb": null,
+        "tint": "#ffffff",
+        "emissive": null,
+        "verbatim_text": "农夫山泉"
+      },
+      "lore": "透明瓶和一排红瓶盖，是老铺柜窗里的日常陈列。",
+      "sourceRef": {
+        "image": "refs/fudewan_old_street_gt.jpg",
+        "cropBox": [
+          0,
+          0.392,
+          0.056,
+          0.097
+        ]
+      },
+      "recipePath": "pipeline/recipes/nongfu_water_row.json"
+    },
+    {
+      "id": "old_almanac",
+      "name": "老黄历",
+      "category": "decal",
+      "tier": 3,
+      "status": "approved",
+      "dims_m": [
+        0.24,
+        0.39,
+        0.014
+      ],
+      "pivot": "back-center",
+      "mount": "wall",
+      "collider": {
+        "type": "none",
+        "size": [
+          0.24,
+          0.39,
+          0.014
+        ]
+      },
+      "render": {
+        "kind": "pixel_card",
+        "preset": "old_almanac",
+        "texture": "assets/textures/old_almanac.png",
+        "glb": null,
+        "tint": "#ffffff",
+        "emissive": null,
+        "verbatim_text": "黄历\n廿四"
+      },
+      "lore": "挂历上印着时节岁次，每日撕掉一页就能看日子。",
+      "sourceRef": {
+        "image": "refs/fudewan_old_street_gt.jpg",
+        "cropBox": [
+          0,
+          0.22,
+          0.15,
+          0.53
+        ]
+      },
+      "recipePath": "pipeline/recipes/old_almanac.json"
+    },
+    {
+      "id": "old_wood_bench",
+      "name": "老木长凳",
+      "category": "furniture",
+      "tier": 2,
+      "status": "approved",
+      "dims_m": [
+        1.3,
+        0.43,
+        0.29
+      ],
+      "pivot": "bottom-center",
+      "mount": "floor",
+      "collider": {
+        "type": "box",
+        "size": [
+          1.3,
+          0.43,
+          0.29
+        ]
+      },
+      "render": {
+        "kind": "procedural_pixel",
+        "preset": "old_wood_bench",
+        "texture": "assets/textures/old_wood_bench.png",
+        "glb": null,
+        "tint": "#ffffff",
+        "emissive": null,
+        "verbatim_text": null
+      },
+      "lore": "靠墙摆的长凳让客人等碗，也让挑担人坐一会儿。",
+      "sourceRef": {
+        "image": "refs/fudewan_old_street_gt.jpg",
+        "cropBox": [
+          0,
+          0,
+          0.39,
+          0.89
+        ]
+      },
+      "recipePath": "pipeline/recipes/old_wood_bench.json"
+    },
+    {
+      "id": "open_sales_counter",
+      "name": "木质敞口售卖台",
+      "category": "furniture",
+      "tier": 2,
+      "status": "approved",
+      "dims_m": [
+        1.84,
+        0.96,
+        0.64
+      ],
+      "pivot": "bottom-center",
+      "mount": "floor",
+      "collider": {
+        "type": "box",
+        "size": [
+          1.84,
+          0.96,
+          0.64
+        ]
+      },
+      "sockets": [
+        {
+          "id": "top",
+          "localPos": [
+            0,
+            0.96,
+            0
+          ],
+          "size": [
+            1.84,
+            0.64
+          ],
+          "normal": [
+            0,
+            1,
+            0
+          ]
+        }
+      ],
+      "render": {
+        "kind": "procedural_pixel",
+        "preset": "open_sales_counter",
+        "texture": "assets/textures/open_sales_counter.png",
+        "glb": null,
+        "tint": "#ffffff",
+        "emissive": null,
+        "verbatim_text": null
+      },
+      "lore": "敞口木柜方便从巷子里递餐，也能让客人看见当天的点心。",
+      "sourceRef": {
+        "image": "refs/fudewan_old_street_gt.jpg",
+        "cropBox": [
+          0,
+          0.193,
+          0.074,
+          0.48
+        ]
+      },
+      "recipePath": "pipeline/recipes/open_sales_counter.json"
+    },
+    {
+      "id": "pounding_stump",
+      "name": "矾山打肉燕老木墩",
+      "category": "furniture",
+      "tier": 2,
+      "status": "approved",
+      "dims_m": [
+        0.65,
+        0.79,
+        0.62
+      ],
+      "pivot": "bottom-center",
+      "mount": "floor",
+      "collider": {
+        "type": "box",
+        "size": [
+          0.65,
+          0.79,
+          0.62
+        ]
+      },
+      "sockets": [
+        {
+          "id": "top",
+          "localPos": [
+            0,
+            0.79,
+            0
+          ],
+          "size": [
+            0.65,
+            0.62
+          ],
+          "normal": [
+            0,
+            1,
+            0
+          ]
+        }
+      ],
+      "render": {
+        "kind": "procedural_pixel",
+        "preset": "pounding_stump",
+        "texture": "assets/textures/pounding_stump.png",
+        "glb": null,
+        "tint": "#ffffff",
+        "emissive": null,
+        "verbatim_text": null
+      },
+      "lore": "矾山师傅在木墩上捶打肉泥。墩面一圈刀痕记录着反复使用的年头。",
+      "sourceRef": {
+        "image": "refs/fudewan_old_street_gt.jpg",
+        "cropBox": [
+          0,
+          0.22,
+          0.15,
+          0.53
+        ]
+      },
+      "recipePath": "pipeline/recipes/pounding_stump.json"
+    },
+    {
+      "id": "pvc_surface_pipe",
+      "name": "青砖明装PVC水管",
+      "category": "utility",
+      "tier": 2,
+      "status": "approved",
+      "dims_m": [
+        0.12,
+        1.22,
+        0.084
+      ],
+      "pivot": "back-center",
+      "mount": "wall",
+      "collider": {
+        "type": "none",
+        "size": [
+          0.12,
+          1.22,
+          0.084
+        ]
+      },
+      "sockets": [
+        {
+          "id": "outlet",
+          "localPos": [
+            0,
+            -0.39,
+            0.084
+          ],
+          "size": [
+            0.12,
+            0.11
+          ],
+          "normal": [
+            0,
+            0,
+            1
+          ]
+        }
+      ],
+      "render": {
+        "kind": "procedural_pixel",
+        "preset": "pvc_surface_pipe",
+        "texture": "assets/textures/pvc_surface_pipe.png",
+        "glb": null,
+        "tint": "#ffffff",
+        "emissive": null,
+        "verbatim_text": null
+      },
+      "lore": "明装水管沿墙布置，在砖墙上留下另一个年代的痕迹。",
+      "sourceRef": {
+        "image": "refs/fudewan_old_street_gt.jpg",
+        "cropBox": [
+          0.226,
+          0.511,
+          0.03,
+          0.148
+        ]
+      },
+      "recipePath": "pipeline/recipes/pvc_surface_pipe.json"
+    },
+    {
+      "id": "rain_awning",
+      "name": "遮雨棚",
+      "category": "utility",
+      "tier": 2,
+      "status": "approved",
+      "dims_m": [
+        2.22,
+        0.25,
+        1.04
+      ],
+      "pivot": "back-center",
+      "mount": "wall",
+      "collider": {
+        "type": "none",
+        "size": [
+          2.22,
+          0.25,
+          1.04
+        ]
+      },
+      "sockets": [
+        {
+          "id": "underside",
+          "localPos": [
+            0,
+            -0.125,
+            0.52
+          ],
+          "size": [
+            2.22,
+            1.04
+          ],
+          "normal": [
+            0,
+            -1,
+            0
+          ]
+        }
+      ],
+      "render": {
+        "kind": "procedural_pixel",
+        "preset": "rain_awning",
+        "texture": "assets/textures/rain_awning.png",
+        "glb": null,
+        "tint": "#ffffff",
+        "emissive": null,
+        "verbatim_text": null
+      },
+      "lore": "收放的遮雨篷替门边摊位挡雨，布边会在巷风里摆动。",
+      "sourceRef": {
+        "image": "refs/fudewan_old_street_gt.jpg",
+        "cropBox": [
+          0.414,
+          0.077,
+          0.148,
+          0.121
+        ]
+      },
+      "recipePath": "pipeline/recipes/rain_awning.json"
+    },
+    {
+      "id": "rainbow_pinwheel",
+      "name": "七彩小风车",
+      "category": "prop",
+      "tier": 3,
+      "status": "approved",
+      "dims_m": [
+        0.26,
+        0.32,
+        0.048
+      ],
+      "pivot": "back-center",
+      "mount": "wall",
+      "collider": {
+        "type": "none",
+        "size": [
+          0.26,
+          0.32,
+          0.048
+        ]
+      },
+      "render": {
+        "kind": "pixel_card",
+        "preset": "rainbow_pinwheel",
+        "texture": "assets/textures/rainbow_pinwheel.png",
+        "glb": null,
+        "tint": "#ffffff",
+        "emissive": null,
+        "verbatim_text": null
+      },
+      "lore": "风车固定在柜窗一侧，窄巷来风时小轮转得很快。",
+      "sourceRef": {
+        "image": "refs/fudewan_old_street_gt.jpg",
+        "cropBox": [
+          0.123,
+          0.421,
+          0.041,
+          0.053
+        ]
+      },
+      "recipePath": "pipeline/recipes/rainbow_pinwheel.json"
+    },
+    {
+      "id": "red_lantern",
+      "name": "红灯笼",
+      "category": "prop",
+      "tier": 2,
+      "status": "approved",
+      "dims_m": [
+        0.25,
+        0.41,
+        0.25
+      ],
+      "pivot": "top-center",
+      "mount": "eave",
+      "collider": {
+        "type": "none",
+        "size": [
+          0.25,
+          0.41,
+          0.25
+        ]
+      },
+      "render": {
+        "kind": "procedural_pixel",
+        "preset": "red_lantern",
+        "texture": "assets/textures/red_lantern.png",
+        "glb": null,
+        "tint": "#ffffff",
+        "emissive": "#ffbe5c",
+        "verbatim_text": null
+      },
+      "lore": "老街檐下点红灯笼，窄巷里抬头便能辨认铺面。",
+      "sourceRef": {
+        "image": "refs/fudewan_old_street_gt.jpg",
+        "cropBox": [
+          0.406,
+          0.021,
+          0.025,
+          0.053
+        ]
+      },
+      "recipePath": "pipeline/recipes/red_lantern.json"
+    },
+    {
+      "id": "red_plastic_stool",
+      "name": "红塑料凳",
+      "category": "furniture",
+      "tier": 2,
+      "status": "approved",
+      "dims_m": [
+        0.36,
+        0.45,
+        0.34
+      ],
+      "pivot": "bottom-center",
+      "mount": "floor",
+      "collider": {
+        "type": "box",
+        "size": [
+          0.36,
+          0.45,
+          0.34
+        ]
+      },
+      "render": {
+        "kind": "procedural_pixel",
+        "preset": "red_plastic_stool",
+        "texture": "assets/textures/red_plastic_stool.png",
+        "glb": null,
+        "tint": "#ffffff",
+        "emissive": null,
+        "verbatim_text": null
+      },
+      "lore": "轻便的塑料凳能摞在门后，忙时才搬到桌边。",
+      "sourceRef": {
+        "image": "refs/fudewan_old_street_gt.jpg",
+        "cropBox": [
+          0,
+          0.22,
+          0.15,
+          0.53
+        ]
+      },
+      "recipePath": "pipeline/recipes/red_plastic_stool.json"
+    },
+    {
+      "id": "rubble_plinth",
+      "name": "乱石基",
+      "category": "shell_mat",
+      "tier": 1,
+      "status": "approved",
+      "dims_m": [
+        1,
+        0.6,
+        0.3
+      ],
+      "pivot": "back-center",
+      "mount": "wall",
+      "collider": {
+        "type": "none",
+        "size": [
+          1,
+          0.6,
+          0.3
+        ]
+      },
+      "render": {
+        "kind": "procedural_pixel",
+        "preset": "rubble_plinth",
+        "texture": "assets/textures/rubble_plinth.png",
+        "glb": null,
+        "tint": "#ffffff",
+        "emissive": null,
+        "verbatim_text": null
+      },
+      "lore": "依坡筑屋时，乱石垒起台基，挡住坡土与雨水。",
+      "sourceRef": {
+        "image": "refs/fudewan_old_street_gt.jpg",
+        "cropBox": [
+          0.44,
+          0.29,
+          0.046,
+          0.092
+        ]
+      },
+      "recipePath": "pipeline/recipes/rubble_plinth.json"
+    },
+    {
+      "id": "sign_fanshan_matishong",
+      "name": "矾山马蹄松红底招牌",
+      "category": "signage",
+      "tier": 3,
+      "status": "approved",
+      "dims_m": [
+        0.94,
+        0.29,
+        0.044
+      ],
+      "pivot": "back-center",
+      "mount": "wall",
+      "collider": {
+        "type": "none",
+        "size": [
+          0.94,
+          0.29,
+          0.044
+        ]
+      },
+      "render": {
+        "kind": "pixel_sign",
+        "preset": "sign_fanshan_matishong",
+        "texture": "assets/textures/sign_fanshan_matishong.png",
+        "glb": null,
+        "tint": "#ffffff",
+        "emissive": null,
+        "verbatim_text": "矾山马蹄松"
+      },
+      "lore": "马蹄松得名于点心的轮廓，是矾山老街会顺手带走的茶点。",
+      "sourceRef": {
+        "image": "refs/fudewan_old_street_gt.jpg",
+        "cropBox": [
+          0.516,
+          0,
+          0.041,
+          0.064
+        ]
+      },
+      "recipePath": "pipeline/recipes/sign_fanshan_matishong.json"
+    },
+    {
+      "id": "sign_linyan_rouyan",
+      "name": "林燕肉燕绿底竖招",
+      "category": "signage",
+      "tier": 3,
+      "status": "approved",
+      "dims_m": [
+        0.32,
+        1.04,
+        0.065
+      ],
+      "pivot": "back-center",
+      "mount": "wall",
+      "collider": {
+        "type": "none",
+        "size": [
+          0.32,
+          1.04,
+          0.065
+        ]
+      },
+      "render": {
+        "kind": "pixel_sign",
+        "preset": "sign_linyan_rouyan",
+        "texture": "assets/textures/sign_linyan_rouyan.png",
+        "glb": null,
+        "tint": "#ffffff",
+        "emissive": null,
+        "verbatim_text": "林燕肉燕"
+      },
+      "lore": "绿底竖牌高挂临街，沿石阶上来就看得到店号。",
+      "sourceRef": {
+        "image": "refs/fudewan_old_street_gt.jpg",
+        "cropBox": [
+          0.235,
+          0,
+          0.087,
+          0.208
+        ]
+      },
+      "recipePath": "pipeline/recipes/sign_linyan_rouyan.json"
+    },
+    {
+      "id": "stacked_porcelain_bowls",
+      "name": "堆叠瓷碗",
+      "category": "prop",
+      "tier": 3,
+      "status": "approved",
+      "dims_m": [
+        0.2,
+        0.18,
+        0.2
+      ],
+      "pivot": "bottom-center",
+      "mount": "tabletop",
+      "collider": {
+        "type": "none",
+        "size": [
+          0.2,
+          0.18,
+          0.2
+        ]
+      },
+      "render": {
+        "kind": "procedural_pixel",
+        "preset": "stacked_porcelain_bowls",
+        "texture": "assets/textures/stacked_porcelain_bowls.png",
+        "glb": null,
+        "tint": "#ffffff",
+        "emissive": null,
+        "verbatim_text": null
+      },
+      "lore": "青边瓷碗摞好备在手边，午间一忙就一只只拿下来。",
+      "sourceRef": {
+        "image": "refs/fudewan_old_street_gt.jpg",
+        "cropBox": [
+          0,
+          0.22,
+          0.15,
+          0.53
+        ]
+      },
+      "recipePath": "pipeline/recipes/stacked_porcelain_bowls.json"
+    },
+    {
+      "id": "starch_wood_tray",
+      "name": "番薯粉木盘",
+      "category": "prop",
+      "tier": 3,
+      "status": "approved",
+      "dims_m": [
+        0.26,
+        0.053,
+        0.24
+      ],
+      "pivot": "bottom-center",
+      "mount": "tabletop",
+      "collider": {
+        "type": "none",
+        "size": [
+          0.26,
+          0.053,
+          0.24
+        ]
+      },
+      "render": {
+        "kind": "procedural_pixel",
+        "preset": "starch_wood_tray",
+        "texture": "assets/textures/starch_wood_tray.png",
+        "glb": null,
+        "tint": "#ffffff",
+        "emissive": null,
+        "verbatim_text": null
+      },
+      "lore": "竹木盘里撒开番薯粉，便于给擀好的肉燕皮拍粉防粘。",
+      "sourceRef": {
+        "image": "refs/fudewan_old_street_gt.jpg",
+        "cropBox": [
+          0,
+          0.22,
+          0.15,
+          0.53
+        ]
+      },
+      "recipePath": "pipeline/recipes/starch_wood_tray.json"
+    },
+    {
+      "id": "vinegar_soy_bottles",
+      "name": "醋瓶酱油瓶",
+      "category": "prop",
+      "tier": 3,
+      "status": "approved",
+      "dims_m": [
+        0.25,
+        0.22,
+        0.12
+      ],
+      "pivot": "bottom-center",
+      "mount": "tabletop",
+      "collider": {
+        "type": "none",
+        "size": [
+          0.25,
+          0.22,
+          0.12
+        ]
+      },
+      "render": {
+        "kind": "procedural_pixel",
+        "preset": "vinegar_soy_bottles",
+        "texture": "assets/textures/vinegar_soy_bottles.png",
+        "glb": null,
+        "tint": "#ffffff",
+        "emissive": null,
+        "verbatim_text": null
+      },
+      "lore": "矾山肉燕上桌时可以按口味添醋，深色瓶里另装酱油。",
+      "sourceRef": {
+        "image": "refs/fudewan_old_street_gt.jpg",
+        "cropBox": [
+          0,
+          0.22,
+          0.15,
+          0.53
+        ]
+      },
+      "recipePath": "pipeline/recipes/vinegar_soy_bottles.json"
+    },
+    {
+      "id": "wooden_mallet",
+      "name": "肉燕木槌",
+      "category": "prop",
+      "tier": 3,
+      "status": "approved",
+      "dims_m": [
+        0.37,
+        0.1,
+        0.14
+      ],
+      "pivot": "bottom-center",
+      "mount": "tabletop",
+      "collider": {
+        "type": "none",
+        "size": [
+          0.37,
+          0.1,
+          0.14
+        ]
+      },
+      "render": {
+        "kind": "procedural_pixel",
+        "preset": "wooden_mallet",
+        "texture": "assets/textures/wooden_mallet.png",
+        "glb": null,
+        "tint": "#ffffff",
+        "emissive": null,
+        "verbatim_text": null
+      },
+      "lore": "木槌反复捶打肉泥，使肉燕皮能擀得薄而有韧性。",
+      "sourceRef": {
+        "image": "refs/fudewan_old_street_gt.jpg",
+        "cropBox": [
+          0,
+          0.22,
+          0.15,
+          0.53
+        ]
+      },
+      "recipePath": "pipeline/recipes/wooden_mallet.json"
+    },
+    {
+      "id": "woven_bamboo_tray",
+      "name": "竹编晾晒簸箕",
+      "category": "prop",
+      "tier": 2,
+      "status": "approved",
+      "dims_m": [
+        0.49,
+        0.055,
+        0.44
+      ],
+      "pivot": "bottom-center",
+      "mount": "tabletop",
+      "collider": {
+        "type": "none",
+        "size": [
+          0.49,
+          0.055,
+          0.44
+        ]
+      },
+      "render": {
+        "kind": "procedural_pixel",
+        "preset": "woven_bamboo_tray",
+        "texture": "assets/textures/woven_bamboo_tray.png",
+        "glb": null,
+        "tint": "#ffffff",
+        "emissive": null,
+        "verbatim_text": null
+      },
+      "lore": "竹篾簸箕透气，摊开番薯粉或小食都方便。",
+      "sourceRef": {
+        "image": "refs/fudewan_old_street_gt.jpg",
+        "cropBox": [
+          0,
+          0,
+          0.39,
+          0.89
+        ]
+      },
+      "recipePath": "pipeline/recipes/woven_bamboo_tray.json"
+    }
+  ]
+}
