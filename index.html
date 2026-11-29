@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>苍南矾山·福德湾 — 双方案实景漫游原型台</title>
+    <link rel="stylesheet" href="/src/style.css" />
+  </head>
+  <body>
+    <header class="topbar" id="topbar">
+      <div class="brand">
+        <span class="brand-badge">福德湾</span>
+        <div class="brand-text">
+          <h1>苍南矾山·福德湾 实景漫游原型台</h1>
+          <p>WGS-84 27.3387°N, 120.4011°E · 鸡笼山矿工古村</p>
+        </div>
+      </div>
+
+      <nav class="mode-tabs" role="tablist">
+        <button class="tab-btn active" data-mode="scheme-b" role="tab">
+          <span class="tab-tag">方案 B</span>
+          <span class="tab-title">真实地形 GTA 漫游</span>
+        </button>
+        <button class="tab-btn" data-mode="scheme-a" role="tab">
+          <span class="tab-tag">方案 A</span>
+          <span class="tab-title">3DGS 实景泼溅漫游</span>
+        </button>
+      </nav>
+
+      <div class="topbar-actions">
+        <button class="ghost-btn" id="btn-toggle-hud" title="拍照模式：隐藏/显示界面 (H)">
+          📷 拍照模式 (H)
+        </button>
+      </div>
+    </header>
+
+    <main id="stage-root">
+      <!-- 方案 B：真实地形 + GTA 第三人称漫游 -->
+      <section class="mode-panel active" id="panel-scheme-b">
+        <div class="canvas-host" id="scheme-b-canvas"></div>
+
+        <!-- 左上角控制与状态面板 -->
+        <aside class="glass-card panel-left hud-item" id="b-controls">
+          <div class="card-header">
+            <h2>方案 B · 真实地形 + 模块化古村</h2>
+            <span class="status-pill ok" id="b-gis-status">加载真实 DEM 与卫星图中…</span>
+          </div>
+          <p class="hint">
+            使用 <strong>AWS Terrarium 真实高程</strong> + <strong>Esri 卫星图</strong> 还原鸡笼山山势，叠加福德湾老街、炼矾古炉、矿硐与阶梯民居。
+          </p>
+
+          <div class="control-group">
+            <label>移动模式 (1 / 2 / 3)</label>
+            <div class="segmented" id="b-travel-modes">
+              <button class="seg-btn active" data-travel="walk">🚶 步行漫游</button>
+              <button class="seg-btn" data-travel="scooter">🛵 小电驴</button>
+              <button class="seg-btn" data-travel="drone">🛸 航拍视角</button>
+            </div>
+          </div>
+
+          <div class="control-group">
+            <label>时段与天气</label>
+            <div class="segmented" id="b-weather-modes">
+              <button class="seg-btn active" data-weather="morning">🌫️ 晨雾</button>
+              <button class="seg-btn" data-weather="sunny">☀️ 晴午</button>
+              <button class="seg-btn" data-weather="sunset">🌇 矿山夕阳</button>
+              <button class="seg-btn" data-weather="night">🏮 老街夜景</button>
+            </div>
+          </div>
+
+          <div class="control-group">
+            <label>地标一键传送（点击即达）</label>
+            <div class="poi-grid" id="b-poi-list"></div>
+          </div>
+
+          <div class="control-group">
+            <label>导入 Colab 生成的 3D 资产（.glb / .gltf）</label>
+            <div class="upload-row">
+              <input type="file" id="b-glb-input" accept=".glb,.gltf" hidden />
+              <button class="action-btn secondary" id="b-glb-btn">📦 拖入或选择 .glb 放到身前</button>
+            </div>
+            <p class="mini-note" id="b-glb-status">支持 Hunyuan3D / TRELLIS 导出的福德湾民居或道具模型</p>
+          </div>
+
+          <div class="key-help">
+            <span><kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd> 移动</span>
+            <span><kbd>鼠标拖拽/锁定</kbd> 环视</span>
+            <span><kbd>Shift</kbd> 加速</span>
+            <span><kbd>Space</kbd> 跳跃/上升</span>
+            <span><kbd>E</kbd> 打卡导览</span>
+          </div>
+        </aside>
+
+        <!-- 右上角实时信息与坐标 -->
+        <aside class="glass-card panel-telemetry hud-item">
+          <div class="tele-row">
+            <span>位置</span>
+            <strong id="b-zone-name">福德湾古街入口</strong>
+          </div>
+          <div class="tele-row">
+            <span>真实海拔</span>
+            <strong id="b-elevation">312 m</strong>
+          </div>
+          <div class="tele-row">
+            <span>速度</span>
+            <strong id="b-speed">0.0 km/h</strong>
+          </div>
+          <div class="tele-row">
+            <span>已打卡景点</span>
+            <strong id="b-visited">0 / 6</strong>
+          </div>
+          <button class="action-btn primary full" id="b-lock-btn">🎮 点击锁定鼠标沉浸游玩</button>
+        </aside>
+
+        <!-- 左下角 GTA 风格雷达小地图 -->
+        <div class="gta-minimap hud-item" id="b-minimap-wrap">
+          <canvas id="b-minimap" width="200" height="200"></canvas>
+          <div class="minimap-compass">N</div>
+          <div class="minimap-label">矾山 · 福德湾卫星雷达</div>
+        </div>
+
+        <!-- 底部景点文化导览弹窗 -->
+        <div class="poi-toast hud-item hidden" id="b-poi-toast">
+          <div class="poi-toast-title" id="b-poi-toast-title"></div>
+          <p class="poi-toast-desc" id="b-poi-toast-desc"></p>
+        </div>
+      </section>
+
+      <!-- 方案 A：3DGS 高斯泼溅实景漫游器 -->
+      <section class="mode-panel" id="panel-scheme-a">
+        <div class="canvas-host" id="scheme-a-canvas"></div>
+
+        <aside class="glass-card panel-left hud-item">
+          <div class="card-header">
+            <h2>方案 A · 3DGS 真·福德湾实景漫游</h2>
+            <span class="status-pill ok" id="a-status">准备加载实景…</span>
+          </div>
+          <p class="hint">
+            已通过 <strong>Colab L4 GPU（MCMC 端到端无损训练）</strong> 从 B站 1080P 实拍航拍重建出 <strong>约 32 万高斯点</strong> 的真实福德湾 3DGS 场景（<code>.splat</code> 仅 9.7 MB），支持自由飞行、三机位切换与一键轨迹巡航。
+          </p>
+
+          <div class="control-group">
+            <label>内置真实重建场景（Colab L4 无损直出）</label>
+            <div class="zone-stack" id="a-builtin-zones"></div>
+          </div>
+
+          <div class="control-group">
+            <label>真实航拍机位 & 自动巡航</label>
+            <div class="segmented" id="a-presets">
+              <button class="seg-btn" data-view="start">起点·古村山坡</button>
+              <button class="seg-btn active" data-view="mid">全景·炼矾烟囱</button>
+              <button class="seg-btn" data-view="end">近景·四合院飞檐</button>
+            </div>
+            <button class="action-btn primary full" id="a-tour-btn" style="margin-top: 7px;">🎬 开启自动轨迹巡航看风景</button>
+          </div>
+
+          <div class="control-group">
+            <label>飞行速度：<span id="a-speed-val">2.4</span> u/s · <button class="inline-link" id="a-grid-toggle">显示/隐藏网格</button></label>
+            <input type="range" id="a-speed-range" min="0.5" max="10" step="0.3" value="2.4" />
+          </div>
+
+          <div class="control-group">
+            <label>拖入更多外部 3DGS 文件 & 坐标系微调</label>
+            <div class="upload-row col">
+              <input type="file" id="a-file-input" accept=".ply,.splat,.ksplat" multiple hidden />
+              <button class="action-btn secondary" id="a-upload-btn">📂 拖入或选择其他 .ply / .splat 文件</button>
+            </div>
+            <div class="zone-list hidden" id="a-zone-list"></div>
+            <div class="segmented" id="a-orient-modes" style="margin-top: 6px;">
+              <button class="seg-btn active" data-orient="normal">已对齐 (默认)</button>
+              <button class="seg-btn" data-orient="colmap">COLMAP 翻转</button>
+              <button class="seg-btn" data-orient="nerfstudio">Nerfstudio Z↑</button>
+            </div>
+          </div>
+
+          <div class="key-help">
+            <span><kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd> 飞行漫游</span>
+            <span><kbd>Q</kbd>/<kbd>E</kbd> 升降</span>
+            <span><kbd>左键拖拽</kbd> 环视</span>
+            <span><kbd>滚轮</kbd> 推进</span>
+            <span><kbd>H</kbd> 拍照模式</span>
+          </div>
+        </aside>
+
+        <div class="drop-overlay hidden" id="a-drop-overlay">
+          <div class="drop-box">松开鼠标加载 3DGS 文件（.ply / .splat / .ksplat）</div>
+        </div>
+      </section>
+    </main>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>

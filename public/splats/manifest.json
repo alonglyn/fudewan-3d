@@ -1,0 +1,26 @@
+[
+  {
+    "zone": "fudewan_aerial_village",
+    "plyFile": "fudewan_aerial_village.splat",
+    "gaussians": 317297,
+    "sizeMB": 9.7,
+    "psnr": 27.23,
+    "cameras": 92,
+    "presets": {
+      "start": {
+        "pos": [-7.971, -0.624, 3.943],
+        "look": [0.636, -4.21, -1.82]
+      },
+      "mid": {
+        "pos": [1.585, -0.388, 1.419],
+        "look": [1.514, -1.818, -3.304]
+      },
+      "end": {
+        "pos": [6.102, 1.086, -5.662],
+        "look": [0.333, -2.432, -4.715]
+      }
+    },
+    "label": "福德湾古村与炼矾遗址航拍（32万点无损实景）",
+    "sourceVideo": "BV1Fa41117AY_aerial_fudewan.mp4"
+  }
+]
