@@ -1,21 +1,33 @@
 import { initSchemeB } from './schemeB.js';
-import { initSchemeA } from './schemeA.js';
 
 const controllers = {
   'scheme-b': null,
   'scheme-a': null,
 };
+const pendingInit = new Map();
 
 let activeMode = 'scheme-b';
 
-function ensureInit(mode) {
+async function ensureInit(mode) {
   if (controllers[mode]) return controllers[mode];
-  if (mode === 'scheme-b') {
-    controllers[mode] = initSchemeB(document.getElementById('scheme-b-canvas'));
-  } else if (mode === 'scheme-a') {
-    controllers[mode] = initSchemeA(document.getElementById('scheme-a-canvas'));
+  if (pendingInit.has(mode)) return pendingInit.get(mode);
+
+  const task = (async () => {
+    if (mode === 'scheme-b') {
+      controllers[mode] = initSchemeB(document.getElementById('scheme-b-canvas'));
+    } else if (mode === 'scheme-a') {
+      const { initSchemeA } = await import('./schemeA.js');
+      controllers[mode] = initSchemeA(document.getElementById('scheme-a-canvas'));
+    }
+    return controllers[mode];
+  })();
+
+  pendingInit.set(mode, task);
+  try {
+    return await task;
+  } finally {
+    pendingInit.delete(mode);
   }
-  return controllers[mode];
 }
 
 function syncTopbarQuickActions(mode) {
@@ -25,7 +37,7 @@ function syncTopbarQuickActions(mode) {
   }
 }
 
-function switchMode(nextMode) {
+async function switchMode(nextMode) {
   if (nextMode === activeMode && controllers[activeMode]) return;
 
   const prev = controllers[activeMode];
@@ -42,14 +54,16 @@ function switchMode(nextMode) {
 
   activeMode = nextMode;
   syncTopbarQuickActions(nextMode);
-  const ctrl = ensureInit(nextMode);
-  if (ctrl && typeof ctrl.setActive === 'function') {
+  const ctrl = await ensureInit(nextMode);
+  if (activeMode === nextMode && ctrl && typeof ctrl.setActive === 'function') {
     ctrl.setActive(true);
   }
 }
 
 document.querySelectorAll('.tab-btn').forEach((btn) => {
-  btn.addEventListener('click', () => switchMode(btn.dataset.mode));
+  btn.addEventListener('click', () => {
+    void switchMode(btn.dataset.mode);
+  });
 });
 
 // HUD Photo Mode toggle
@@ -66,9 +80,17 @@ window.addEventListener('keydown', (e) => {
   }
 });
 
+// Register Service Worker in production builds for instant repeat loads
+if ('serviceWorker' in navigator && import.meta.env.PROD) {
+  window.addEventListener('load', () => {
+    navigator.serviceWorker.register(`${import.meta.env.BASE_URL}sw.js`).catch(() => {});
+  });
+}
+
 // Boot Scheme B first (immediate real-terrain + walkable shop experience)
 syncTopbarQuickActions('scheme-b');
-const boot = ensureInit('scheme-b');
-if (boot && typeof boot.setActive === 'function') {
-  boot.setActive(true);
-}
+void ensureInit('scheme-b').then((boot) => {
+  if (activeMode === 'scheme-b' && boot && typeof boot.setActive === 'function') {
+    boot.setActive(true);
+  }
+});

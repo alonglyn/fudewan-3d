@@ -291,39 +291,22 @@ export function createTerrainSystem({ scene, baseUrl }) {
         return r.json();
       });
 
+      const [satImg, demImg] = await Promise.all([
+        loadImage(`${baseUrl}gis/sat_mosaic.jpg`),
+        loadImage(`${baseUrl}gis/dem_mosaic.png`),
+      ]);
+
       const satCanvas = document.createElement('canvas');
       satCanvas.width = 768;
       satCanvas.height = 768;
       const sctx = satCanvas.getContext('2d');
-
-      const satJobs = [];
-      for (let dy = 0; dy < 3; dy++) {
-        for (let dx = 0; dx < 3; dx++) {
-          satJobs.push(
-            loadImage(`${baseUrl}gis/sat_16_${dx}_${dy}.jpg`).then((img) => {
-              sctx.drawImage(img, dx * 256, dy * 256, 256, 256);
-            }),
-          );
-        }
-      }
+      sctx.drawImage(satImg, 0, 0, 768, 768);
 
       const demCanvas = document.createElement('canvas');
       demCanvas.width = 768;
       demCanvas.height = 768;
       const dctx = demCanvas.getContext('2d');
-
-      const demJobs = [];
-      for (let dy = 0; dy < 3; dy++) {
-        for (let dx = 0; dx < 3; dx++) {
-          demJobs.push(
-            loadImage(`${baseUrl}gis/dem_15_${dx}_${dy}.png`).then((img) => {
-              dctx.drawImage(img, dx * 256, dy * 256, 256, 256);
-            }),
-          );
-        }
-      }
-
-      await Promise.all([...satJobs, ...demJobs]);
+      dctx.drawImage(demImg, 0, 0, 768, 768);
 
       const satMetersPerPx = meta.z16.metersPerTile / 256;
       const satCenterPxX = (1 + meta.z16.fracX) * 256;

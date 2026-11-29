@@ -10,7 +10,8 @@ const DEFAULT_FALLBACK_PRESETS = {
 };
 
 const ZONE_FRIENDLY_LABELS = {
-  fudewan_aerial_village: { icon: '🔥', title: '福德湾古村与炼矾遗址航拍' },
+  fudewan_aerial_village_fast: { icon: '⚡', title: '福德湾古村极速版（秒开）' },
+  fudewan_aerial_village: { icon: '✨', title: '福德湾古村超清版（32万点）' },
   fudewan_aerial_panorama: { icon: '⛰️', title: '矾山·福德湾全域鸟瞰' },
   fudewan_old_street: { icon: '🏮', title: '福德湾老街石阶与肉燕铺' },
 };
@@ -62,7 +63,22 @@ export function initSchemeA(container) {
   const customZones = [];
 
   const statusEl = document.getElementById('a-status');
+  const progressWrapEl = document.getElementById('a-progress-wrap');
+  const progressBarEl = document.getElementById('a-progress-bar');
+  const progressTextEl = document.getElementById('a-progress-text');
   const builtinWrap = document.getElementById('a-builtin-zones');
+
+  function setProgress(percent, text) {
+    if (!progressWrapEl) return;
+    if (percent === null) {
+      progressWrapEl.classList.add('hidden');
+      return;
+    }
+    const clamped = Math.max(0, Math.min(100, percent));
+    progressWrapEl.classList.remove('hidden');
+    if (progressBarEl) progressBarEl.style.width = `${clamped.toFixed(1)}%`;
+    if (progressTextEl && text) progressTextEl.textContent = text;
+  }
   const customListEl = document.getElementById('a-zone-list');
   const tourBtn = document.getElementById('a-tour-btn');
 
@@ -182,6 +198,7 @@ export function initSchemeA(container) {
     setAutoTour(false);
     statusEl.textContent = `下载 ${label}…`;
     statusEl.className = 'status-pill warn';
+    setProgress(4, `准备下载 ${label}…`);
     if (presets) {
       currentPresets = presets;
       setCameraView(presets.mid.pos, presets.mid.look);
@@ -196,18 +213,23 @@ export function initSchemeA(container) {
         const loadedMB = (loadedBytes / 1048576).toFixed(1);
         if (totalBytes > 0 && loadedBytes <= totalBytes) {
           const totalMB = (totalBytes / 1048576).toFixed(1);
-          statusEl.textContent = `下载 ${label}… ${loadedMB} / ${totalMB} MB`;
+          const pct = Math.min(90, (loadedBytes / totalBytes) * 90);
+          statusEl.textContent = `下载中 ${loadedMB} / ${totalMB} MB`;
+          setProgress(pct, `正在下载实景数据：${loadedMB} / ${totalMB} MB (${Math.round((loadedBytes / totalBytes) * 100)}%)`);
         } else {
-          statusEl.textContent = `下载 ${label}… ${loadedMB} MB`;
+          statusEl.textContent = `下载中 ${loadedMB} MB`;
+          setProgress(45, `正在下载实景数据：${loadedMB} MB`);
         }
       });
       if (mySeq !== loadSeq) return;
 
       statusEl.textContent = '解析 3DGS 点云…';
+      setProgress(93, '正在解析 3DGS 高斯点云…');
       const splatBuffer = await parseSplatBuffer(arrayBuffer, format);
       if (mySeq !== loadSeq) return;
 
       statusEl.textContent = '初始化 3DGS 渲染…';
+      setProgress(97, '正在上传显存并排序…');
       const mountSplatBuffer = async (enableSIMDInSort) => {
         recreateViewer({ enableSIMDInSort });
         setOrientMode(orient);
@@ -237,11 +259,16 @@ export function initSchemeA(container) {
       }
       applySplatTransform();
       renderer.render(scene, camera);
+      setProgress(100, '加载完成');
+      setTimeout(() => {
+        if (mySeq === loadSeq) setProgress(null);
+      }, 350);
       statusEl.textContent = `已加载：${label}`;
       statusEl.className = 'status-pill ok';
     } catch (err) {
       if (err?.name === 'AbortError' || mySeq !== loadSeq) return;
       console.error('3DGS load error:', err);
+      setProgress(null);
       statusEl.textContent = `加载失败：${err?.message || '请刷新重试'}`;
       statusEl.className = 'status-pill err';
     } finally {
@@ -291,7 +318,7 @@ export function initSchemeA(container) {
       const data = await fetch(`${BASE}splats/manifest.json`).then((r) => r.json());
       if (Array.isArray(data) && data.length > 0) {
         // Put the crispest aerial village & panorama scenes first
-        const order = ['fudewan_aerial_village', 'fudewan_aerial_panorama', 'fudewan_old_street'];
+        const order = ['fudewan_aerial_village_fast', 'fudewan_aerial_village', 'fudewan_aerial_panorama', 'fudewan_old_street'];
         builtinZones = data.sort((a, b) => {
           const ia = order.indexOf(a.zone);
           const ib = order.indexOf(b.zone);
@@ -307,7 +334,7 @@ export function initSchemeA(container) {
     } catch (err) {
       console.warn('manifest.json load failed, falling back:', err);
     }
-    await loadSplatSource(`${BASE}splats/fudewan_aerial_village.splat`, '福德湾古村与炼矾遗址航拍', GaussianSplats3D.SceneFormat.Splat, DEFAULT_FALLBACK_PRESETS, 'normal');
+    await loadSplatSource(`${BASE}splats/fudewan_aerial_village_fast.splat`, '福德湾古村极速版（秒开）', GaussianSplats3D.SceneFormat.Splat, DEFAULT_FALLBACK_PRESETS, 'normal');
   }
 
   async function loadLocalFiles(fileList) {

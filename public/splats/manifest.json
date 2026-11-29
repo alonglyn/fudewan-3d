@@ -1,5 +1,29 @@
 [
   {
+    "zone": "fudewan_aerial_village_fast",
+    "plyFile": "fudewan_aerial_village_fast.splat",
+    "gaussians": 100000,
+    "sizeMB": 3.05,
+    "psnr": 26.8,
+    "cameras": 92,
+    "presets": {
+      "start": {
+        "pos": [-7.971, -0.624, 3.943],
+        "look": [0.636, -4.21, -1.82]
+      },
+      "mid": {
+        "pos": [1.585, -0.388, 1.419],
+        "look": [1.514, -1.818, -3.304]
+      },
+      "end": {
+        "pos": [6.102, 1.086, -5.662],
+        "look": [0.333, -2.432, -4.715]
+      }
+    },
+    "label": "福德湾古村极速版（10万点 · 秒开）",
+    "sourceVideo": "BV1Fa41117AY_aerial_fudewan.mp4"
+  },
+  {
     "zone": "fudewan_aerial_village",
     "plyFile": "fudewan_aerial_village.splat",
     "gaussians": 317297,
@@ -20,7 +44,7 @@
         "look": [0.333, -2.432, -4.715]
       }
     },
-    "label": "福德湾古村与炼矾遗址航拍（32万点无损实景）",
+    "label": "福德湾古村超清版（32万点 · 细节拉满）",
     "sourceVideo": "BV1Fa41117AY_aerial_fudewan.mp4"
   }
 ]
