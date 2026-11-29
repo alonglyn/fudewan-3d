@@ -1,28 +1,64 @@
-# 苍南矾山·福德湾 双方案实景漫游原型台
+# 苍南矾山·福德湾 3D 实景漫游（Fudewan 3D）
 
-本项目将 **浙江省温州市苍南县矾山镇福德湾古村**（WGS-84: `27.3387°N, 120.4011°E`）的两种零边际成本实景漫游方案集成在同一个本地 Web 3D 原型台中，无需任何付费 API Key，完全免费本地运行。
+浙江省温州市苍南县矾山镇福德湾古村（WGS-84: `27.3387°N, 120.4011°E`）Web 3D 实景漫游与场景编辑项目，集成真实高程地形 GTA 第三人称漫游（含可交互肉燕铺微场景与资产管线）及 Colab 3DGS 高斯泼溅实景重建。
 
-## 快速启动
+## 在线预览
+
+- **Cloud Run（asia-east1 东亚节点，推荐）**：https://fudewan-3d-579835012581.asia-east1.run.app
+- **GitHub Pages**：https://alonglyn.github.io/fudewan-3d/
+
+## 团队成员快速开始
+
+需要 Node.js `>= 20`：
 
 ```bash
-cd /Users/alonlyn/Documents/gemini-studio/fudewan-prototypes
+git clone https://github.com/alonglyn/fudewan-3d.git
+cd fudewan-3d
+npm ci
 npm run dev
 ```
 
-打开浏览器访问 `http://127.0.0.1:5173`。
+启动后访问 `http://127.0.0.1:5173`。
 
-## 两套方案说明
+常用命令：
 
-1. **方案 B（真实地形 + GTA 第三人称漫游）**
-   - `public/gis/` 内已预下载福德湾 3×3 真实高程瓦片（AWS Terrarium Z15）与 3×3 高清卫星瓦片（Esri World Imagery Z16），覆盖 1.2km × 1.2km 鸡笼山实景地形。
-   - 支持 **步行 / 小电驴 / 航拍无人机** 三种模式、`晨雾 / 晴午 / 矿山夕阳 / 老街夜景` 四种天气、GTA 左下角卫星雷达小地图、6 大地标一键传送与打卡导览。
-   - 支持直接导入在 Colab 或本地生成的 `.glb / .gltf` 建筑模型放到场景中。
-2. **方案 A（3DGS 高斯泼溅实景漫游 + Colab 流水线）**
-   - 内置 3DGS `.ply` 演示场景（`public/splats/fudewan_demo.ply`），支持多区域 `.ply / .splat / .ksplat` 拖入切换与坐标系一键摆正（`正向 / COLMAP / Nerfstudio`）。
-   - 配套 Colab GPU 笔记本：`colab/fudewan_3dgs_and_ai3d.ipynb`（内置 B站福德湾视频拉取、自动切镜打分、YOLOv8 去路人水印、COLMAP + `gsplat` 抗锯齿训练，以及 `Hunyuan3D-2` 单图生 `.glb` 资产工厂）。
+```bash
+npm test                 # 运行资产管线与布局校验测试
+npm run build            # 构建生产静态包至 dist/
+npm run preview          # 本地预览 dist/ 构建结果
+npm run pipeline:run     # 运行完整素材生成与预制件求解管线
+npm run pipeline:validate # 校验目录、世界与预制件 Schema
+```
 
-## 后续迁移到 Unreal Engine 5（UE5）的路径
+## 项目目录结构
 
-- **地形**：使用 `public/gis/dem_15_*.png` 合成 16-bit 高度图导入 UE5 Landscape（或直接装 **Cesium for Unreal** 定位到 `27.338733, 120.401120`）。
-- **方案 A 实景**：将导出的 `.ply` 用 UE5 插件（如 PostShot / Luma / XScene 3DGS）拖入关卡，搭配 UE5 第三人称模板。
-- **方案 B 模型**：将生成的福德湾 `.glb` 模型拖入 UE5 Content Browser，开启 Lumen 光照即可获得高画质体验。
+- `src/`：前端核心逻辑（`main.js`、`schemeA.js` 3DGS 漫游器、`schemeB.js` 真实地形 GTA 漫游与 `src/schemeB/` 场景/编辑器模块）
+- `public/gis/`：福德湾 3×3 真实高程 DEM（AWS Terrarium Z15）与 3×3 卫星图瓦片（Esri Z16）
+- `public/splats/`：Colab L4 训练导出的 3DGS 实景（`fudewan_aerial_village.splat` 与 `manifest.json`）
+- `public/assets/` & `public/scenes/`：像素风资产图集、材质贴图、世界配置（`world_fudewan.json`）与预制件布局
+- `pipeline/`：场景资产提取、编译、归一化质检与预制件求解脚本及配方（`recipes/`、`blueprints/`）
+- `tests/`：Node 原生测试套件（`tests/pipeline.test.mjs`）
+- `colab/`：Colab GPU 3DGS 重建与 `Hunyuan3D-2` 单图生 3D Notebook（`fudewan_3dgs_and_ai3d.ipynb`）
+- `Dockerfile` & `nginx.conf`：Cloud Run 生产容器与 Gzip/缓存配置
+
+## 部署到 Cloud Run
+
+```bash
+npm run build
+gcloud run deploy fudewan-3d \
+  --source . \
+  --region asia-east1 \
+  --platform managed \
+  --allow-unauthenticated \
+  --port 8080 \
+  --memory 256Mi \
+  --cpu 1 \
+  --max-instances 5
+```
+
+## 团队协作规范
+
+1. 从 `main` 拉取功能分支：`git checkout -b feat/<your-feature>`
+2. 提交前在本地确认检查全部通过：`npm test && npm run build`
+3. 推送分支并在 GitHub 发起 Pull Request（CI 会自动运行 `npm ci`、`npm test` 与 `npm run build`）
+4. 请勿提交 `.env`、`node_modules/` 或 `dist/` 等构建/本地配置文件
